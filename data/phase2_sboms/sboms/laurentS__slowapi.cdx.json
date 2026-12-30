@@ -1,0 +1,266 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.7",
+  "serialNumber": "urn:uuid:0b8ee352-f77b-4363-b067-1e5d6f522464",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-30T16:00:31+00:00",
+    "tools": {
+      "components": [
+        {
+          "type": "application",
+          "manufacturer": {
+            "name": "Aqua Security Software Ltd."
+          },
+          "group": "aquasecurity",
+          "name": "trivy",
+          "version": "0.77.0"
+        }
+      ]
+    },
+    "component": {
+      "bom-ref": "62508a9c-a88f-4a65-b153-cdc358659bc2",
+      "type": "application",
+      "name": "/workspace/data/phase2_sboms/lockfiles/laurentS__slowapi",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:SchemaVersion",
+          "value": "2"
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "bom-ref": "2437420b-53f8-460c-9852-6a9b67cc2c9f",
+      "type": "application",
+      "name": "poetry.lock",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:Class",
+          "value": "lang-pkgs"
+        },
+        {
+          "name": "aquasecurity:trivy:Type",
+          "value": "poetry"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/deprecated@1.2.13",
+      "type": "library",
+      "name": "deprecated",
+      "version": "1.2.13",
+      "purl": "pkg:pypi/deprecated@1.2.13",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "deprecated@1.2.13"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "poetry"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/importlib-resources@5.12.0",
+      "type": "library",
+      "name": "importlib-resources",
+      "version": "5.12.0",
+      "purl": "pkg:pypi/importlib-resources@5.12.0",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "importlib-resources@5.12.0"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "poetry"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/limits@3.3.1",
+      "type": "library",
+      "name": "limits",
+      "version": "3.3.1",
+      "purl": "pkg:pypi/limits@3.3.1",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "limits@3.3.1"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "poetry"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/packaging@23.0",
+      "type": "library",
+      "name": "packaging",
+      "version": "23.0",
+      "purl": "pkg:pypi/packaging@23.0",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "packaging@23.0"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "poetry"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/redis@3.5.3",
+      "type": "library",
+      "name": "redis",
+      "version": "3.5.3",
+      "purl": "pkg:pypi/redis@3.5.3",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "redis@3.5.3"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "poetry"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/setuptools@65.7.0",
+      "type": "library",
+      "name": "setuptools",
+      "version": "65.7.0",
+      "purl": "pkg:pypi/setuptools@65.7.0",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "setuptools@65.7.0"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "poetry"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/typing-extensions@4.5.0",
+      "type": "library",
+      "name": "typing-extensions",
+      "version": "4.5.0",
+      "purl": "pkg:pypi/typing-extensions@4.5.0",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "typing-extensions@4.5.0"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "poetry"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/wrapt@1.15.0",
+      "type": "library",
+      "name": "wrapt",
+      "version": "1.15.0",
+      "purl": "pkg:pypi/wrapt@1.15.0",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "wrapt@1.15.0"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "poetry"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/zipp@3.15.0",
+      "type": "library",
+      "name": "zipp",
+      "version": "3.15.0",
+      "purl": "pkg:pypi/zipp@3.15.0",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "zipp@3.15.0"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "poetry"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "2437420b-53f8-460c-9852-6a9b67cc2c9f",
+      "dependsOn": [
+        "pkg:pypi/limits@3.3.1",
+        "pkg:pypi/redis@3.5.3"
+      ]
+    },
+    {
+      "ref": "62508a9c-a88f-4a65-b153-cdc358659bc2",
+      "dependsOn": [
+        "2437420b-53f8-460c-9852-6a9b67cc2c9f"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/deprecated@1.2.13",
+      "dependsOn": [
+        "pkg:pypi/wrapt@1.15.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/importlib-resources@5.12.0",
+      "dependsOn": [
+        "pkg:pypi/zipp@3.15.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/limits@3.3.1",
+      "dependsOn": [
+        "pkg:pypi/deprecated@1.2.13",
+        "pkg:pypi/importlib-resources@5.12.0",
+        "pkg:pypi/packaging@23.0",
+        "pkg:pypi/setuptools@65.7.0",
+        "pkg:pypi/typing-extensions@4.5.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/packaging@23.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/redis@3.5.3",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/setuptools@65.7.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/typing-extensions@4.5.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/wrapt@1.15.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/zipp@3.15.0",
+      "dependsOn": []
+    }
+  ],
+  "vulnerabilities": []
+}

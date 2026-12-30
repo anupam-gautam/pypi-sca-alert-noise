@@ -1,0 +1,42 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.7",
+  "serialNumber": "urn:uuid:fd8846fc-aa2e-4d38-9692-66df19ae916a",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-30T16:00:09+00:00",
+    "tools": {
+      "components": [
+        {
+          "type": "application",
+          "manufacturer": {
+            "name": "Aqua Security Software Ltd."
+          },
+          "group": "aquasecurity",
+          "name": "trivy",
+          "version": "0.77.0"
+        }
+      ]
+    },
+    "component": {
+      "bom-ref": "5438e09e-b14e-4160-8175-774749cb19f6",
+      "type": "application",
+      "name": "/workspace/data/phase2_sboms/lockfiles/pdm-project__pdm",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:SchemaVersion",
+          "value": "2"
+        }
+      ]
+    }
+  },
+  "components": [],
+  "dependencies": [
+    {
+      "ref": "5438e09e-b14e-4160-8175-774749cb19f6",
+      "dependsOn": []
+    }
+  ],
+  "vulnerabilities": []
+}

@@ -1,0 +1,40 @@
+{
+  "retrieved_at_utc": "2026-12-23T13:47:29Z",
+  "recency_cutoff_utc": "2025-06-23T13:47:29Z",
+  "min_stars": 100,
+  "min_locked_packages": 15,
+  "target_total": 40,
+  "lockfile_targets": {
+    "pdm.lock": 12,
+    "uv.lock": 14,
+    "poetry.lock": 14
+  },
+  "search_hits_unique_repos": 854,
+  "candidates_inspected": 688,
+  "excluded_duplicate_owner": 15,
+  "excluded_repo_flags_or_lang": 22,
+  "excluded_low_stars": 2,
+  "excluded_stale_push": 13,
+  "excluded_missing_license": 114,
+  "excluded_no_supported_lockfile": 444,
+  "excluded_ecosystem_quota_full": 203,
+  "excluded_missing_commit_sha": 0,
+  "excluded_lockfile_unparseable": 0,
+  "excluded_too_few_packages": 1,
+  "kept_total": 40,
+  "lockfile_distribution": {
+    "pdm.lock": 12,
+    "poetry.lock": 14,
+    "uv.lock": 14
+  },
+  "domain_distribution": {
+    "library_framework": 13,
+    "devops_security": 4,
+    "data_ml": 7,
+    "web_backend_api": 11,
+    "cli_tool": 5
+  },
+  "has_ci_count": 35,
+  "has_tests_count": 36,
+  "has_both_ci_and_tests_count": 31
+}

@@ -1,0 +1,548 @@
+[
+  {
+    "osv_id": "GHSA-gfv3-m769-5xm3",
+    "cve_id": "CVE-2026-53998",
+    "package_name": "arize-phoenix",
+    "sampling_group": "cwe_top25",
+    "cwe_ids": [
+      "CWE-134",
+      "CWE-200"
+    ],
+    "cvss_score": 10.0,
+    "severity": "CRITICAL",
+    "published_date": "2026-11-17T20:02:29Z",
+    "affected_version_ranges": ">=13.0.0,<15.7.0",
+    "fixed_versions": [
+      "15.7.0"
+    ],
+    "has_patch_commit_url": true,
+    "patch_urls": [
+      "https://github.com/Arize-ai/phoenix/commit/e7224a685589f2ffae1fefcc68ff210bd6ad28b8"
+    ],
+    "summary": "Phoenix: Format String Injection in applyChatTemplate"
+  },
+  {
+    "osv_id": "GHSA-jqmf-mx4f-hfr6",
+    "cve_id": "CVE-2026-114107",
+    "package_name": "vibe-trading-ai",
+    "sampling_group": "cwe_top25",
+    "cwe_ids": [
+      "CWE-116",
+      "CWE-77",
+      "CWE-78",
+      "CWE-918",
+      "CWE-94"
+    ],
+    "cvss_score": 10.0,
+    "severity": "CRITICAL",
+    "published_date": "2026-10-02T22:44:03Z",
+    "affected_version_ranges": ">=0.1.0,<0.1.7",
+    "fixed_versions": [
+      "0.1.7"
+    ],
+    "has_patch_commit_url": true,
+    "patch_urls": [
+      "https://github.com/HKUDS/Vibe-Trading/commit/9454d4a27a763b80e1d6eb5763b86c88e9e4e714"
+    ],
+    "summary": "Vibe-Trading LLM-callable tools permit command execution, code injection, and SSRF"
+  },
+  {
+    "osv_id": "GHSA-wrhw-j3f9-8vc6",
+    "cve_id": "CVE-2026-77244",
+    "package_name": "mcp-atlassian",
+    "sampling_group": "cwe_top25",
+    "cwe_ids": [
+      "CWE-287",
+      "CWE-303",
+      "CWE-862"
+    ],
+    "cvss_score": 10.0,
+    "severity": "CRITICAL",
+    "published_date": "2026-09-22T20:36:26Z",
+    "affected_version_ranges": ">=0,<0.22.0",
+    "fixed_versions": [
+      "0.22.0"
+    ],
+    "has_patch_commit_url": true,
+    "patch_urls": [
+      "https://github.com/sooperset/mcp-atlassian/commit/b041733473f95119dd539542a43c280737a8e460"
+    ],
+    "summary": "[mcp-atlassian] Authentication bypass in HTTP transport: AtlassianOpaqueTokenVerifier accepts any non-empty token"
+  },
+  {
+    "osv_id": "GHSA-74vm-8frp-7w68",
+    "cve_id": "CVE-2026-25632",
+    "package_name": "epyt-flow",
+    "sampling_group": "cwe_top25",
+    "cwe_ids": [
+      "CWE-502"
+    ],
+    "cvss_score": 10.0,
+    "severity": "CRITICAL",
+    "published_date": "2026-02-04T20:34:28Z",
+    "affected_version_ranges": ">=0,<0.16.1",
+    "fixed_versions": [
+      "0.16.1"
+    ],
+    "has_patch_commit_url": true,
+    "patch_urls": [
+      "https://github.com/WaterFutures/EPyT-Flow/commit/3fff9151494c7dbc72073830b734f0a7e550e385"
+    ],
+    "summary": "EPyT-Flow vulnerable to unsafe JSON deserialization (__type__)"
+  },
+  {
+    "osv_id": "GHSA-x48g-hm9c-ww42",
+    "cve_id": "CVE-2024-12909",
+    "package_name": "llama-index-packs-finchat",
+    "sampling_group": "cwe_top25",
+    "cwe_ids": [
+      "CWE-89"
+    ],
+    "cvss_score": 10.0,
+    "severity": "CRITICAL",
+    "published_date": "2025-03-20T12:32:44Z",
+    "affected_version_ranges": ">=0,<=0.3.0",
+    "fixed_versions": [],
+    "has_patch_commit_url": true,
+    "patch_urls": [
+      "https://github.com/run-llama/llama_index/commit/5d03c175476452db9b8abcdb7d5767dd7b310a75"
+    ],
+    "summary": "llama-index-packs-finchat SQL Injection vulnerability"
+  },
+  {
+    "osv_id": "GHSA-7hp6-4w63-5g45",
+    "cve_id": "CVE-2026-114612",
+    "package_name": "litellm",
+    "sampling_group": "cwe_top25",
+    "cwe_ids": [
+      "CWE-269",
+      "CWE-345",
+      "CWE-441"
+    ],
+    "cvss_score": 9.9,
+    "severity": "CRITICAL",
+    "published_date": "2026-10-27T15:04:14Z",
+    "affected_version_ranges": ">=1.91.0,<1.100.4",
+    "fixed_versions": [
+      "1.100.4"
+    ],
+    "has_patch_commit_url": true,
+    "patch_urls": [
+      "https://github.com/BerriAI/litellm/commit/1d5fdc87fed66b49e1df8cf7d708ad93249eb7d0",
+      "https://github.com/BerriAI/litellm/commit/9161d7f9d6073603ba61ee4aa5e2c0ef5b37a81b",
+      "https://github.com/BerriAI/litellm/commit/9fa1a641119dd0d4fe43e93622eae5f482ceb63f",
+      "https://github.com/BerriAI/litellm/commit/a80eacacee118fbed54e3d98f239d17a63fac818",
+      "https://github.com/BerriAI/litellm/commit/f7cd90f09e9716652b38daec9f0640cdf49d582b"
+    ],
+    "summary": "LiteLLM: Privilege Escalation to Proxy Admin via Cross-Domain Reuse of the Salt Key"
+  },
+  {
+    "osv_id": "GHSA-9hfw-w3f4-c4p8",
+    "cve_id": "CVE-2026-41283",
+    "package_name": "mistral",
+    "sampling_group": "cwe_top25",
+    "cwe_ids": [
+      "CWE-749",
+      "CWE-863"
+    ],
+    "cvss_score": 9.9,
+    "severity": "CRITICAL",
+    "published_date": "2026-06-04T06:30:25Z",
+    "affected_version_ranges": ">=20.0.0,<20.1.1",
+    "fixed_versions": [
+      "20.1.1"
+    ],
+    "has_patch_commit_url": false,
+    "patch_urls": [],
+    "summary": "OpenStack Mistral allows Arbitrary Remote Code Execution when the API is exposed"
+  },
+  {
+    "osv_id": "GHSA-c7wh-8726-4mmj",
+    "cve_id": "CVE-2026-132092",
+    "package_name": "django",
+    "sampling_group": "both",
+    "cwe_ids": [
+      "CWE-89"
+    ],
+    "cvss_score": 9.8,
+    "severity": "CRITICAL",
+    "published_date": "2026-12-02T15:32:18Z",
+    "affected_version_ranges": ">=5.2,<5.2.20",
+    "fixed_versions": [
+      "5.2.20"
+    ],
+    "has_patch_commit_url": true,
+    "patch_urls": [
+      "https://github.com/django/django/commit/1eb6104c5805d55fca4cd6cf9c715521934d45fc",
+      "https://github.com/django/django/commit/5a8963c9fcb45dba9825e19c19c4190ca4772768",
+      "https://github.com/django/django/commit/da230e17c9d77a2801419b911772aefe2cbed4b3",
+      "https://github.com/django/django/commit/e0e7876984f1b0b63700e2743d6f2a3edf01e0c6"
+    ],
+    "summary": "Django vulnerable to SQL injection in range and in lookups involving percent signs"
+  },
+  {
+    "osv_id": "GHSA-v9pv-5gc8-w2m6",
+    "cve_id": "CVE-2026-96639",
+    "package_name": "pillow",
+    "sampling_group": "both",
+    "cwe_ids": [
+      "CWE-125",
+      "CWE-787"
+    ],
+    "cvss_score": 9.8,
+    "severity": "CRITICAL",
+    "published_date": "2026-10-22T16:00:15Z",
+    "affected_version_ranges": ">=11.0.0,<13.0.0",
+    "fixed_versions": [
+      "13.0.0"
+    ],
+    "has_patch_commit_url": true,
+    "patch_urls": [
+      "https://github.com/python-pillow/Pillow/commit/78d97d994579aef81aafe123773d525f40f2522a"
+    ],
+    "summary": "Pillow multi-frame loaders can reuse stale native image storage after mode transitions"
+  },
+  {
+    "osv_id": "GHSA-pr85-w493-9w3x",
+    "cve_id": "CVE-2026-55209",
+    "package_name": "resdata",
+    "sampling_group": "cwe_top25",
+    "cwe_ids": [
+      "CWE-120",
+      "CWE-125",
+      "CWE-129",
+      "CWE-476"
+    ],
+    "cvss_score": 9.8,
+    "severity": "CRITICAL",
+    "published_date": "2026-08-18T20:11:04Z",
+    "affected_version_ranges": ">=0,<6.2.9",
+    "fixed_versions": [
+      "6.2.9"
+    ],
+    "has_patch_commit_url": false,
+    "patch_urls": [],
+    "summary": "resdata has Classic Buffer Overflow, Improper Validation of Array Index, NULL Pointer Dereference and Out-of-bounds Read"
+  },
+  {
+    "osv_id": "GHSA-365w-hqf6-vxfg",
+    "cve_id": "CVE-2026-56260",
+    "package_name": "crawl4ai",
+    "sampling_group": "cwe_top25",
+    "cwe_ids": [
+      "CWE-22",
+      "CWE-306",
+      "CWE-79",
+      "CWE-798",
+      "CWE-918",
+      "CWE-94"
+    ],
+    "cvss_score": 9.8,
+    "severity": "CRITICAL",
+    "published_date": "2026-06-16T20:13:30Z",
+    "affected_version_ranges": ">=0,<0.8.7",
+    "fixed_versions": [
+      "0.8.7"
+    ],
+    "has_patch_commit_url": true,
+    "patch_urls": [
+      "https://github.com/unclecode/crawl4ai/commit/7976b45817f6afd9b0714ac18403b4d9835e3e57"
+    ],
+    "summary": "Crawl4AI: Multiple Docker API Vulnerabilities - File Write, SSRF, Auth Bypass, XSS, JS Execution"
+  },
+  {
+    "osv_id": "GHSA-hm2w-vr2p-hq7w",
+    "cve_id": "CVE-2026-54334",
+    "package_name": "uefi-firmware",
+    "sampling_group": "cwe_top25",
+    "cwe_ids": [
+      "CWE-787"
+    ],
+    "cvss_score": 9.8,
+    "severity": "CRITICAL",
+    "published_date": "2026-04-16T01:31:09Z",
+    "affected_version_ranges": ">=0,<=1.12",
+    "fixed_versions": [],
+    "has_patch_commit_url": true,
+    "patch_urls": [
+      "https://github.com/theopolis/uefi-firmware-parser/commit/bf3dfaa8a05675bae6ea0cbfa082ddcebfcde23e"
+    ],
+    "summary": "UEFI Firmware Parser has a heap out-of-bounds write in tiano decompressor ReadCLen"
+  },
+  {
+    "osv_id": "GHSA-p423-j2cm-9vmq",
+    "cve_id": "CVE-2026-39892",
+    "package_name": "cryptography",
+    "sampling_group": "both",
+    "cwe_ids": [
+      "CWE-119",
+      "CWE-131"
+    ],
+    "cvss_score": 9.8,
+    "severity": "CRITICAL",
+    "published_date": "2026-04-08T19:23:08Z",
+    "affected_version_ranges": ">=45.0.0,<46.0.7",
+    "fixed_versions": [
+      "46.0.7"
+    ],
+    "has_patch_commit_url": true,
+    "patch_urls": [
+      "https://github.com/pyca/cryptography/commit/c09d38ae52de7d95fe683b7a7c496f5751616f27",
+      "https://github.com/pyca/cryptography/commit/622d672e429a7cff836a23c5903683dbec1901f5"
+    ],
+    "summary": "Cryptography vulnerable to buffer overflow if non-contiguous buffers were passed to APIs"
+  },
+  {
+    "osv_id": "GHSA-84m3-f99p-cqx5",
+    "cve_id": "CVE-2025-30405",
+    "package_name": "executorch",
+    "sampling_group": "cwe_top25",
+    "cwe_ids": [
+      "CWE-190"
+    ],
+    "cvss_score": 9.8,
+    "severity": "CRITICAL",
+    "published_date": "2025-08-08T00:30:26Z",
+    "affected_version_ranges": ">=0,<0.7.0",
+    "fixed_versions": [
+      "0.7.0"
+    ],
+    "has_patch_commit_url": true,
+    "patch_urls": [
+      "https://github.com/pytorch/executorch/commit/0830af8207240df8d7f35b984cdf8bc35d74fa73"
+    ],
+    "summary": "ExecuTorch integer overflow vulnerability"
+  },
+  {
+    "osv_id": "GHSA-pqgm-9g82-wcm7",
+    "cve_id": "CVE-2023-5688",
+    "package_name": "modoboa",
+    "sampling_group": "cwe_top25",
+    "cwe_ids": [
+      "CWE-79"
+    ],
+    "cvss_score": 9.8,
+    "severity": "CRITICAL",
+    "published_date": "2023-10-20T18:30:57Z",
+    "affected_version_ranges": ">=0,<2.2.2",
+    "fixed_versions": [
+      "2.2.2"
+    ],
+    "has_patch_commit_url": true,
+    "patch_urls": [
+      "https://github.com/modoboa/modoboa/commit/d33d3cd2d11dbfebd8162c46e2c2a9873919a967"
+    ],
+    "summary": "modoboa Cross-site Scripting vulnerability"
+  },
+  {
+    "osv_id": "GHSA-fr75-x856-q6j8",
+    "cve_id": "CVE-2021-36711",
+    "package_name": "octobot",
+    "sampling_group": "cwe_top25",
+    "cwe_ids": [
+      "CWE-434"
+    ],
+    "cvss_score": 9.8,
+    "severity": "CRITICAL",
+    "published_date": "2022-07-17T00:00:44Z",
+    "affected_version_ranges": ">=0,<0.4.4",
+    "fixed_versions": [
+      "0.4.4"
+    ],
+    "has_patch_commit_url": false,
+    "patch_urls": [],
+    "summary": "Octobot mishandles Tentacles upload"
+  },
+  {
+    "osv_id": "GHSA-pgpj-v85q-h5fm",
+    "cve_id": "CVE-2024-22416",
+    "package_name": "pyload-ng",
+    "sampling_group": "cwe_top25",
+    "cwe_ids": [
+      "CWE-352"
+    ],
+    "cvss_score": 9.6,
+    "severity": "CRITICAL",
+    "published_date": "2024-01-19T15:27:12Z",
+    "affected_version_ranges": ">=0,<0.5.0b3.dev78",
+    "fixed_versions": [
+      "0.5.0b3.dev78"
+    ],
+    "has_patch_commit_url": true,
+    "patch_urls": [
+      "https://github.com/pyload/pyload/commit/1374c824271cb7e927740664d06d2e577624ca3e",
+      "https://github.com/pyload/pyload/commit/c7cdc18ad9134a75222974b39e8b427c4af845fc"
+    ],
+    "summary": "Cross-Site Request Forgery on any API call in pyLoad may lead to admin privilege escalation"
+  },
+  {
+    "osv_id": "GHSA-gmj6-6f8f-6699",
+    "cve_id": "CVE-2024-56201",
+    "package_name": "jinja2",
+    "sampling_group": "top_package",
+    "cwe_ids": [
+      "CWE-150"
+    ],
+    "cvss_score": 8.8,
+    "severity": "HIGH",
+    "published_date": "2024-12-23T17:54:12Z",
+    "affected_version_ranges": ">=3.0.0,<3.1.5",
+    "fixed_versions": [
+      "3.1.5"
+    ],
+    "has_patch_commit_url": true,
+    "patch_urls": [
+      "https://github.com/pallets/jinja/commit/767b23617628419ae3709ccfb02f9602ae9fe51f"
+    ],
+    "summary": "Jinja has a sandbox breakout through malicious filenames"
+  },
+  {
+    "osv_id": "GHSA-wqp7-x3pw-xc5r",
+    "cve_id": "CVE-2026-48818",
+    "package_name": "starlette",
+    "sampling_group": "both",
+    "cwe_ids": [
+      "CWE-918"
+    ],
+    "cvss_score": 7.5,
+    "severity": "HIGH",
+    "published_date": "2026-06-15T20:16:30Z",
+    "affected_version_ranges": ">=0,<1.1.0",
+    "fixed_versions": [
+      "1.1.0"
+    ],
+    "has_patch_commit_url": false,
+    "patch_urls": [],
+    "summary": "Starlette: SSRF and NTLM credential theft via UNC paths in StaticFiles on Windows"
+  },
+  {
+    "osv_id": "GHSA-q34m-jh98-gwm2",
+    "cve_id": "CVE-2024-49767",
+    "package_name": "werkzeug",
+    "sampling_group": "both",
+    "cwe_ids": [
+      "CWE-400"
+    ],
+    "cvss_score": 7.5,
+    "severity": "HIGH",
+    "published_date": "2024-10-25T19:44:43Z",
+    "affected_version_ranges": ">=2.0.0rc1,<3.0.6",
+    "fixed_versions": [
+      "3.0.6"
+    ],
+    "has_patch_commit_url": true,
+    "patch_urls": [
+      "https://github.com/pallets/quart/commit/5e78c4169b8eb66b91ead3e62d44721b9e1644ee",
+      "https://github.com/pallets/quart/commit/abb04a512496206de279225340ed022852fbf51f",
+      "https://github.com/pallets/werkzeug/commit/50cfeebcb0727e18cc52ffbeb125f4a66551179b",
+      "https://github.com/pallets/werkzeug/commit/cbb446fdcada7685fce936ded01b76c08dbd6eb5"
+    ],
+    "summary": "Werkzeug possible resource exhaustion when parsing file data in forms"
+  },
+  {
+    "osv_id": "GHSA-m2qf-hxjv-5gpq",
+    "cve_id": "CVE-2023-30861",
+    "package_name": "flask",
+    "sampling_group": "top_package",
+    "cwe_ids": [
+      "CWE-539"
+    ],
+    "cvss_score": 7.5,
+    "severity": "HIGH",
+    "published_date": "2023-05-01T19:22:20Z",
+    "affected_version_ranges": ">=2.3.0,<2.3.2",
+    "fixed_versions": [
+      "2.3.2"
+    ],
+    "has_patch_commit_url": true,
+    "patch_urls": [
+      "https://github.com/pallets/flask/commit/70f906c51ce49c485f1d355703e9cc3386b1cc2b",
+      "https://github.com/pallets/flask/commit/afd63b16170b7c047f5758eb910c416511e9c965"
+    ],
+    "summary": "Flask vulnerable to possible disclosure of permanent session cookie due to missing Vary: Cookie header"
+  },
+  {
+    "osv_id": "GHSA-f7fv-v9rh-prvc",
+    "cve_id": "CVE-2012-2374",
+    "package_name": "tornado",
+    "sampling_group": "both",
+    "cwe_ids": [
+      "CWE-20"
+    ],
+    "cvss_score": 7.5,
+    "severity": "HIGH",
+    "published_date": "2022-05-17T05:23:55Z",
+    "affected_version_ranges": ">=0,<2.2.1",
+    "fixed_versions": [
+      "2.2.1"
+    ],
+    "has_patch_commit_url": true,
+    "patch_urls": [
+      "https://github.com/tornadoweb/tornado/commit/1ae91f6d58e6257e0ab49d295d8741ce1727bdb7"
+    ],
+    "summary": "Tornado CRLF injection vulnerability"
+  },
+  {
+    "osv_id": "GHSA-vxq7-64xx-v4gw",
+    "cve_id": "CVE-2026-97689",
+    "package_name": "urllib3",
+    "sampling_group": "top_package",
+    "cwe_ids": [
+      "CWE-770"
+    ],
+    "cvss_score": null,
+    "severity": "HIGH",
+    "published_date": "2026-09-30T14:46:18Z",
+    "affected_version_ranges": ">=1.10.3,<2.8.0",
+    "fixed_versions": [
+      "2.8.0"
+    ],
+    "has_patch_commit_url": true,
+    "patch_urls": [
+      "https://github.com/urllib3/urllib3/commit/cd770b059b543be29298ea5c52afb0b1b090f5ed"
+    ],
+    "summary": "urllib3: HTTPResponse.stream()/read_chunked() buffers an unbounded chunk-size line into memory"
+  },
+  {
+    "osv_id": "GHSA-cq5v-8q36-5273",
+    "cve_id": "CVE-2026-69244",
+    "package_name": "aiohttp",
+    "sampling_group": "both",
+    "cwe_ids": [
+      "CWE-125",
+      "CWE-400",
+      "CWE-416"
+    ],
+    "cvss_score": null,
+    "severity": "HIGH",
+    "published_date": "2026-08-03T20:51:13Z",
+    "affected_version_ranges": ">=0,<3.14.3",
+    "fixed_versions": [
+      "3.14.3"
+    ],
+    "has_patch_commit_url": true,
+    "patch_urls": [
+      "https://github.com/aio-libs/aiohttp/commit/49f65d54150397892f7bcc4aae887767d51c322d"
+    ],
+    "summary": "AIOHTTP: Out-of-bounds heap read in C HTTP response parser error path (malformed chunked response)"
+  },
+  {
+    "osv_id": "GHSA-j4rh-7jcr-qm69",
+    "cve_id": "CVE-2026-44364",
+    "package_name": "misp-modules",
+    "sampling_group": "cwe_top25",
+    "cwe_ids": [
+      "CWE-352"
+    ],
+    "cvss_score": null,
+    "severity": "CRITICAL",
+    "published_date": "2026-05-06T22:31:39Z",
+    "affected_version_ranges": ">=0,<=3.0.7",
+    "fixed_versions": [],
+    "has_patch_commit_url": true,
+    "patch_urls": [
+      "https://github.com/MISP/misp-modules/commit/52cda9caa003cafe87e14ae3721db5e16f6f111a"
+    ],
+    "summary": "misp-modules website - Missing CSRF protection in the website home blueprint"
+  }
+]

@@ -1,0 +1,239 @@
+{
+  "repos_count": 40,
+  "cves_count": 25,
+  "cve_packages_count": 25,
+  "overlap": {
+    "computed": true,
+    "total_repos": 40,
+    "repos_referencing_any_cve_pkg": 39,
+    "cve_packages_referenced_across_corpus": [
+      "aiohttp",
+      "cryptography",
+      "django",
+      "flask",
+      "jinja2",
+      "pillow",
+      "starlette",
+      "tornado",
+      "urllib3",
+      "werkzeug"
+    ],
+    "per_repo_matches": {
+      "pdm-project/pdm": [
+        "cryptography",
+        "jinja2",
+        "urllib3",
+        "werkzeug"
+      ],
+      "openapi-generators/openapi-python-client": [
+        "jinja2"
+      ],
+      "yihong0618/gitblog": [
+        "cryptography",
+        "urllib3"
+      ],
+      "amisadmin/fastapi-amis-admin": [
+        "jinja2",
+        "starlette",
+        "urllib3"
+      ],
+      "askui/python-sdk": [
+        "cryptography",
+        "jinja2",
+        "pillow",
+        "starlette",
+        "urllib3"
+      ],
+      "dranjan/python-plyfile": [
+        "jinja2",
+        "urllib3"
+      ],
+      "KimigaiiWuyi/Bangumi_Auto_Rename": [
+        "aiohttp",
+        "jinja2",
+        "starlette",
+        "urllib3"
+      ],
+      "LlmKira/fast-langdetect": [
+        "urllib3"
+      ],
+      "djangostarter/web": [
+        "cryptography",
+        "django",
+        "jinja2",
+        "pillow",
+        "urllib3"
+      ],
+      "frostming/python-cfonts": [
+        "jinja2",
+        "urllib3"
+      ],
+      "HornCopper/Inkar-Suki": [
+        "aiohttp",
+        "cryptography",
+        "jinja2",
+        "pillow",
+        "starlette",
+        "urllib3"
+      ],
+      "python-poetry/poetry": [
+        "cryptography",
+        "urllib3"
+      ],
+      "CJackHwang/AIstudioProxyAPI": [
+        "aiohttp",
+        "cryptography",
+        "flask",
+        "jinja2",
+        "pillow",
+        "starlette",
+        "urllib3",
+        "werkzeug"
+      ],
+      "nat-n/poethepoet": [
+        "cryptography",
+        "jinja2",
+        "tornado",
+        "urllib3"
+      ],
+      "laurentS/slowapi": [
+        "jinja2",
+        "starlette",
+        "urllib3"
+      ],
+      "ormar-orm/ormar": [
+        "cryptography",
+        "jinja2",
+        "starlette",
+        "urllib3"
+      ],
+      "drmingler/docling-api": [
+        "jinja2",
+        "pillow",
+        "starlette",
+        "tornado",
+        "urllib3"
+      ],
+      "mtkennerly/poetry-dynamic-versioning": [
+        "cryptography",
+        "jinja2",
+        "urllib3"
+      ],
+      "jacebrowning/template-python": [
+        "jinja2",
+        "urllib3"
+      ],
+      "DavidVujic/python-polylith": [
+        "cryptography",
+        "urllib3"
+      ],
+      "mousabaker/poetry-plugin-up": [
+        "cryptography",
+        "urllib3"
+      ],
+      "cjolowicz/nox-poetry": [
+        "cryptography",
+        "jinja2",
+        "starlette",
+        "urllib3"
+      ],
+      "max-pfeiffer/uvicorn-poetry": [
+        "urllib3"
+      ],
+      "fedejaure/cookiecutter-modern-pypackage": [
+        "cryptography",
+        "jinja2",
+        "urllib3"
+      ],
+      "fit-project/fit": [
+        "cryptography",
+        "flask",
+        "jinja2",
+        "pillow",
+        "tornado",
+        "urllib3",
+        "werkzeug"
+      ],
+      "Kludex/uvicorn": [
+        "cryptography",
+        "jinja2",
+        "urllib3"
+      ],
+      "EnhancedJax/Bagels": [
+        "aiohttp",
+        "jinja2",
+        "urllib3",
+        "werkzeug"
+      ],
+      "fmind/mlops-python-package": [
+        "aiohttp",
+        "cryptography",
+        "flask",
+        "jinja2",
+        "pillow",
+        "starlette",
+        "tornado",
+        "urllib3",
+        "werkzeug"
+      ],
+      "osprey-oss/cookiecutter-uv": [
+        "jinja2",
+        "urllib3"
+      ],
+      "johnthagen/python-blueprint": [
+        "jinja2",
+        "urllib3"
+      ],
+      "unshackle-dl/unshackle": [
+        "aiohttp",
+        "cryptography",
+        "urllib3"
+      ],
+      "koldakov/futuramaapi": [
+        "cryptography",
+        "jinja2",
+        "starlette",
+        "urllib3"
+      ],
+      "a5chin/python-uv": [
+        "cryptography",
+        "jinja2",
+        "tornado",
+        "urllib3"
+      ],
+      "Kohei-Wada/taskdog": [
+        "cryptography",
+        "jinja2",
+        "starlette",
+        "urllib3"
+      ],
+      "plynx-team/plynx": [
+        "pillow",
+        "starlette"
+      ],
+      "Role1776/netmon": [
+        "pillow",
+        "urllib3"
+      ],
+      "anandapurva55/agentic-claims-adjudication-aws": [
+        "cryptography",
+        "jinja2",
+        "pillow",
+        "starlette",
+        "urllib3",
+        "werkzeug"
+      ],
+      "ry-ops/proxmox-mcp-server": [
+        "cryptography",
+        "starlette"
+      ],
+      "john-broadway/proximo": [
+        "cryptography",
+        "starlette",
+        "urllib3"
+      ]
+    }
+  },
+  "errors": [],
+  "passed": true
+}
