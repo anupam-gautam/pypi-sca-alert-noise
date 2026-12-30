@@ -2,10 +2,10 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:9e85d788-0222-46e9-8b24-9f48c40187d6",
+  "serialNumber": "urn:uuid:9a3a1241-b4e5-4c97-80d7-86c0a2222b6b",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-30T16:00:33+00:00",
+    "timestamp": "2026-12-30T16:09:30+00:00",
     "tools": {
       "components": [
         {
@@ -20,7 +20,7 @@
       ]
     },
     "component": {
-      "bom-ref": "012c540d-1c89-4097-b85b-212181d9cb4f",
+      "bom-ref": "94a5c02f-7460-4a9f-8b3e-f29d304663c7",
       "type": "application",
       "name": "/workspace/data/phase2_sboms/lockfiles/ormar-orm__ormar",
       "properties": [
@@ -33,7 +33,7 @@
   },
   "components": [
     {
-      "bom-ref": "5ac217a4-896f-476a-9717-03cfc680c46e",
+      "bom-ref": "67aa1438-b002-4b63-9241-161fe3f05cf8",
       "type": "application",
       "name": "poetry.lock",
       "properties": [
@@ -407,13 +407,7 @@
   ],
   "dependencies": [
     {
-      "ref": "012c540d-1c89-4097-b85b-212181d9cb4f",
-      "dependsOn": [
-        "5ac217a4-896f-476a-9717-03cfc680c46e"
-      ]
-    },
-    {
-      "ref": "5ac217a4-896f-476a-9717-03cfc680c46e",
+      "ref": "67aa1438-b002-4b63-9241-161fe3f05cf8",
       "dependsOn": [
         "pkg:pypi/aiomysql@0.3.2",
         "pkg:pypi/aiopg@1.4.0",
@@ -426,6 +420,12 @@
         "pkg:pypi/ormar-utils@0.2.1",
         "pkg:pypi/pydantic@2.14.4",
         "pkg:pypi/sqlalchemy@2.1.10"
+      ]
+    },
+    {
+      "ref": "94a5c02f-7460-4a9f-8b3e-f29d304663c7",
+      "dependsOn": [
+        "67aa1438-b002-4b63-9241-161fe3f05cf8"
       ]
     },
     {

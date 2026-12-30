@@ -1,42 +1,649 @@
 {
-  "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
+  "$schema": "http://cyclonedx.org/schema/bom-1.5.schema.json",
   "bomFormat": "CycloneDX",
-  "specVersion": "1.7",
-  "serialNumber": "urn:uuid:420988d0-6518-43f4-8b8b-398b2ada2a4b",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:230b0c83-83bb-5cdc-b332-b99ff4d26443",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-30T16:00:10+00:00",
-    "tools": {
-      "components": [
-        {
-          "type": "application",
-          "manufacturer": {
-            "name": "Aqua Security Software Ltd."
-          },
-          "group": "aquasecurity",
-          "name": "trivy",
-          "version": "0.77.0"
-        }
-      ]
-    },
+    "timestamp": "2026-12-30T16:09:11Z",
+    "tools": [
+      {
+        "vendor": "phase2-curation",
+        "name": "pdm_to_cyclonedx",
+        "version": "1.0.0"
+      }
+    ],
     "component": {
-      "bom-ref": "cad464cc-7540-47ce-a9a4-a976c1608032",
+      "bom-ref": "app:openapi-generators/openapi-python-client",
       "type": "application",
-      "name": "/workspace/data/phase2_sboms/lockfiles/openapi-generators__openapi-python-client",
-      "properties": [
-        {
-          "name": "aquasecurity:trivy:SchemaVersion",
-          "value": "2"
-        }
-      ]
+      "name": "openapi-generators/openapi-python-client"
     }
   },
-  "components": [],
-  "dependencies": [
+  "components": [
     {
-      "ref": "cad464cc-7540-47ce-a9a4-a976c1608032",
-      "dependsOn": []
+      "bom-ref": "pkg:pypi/annotated-doc@0.0.7",
+      "type": "library",
+      "name": "annotated-doc",
+      "version": "0.0.7",
+      "purl": "pkg:pypi/annotated-doc@0.0.7",
+      "description": "Document parameters, class attributes, return types, and variables inline, with Annotated."
+    },
+    {
+      "bom-ref": "pkg:pypi/annotated-types@0.8.0",
+      "type": "library",
+      "name": "annotated-types",
+      "version": "0.8.0",
+      "purl": "pkg:pypi/annotated-types@0.8.0",
+      "description": "Reusable constraint types to use with typing.Annotated"
+    },
+    {
+      "bom-ref": "pkg:pypi/anyio@4.16.0",
+      "type": "library",
+      "name": "anyio",
+      "version": "4.16.0",
+      "purl": "pkg:pypi/anyio@4.16.0",
+      "description": "High-level concurrency and networking framework on top of asyncio or Trio"
+    },
+    {
+      "bom-ref": "pkg:pypi/ast-serialize@0.13.1",
+      "type": "library",
+      "name": "ast-serialize",
+      "version": "0.13.1",
+      "purl": "pkg:pypi/ast-serialize@0.13.1",
+      "description": "Python bindings for mypy AST serialization"
+    },
+    {
+      "bom-ref": "pkg:pypi/attrs@26.1.0",
+      "type": "library",
+      "name": "attrs",
+      "version": "26.1.0",
+      "purl": "pkg:pypi/attrs@26.1.0",
+      "description": "Classes Without Boilerplate"
+    },
+    {
+      "bom-ref": "pkg:pypi/colorama@0.4.6",
+      "type": "library",
+      "name": "colorama",
+      "version": "0.4.6",
+      "purl": "pkg:pypi/colorama@0.4.6",
+      "description": "Cross-platform colored terminal text."
+    },
+    {
+      "bom-ref": "pkg:pypi/coverage@7.17.5",
+      "type": "library",
+      "name": "coverage",
+      "version": "7.17.5",
+      "purl": "pkg:pypi/coverage@7.17.5",
+      "description": "Code coverage measurement for Python"
+    },
+    {
+      "bom-ref": "pkg:pypi/h11@0.16.0",
+      "type": "library",
+      "name": "h11",
+      "version": "0.16.0",
+      "purl": "pkg:pypi/h11@0.16.0",
+      "description": "A pure-Python, bring-your-own-I/O implementation of HTTP/1.1"
+    },
+    {
+      "bom-ref": "pkg:pypi/httpcore2@2.16.2",
+      "type": "library",
+      "name": "httpcore2",
+      "version": "2.16.2",
+      "purl": "pkg:pypi/httpcore2@2.16.2",
+      "description": "A minimal low-level HTTP client."
+    },
+    {
+      "bom-ref": "pkg:pypi/httpx2@2.16.2",
+      "type": "library",
+      "name": "httpx2",
+      "version": "2.16.2",
+      "purl": "pkg:pypi/httpx2@2.16.2",
+      "description": "The next generation HTTP client."
+    },
+    {
+      "bom-ref": "pkg:pypi/httpx2-jsfetch@1.0",
+      "type": "library",
+      "name": "httpx2-jsfetch",
+      "version": "1.0",
+      "purl": "pkg:pypi/httpx2-jsfetch@1.0",
+      "description": "httpx2 transports for Emscripten/Pyodide, backed by the JavaScript fetch API."
+    },
+    {
+      "bom-ref": "pkg:pypi/hypothesis@6.170.17",
+      "type": "library",
+      "name": "hypothesis",
+      "version": "6.170.17",
+      "purl": "pkg:pypi/hypothesis@6.170.17",
+      "description": "The property-based testing library for Python"
+    },
+    {
+      "bom-ref": "pkg:pypi/idna@3.20",
+      "type": "library",
+      "name": "idna",
+      "version": "3.20",
+      "purl": "pkg:pypi/idna@3.20",
+      "description": "Internationalized Domain Names in Applications (IDNA)"
+    },
+    {
+      "bom-ref": "pkg:pypi/iniconfig@2.3.1",
+      "type": "library",
+      "name": "iniconfig",
+      "version": "2.3.1",
+      "purl": "pkg:pypi/iniconfig@2.3.1",
+      "description": "brain-dead simple config-ini parsing"
+    },
+    {
+      "bom-ref": "pkg:pypi/jinja2@3.1.6",
+      "type": "library",
+      "name": "jinja2",
+      "version": "3.1.6",
+      "purl": "pkg:pypi/jinja2@3.1.6",
+      "description": "A very fast and expressive template engine."
+    },
+    {
+      "bom-ref": "pkg:pypi/librt@0.17.0",
+      "type": "library",
+      "name": "librt",
+      "version": "0.17.0",
+      "purl": "pkg:pypi/librt@0.17.0",
+      "description": "Mypyc runtime library"
+    },
+    {
+      "bom-ref": "pkg:pypi/markdown-it-py@4.3.0",
+      "type": "library",
+      "name": "markdown-it-py",
+      "version": "4.3.0",
+      "purl": "pkg:pypi/markdown-it-py@4.3.0",
+      "description": "Python port of markdown-it. Markdown parsing, done right!"
+    },
+    {
+      "bom-ref": "pkg:pypi/markupsafe@3.0.4",
+      "type": "library",
+      "name": "markupsafe",
+      "version": "3.0.4",
+      "purl": "pkg:pypi/markupsafe@3.0.4",
+      "description": "Safely add untrusted strings to HTML/XML markup."
+    },
+    {
+      "bom-ref": "pkg:pypi/mdurl@0.1.2",
+      "type": "library",
+      "name": "mdurl",
+      "version": "0.1.2",
+      "purl": "pkg:pypi/mdurl@0.1.2",
+      "description": "Markdown URL utilities"
+    },
+    {
+      "bom-ref": "pkg:pypi/mypy@2.4.1",
+      "type": "library",
+      "name": "mypy",
+      "version": "2.4.1",
+      "purl": "pkg:pypi/mypy@2.4.1",
+      "description": "Optional static typing for Python"
+    },
+    {
+      "bom-ref": "pkg:pypi/mypy-extensions@1.2.0",
+      "type": "library",
+      "name": "mypy-extensions",
+      "version": "1.2.0",
+      "purl": "pkg:pypi/mypy-extensions@1.2.0",
+      "description": "Type system extensions for programs checked with the mypy type checker."
+    },
+    {
+      "bom-ref": "pkg:pypi/packaging@26.4",
+      "type": "library",
+      "name": "packaging",
+      "version": "26.4",
+      "purl": "pkg:pypi/packaging@26.4",
+      "description": "Core utilities for Python packages"
+    },
+    {
+      "bom-ref": "pkg:pypi/pathspec@1.1.1",
+      "type": "library",
+      "name": "pathspec",
+      "version": "1.1.1",
+      "purl": "pkg:pypi/pathspec@1.1.1",
+      "description": "Utility library for gitignore style pattern matching of file paths."
+    },
+    {
+      "bom-ref": "pkg:pypi/pluggy@1.7.0",
+      "type": "library",
+      "name": "pluggy",
+      "version": "1.7.0",
+      "purl": "pkg:pypi/pluggy@1.7.0",
+      "description": "plugin and hook calling mechanisms for python"
+    },
+    {
+      "bom-ref": "pkg:pypi/pydantic@2.14.4",
+      "type": "library",
+      "name": "pydantic",
+      "version": "2.14.4",
+      "purl": "pkg:pypi/pydantic@2.14.4",
+      "description": "Data validation using Python type hints"
+    },
+    {
+      "bom-ref": "pkg:pypi/pydantic-core@2.50.5",
+      "type": "library",
+      "name": "pydantic-core",
+      "version": "2.50.5",
+      "purl": "pkg:pypi/pydantic-core@2.50.5",
+      "description": "Core functionality for Pydantic validation and serialization"
+    },
+    {
+      "bom-ref": "pkg:pypi/pygments@2.21.0",
+      "type": "library",
+      "name": "pygments",
+      "version": "2.21.0",
+      "purl": "pkg:pypi/pygments@2.21.0",
+      "description": "Pygments is a syntax highlighting package written in Python."
+    },
+    {
+      "bom-ref": "pkg:pypi/pytest@9.2.0",
+      "type": "library",
+      "name": "pytest",
+      "version": "9.2.0",
+      "purl": "pkg:pypi/pytest@9.2.0",
+      "description": "pytest: simple powerful testing with Python"
+    },
+    {
+      "bom-ref": "pkg:pypi/pytest-cov@7.1.0",
+      "type": "library",
+      "name": "pytest-cov",
+      "version": "7.1.0",
+      "purl": "pkg:pypi/pytest-cov@7.1.0",
+      "description": "Pytest plugin for measuring coverage."
+    },
+    {
+      "bom-ref": "pkg:pypi/pytest-mock@3.17.0",
+      "type": "library",
+      "name": "pytest-mock",
+      "version": "3.17.0",
+      "purl": "pkg:pypi/pytest-mock@3.17.0",
+      "description": "Thin-wrapper around the mock package for easier use with pytest"
+    },
+    {
+      "bom-ref": "pkg:pypi/python-multipart@0.0.34",
+      "type": "library",
+      "name": "python-multipart",
+      "version": "0.0.34",
+      "purl": "pkg:pypi/python-multipart@0.0.34",
+      "description": "A streaming multipart parser for Python"
+    },
+    {
+      "bom-ref": "pkg:pypi/rich@15.0.0",
+      "type": "library",
+      "name": "rich",
+      "version": "15.0.0",
+      "purl": "pkg:pypi/rich@15.0.0",
+      "description": "Render rich text, tables, progress bars, syntax highlighting, markdown and more to the terminal"
+    },
+    {
+      "bom-ref": "pkg:pypi/ruamel-yaml@0.19.1",
+      "type": "library",
+      "name": "ruamel-yaml",
+      "version": "0.19.1",
+      "purl": "pkg:pypi/ruamel-yaml@0.19.1",
+      "description": "ruamel.yaml is a YAML parser/emitter that supports roundtrip preservation of comments, seq/map flow style, and map key order"
+    },
+    {
+      "bom-ref": "pkg:pypi/ruff@0.17.6",
+      "type": "library",
+      "name": "ruff",
+      "version": "0.17.6",
+      "purl": "pkg:pypi/ruff@0.17.6",
+      "description": "An extremely fast Python linter and code formatter, written in Rust."
+    },
+    {
+      "bom-ref": "pkg:pypi/shellingham@1.5.4",
+      "type": "library",
+      "name": "shellingham",
+      "version": "1.5.4",
+      "purl": "pkg:pypi/shellingham@1.5.4",
+      "description": "Tool to Detect Surrounding Shell"
+    },
+    {
+      "bom-ref": "pkg:pypi/sortedcontainers@2.4.0",
+      "type": "library",
+      "name": "sortedcontainers",
+      "version": "2.4.0",
+      "purl": "pkg:pypi/sortedcontainers@2.4.0",
+      "description": "Sorted Containers -- Sorted List, Sorted Dict, Sorted Set"
+    },
+    {
+      "bom-ref": "pkg:pypi/syrupy@7.0.3",
+      "type": "library",
+      "name": "syrupy",
+      "version": "7.0.3",
+      "purl": "pkg:pypi/syrupy@7.0.3",
+      "description": "Pytest Snapshot Test Utility"
+    },
+    {
+      "bom-ref": "pkg:pypi/truststore@0.10.5",
+      "type": "library",
+      "name": "truststore",
+      "version": "0.10.5",
+      "purl": "pkg:pypi/truststore@0.10.5",
+      "description": "Verify certificates using native system trust stores"
+    },
+    {
+      "bom-ref": "pkg:pypi/typer@0.29.2",
+      "type": "library",
+      "name": "typer",
+      "version": "0.29.2",
+      "purl": "pkg:pypi/typer@0.29.2",
+      "description": "Typer, build great CLIs. Easy to code. Based on Python type hints."
+    },
+    {
+      "bom-ref": "pkg:pypi/types-certifi@2021.10.8.3",
+      "type": "library",
+      "name": "types-certifi",
+      "version": "2021.10.8.3",
+      "purl": "pkg:pypi/types-certifi@2021.10.8.3",
+      "description": "Typing stubs for certifi"
+    },
+    {
+      "bom-ref": "pkg:pypi/types-pyyaml@6.0.12.20261122",
+      "type": "library",
+      "name": "types-pyyaml",
+      "version": "6.0.12.20261122",
+      "purl": "pkg:pypi/types-pyyaml@6.0.12.20261122",
+      "description": "Typing stubs for PyYAML"
+    },
+    {
+      "bom-ref": "pkg:pypi/typing-extensions@4.16.0",
+      "type": "library",
+      "name": "typing-extensions",
+      "version": "4.16.0",
+      "purl": "pkg:pypi/typing-extensions@4.16.0",
+      "description": "Backported and Experimental Type Hints for Python 3.9+"
+    },
+    {
+      "bom-ref": "pkg:pypi/typing-inspection@0.4.5",
+      "type": "library",
+      "name": "typing-inspection",
+      "version": "0.4.5",
+      "purl": "pkg:pypi/typing-inspection@0.4.5",
+      "description": "Runtime typing introspection tools"
     }
   ],
-  "vulnerabilities": []
+  "dependencies": [
+    {
+      "ref": "app:openapi-generators/openapi-python-client",
+      "dependsOn": [
+        "pkg:pypi/annotated-doc@0.0.7",
+        "pkg:pypi/annotated-types@0.8.0",
+        "pkg:pypi/anyio@4.16.0",
+        "pkg:pypi/ast-serialize@0.13.1",
+        "pkg:pypi/attrs@26.1.0",
+        "pkg:pypi/colorama@0.4.6",
+        "pkg:pypi/coverage@7.17.5",
+        "pkg:pypi/h11@0.16.0",
+        "pkg:pypi/httpcore2@2.16.2",
+        "pkg:pypi/httpx2-jsfetch@1.0",
+        "pkg:pypi/httpx2@2.16.2",
+        "pkg:pypi/hypothesis@6.170.17",
+        "pkg:pypi/idna@3.20",
+        "pkg:pypi/iniconfig@2.3.1",
+        "pkg:pypi/jinja2@3.1.6",
+        "pkg:pypi/librt@0.17.0",
+        "pkg:pypi/markdown-it-py@4.3.0",
+        "pkg:pypi/markupsafe@3.0.4",
+        "pkg:pypi/mdurl@0.1.2",
+        "pkg:pypi/mypy-extensions@1.2.0",
+        "pkg:pypi/mypy@2.4.1",
+        "pkg:pypi/packaging@26.4",
+        "pkg:pypi/pathspec@1.1.1",
+        "pkg:pypi/pluggy@1.7.0",
+        "pkg:pypi/pydantic-core@2.50.5",
+        "pkg:pypi/pydantic@2.14.4",
+        "pkg:pypi/pygments@2.21.0",
+        "pkg:pypi/pytest-cov@7.1.0",
+        "pkg:pypi/pytest-mock@3.17.0",
+        "pkg:pypi/pytest@9.2.0",
+        "pkg:pypi/python-multipart@0.0.34",
+        "pkg:pypi/rich@15.0.0",
+        "pkg:pypi/ruamel-yaml@0.19.1",
+        "pkg:pypi/ruff@0.17.6",
+        "pkg:pypi/shellingham@1.5.4",
+        "pkg:pypi/sortedcontainers@2.4.0",
+        "pkg:pypi/syrupy@7.0.3",
+        "pkg:pypi/truststore@0.10.5",
+        "pkg:pypi/typer@0.29.2",
+        "pkg:pypi/types-certifi@2021.10.8.3",
+        "pkg:pypi/types-pyyaml@6.0.12.20261122",
+        "pkg:pypi/typing-extensions@4.16.0",
+        "pkg:pypi/typing-inspection@0.4.5"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/annotated-doc@0.0.7",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/annotated-types@0.8.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/anyio@4.16.0",
+      "dependsOn": [
+        "pkg:pypi/idna@3.20",
+        "pkg:pypi/typing-extensions@4.16.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/ast-serialize@0.13.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/attrs@26.1.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/colorama@0.4.6",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/coverage@7.17.5",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/h11@0.16.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/httpcore2@2.16.2",
+      "dependsOn": [
+        "pkg:pypi/h11@0.16.0",
+        "pkg:pypi/truststore@0.10.5"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/httpx2@2.16.2",
+      "dependsOn": [
+        "pkg:pypi/anyio@4.16.0",
+        "pkg:pypi/httpcore2@2.16.2",
+        "pkg:pypi/httpx2-jsfetch@1.0",
+        "pkg:pypi/idna@3.20",
+        "pkg:pypi/truststore@0.10.5",
+        "pkg:pypi/typing-extensions@4.16.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/httpx2-jsfetch@1.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/hypothesis@6.170.17",
+      "dependsOn": [
+        "pkg:pypi/sortedcontainers@2.4.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/idna@3.20",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/iniconfig@2.3.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/jinja2@3.1.6",
+      "dependsOn": [
+        "pkg:pypi/markupsafe@3.0.4"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/librt@0.17.0",
+      "dependsOn": [
+        "pkg:pypi/mypy-extensions@1.2.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/markdown-it-py@4.3.0",
+      "dependsOn": [
+        "pkg:pypi/mdurl@0.1.2"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/markupsafe@3.0.4",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/mdurl@0.1.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/mypy@2.4.1",
+      "dependsOn": [
+        "pkg:pypi/ast-serialize@0.13.1",
+        "pkg:pypi/librt@0.17.0",
+        "pkg:pypi/mypy-extensions@1.2.0",
+        "pkg:pypi/pathspec@1.1.1",
+        "pkg:pypi/typing-extensions@4.16.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/mypy-extensions@1.2.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/packaging@26.4",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/pathspec@1.1.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/pluggy@1.7.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/pydantic@2.14.4",
+      "dependsOn": [
+        "pkg:pypi/annotated-types@0.8.0",
+        "pkg:pypi/pydantic-core@2.50.5",
+        "pkg:pypi/typing-extensions@4.16.0",
+        "pkg:pypi/typing-inspection@0.4.5"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/pydantic-core@2.50.5",
+      "dependsOn": [
+        "pkg:pypi/typing-extensions@4.16.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/pygments@2.21.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/pytest@9.2.0",
+      "dependsOn": [
+        "pkg:pypi/colorama@0.4.6",
+        "pkg:pypi/iniconfig@2.3.1",
+        "pkg:pypi/packaging@26.4",
+        "pkg:pypi/pluggy@1.7.0",
+        "pkg:pypi/pygments@2.21.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/pytest-cov@7.1.0",
+      "dependsOn": [
+        "pkg:pypi/coverage@7.17.5",
+        "pkg:pypi/pluggy@1.7.0",
+        "pkg:pypi/pytest@9.2.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/pytest-mock@3.17.0",
+      "dependsOn": [
+        "pkg:pypi/pytest@9.2.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/python-multipart@0.0.34",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/rich@15.0.0",
+      "dependsOn": [
+        "pkg:pypi/markdown-it-py@4.3.0",
+        "pkg:pypi/pygments@2.21.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/ruamel-yaml@0.19.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/ruff@0.17.6",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/shellingham@1.5.4",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/sortedcontainers@2.4.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/syrupy@7.0.3",
+      "dependsOn": [
+        "pkg:pypi/pytest@9.2.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/truststore@0.10.5",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/typer@0.29.2",
+      "dependsOn": [
+        "pkg:pypi/annotated-doc@0.0.7",
+        "pkg:pypi/colorama@0.4.6",
+        "pkg:pypi/pydantic@2.14.4",
+        "pkg:pypi/rich@15.0.0",
+        "pkg:pypi/shellingham@1.5.4"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/types-certifi@2021.10.8.3",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/types-pyyaml@6.0.12.20261122",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/typing-extensions@4.16.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/typing-inspection@0.4.5",
+      "dependsOn": [
+        "pkg:pypi/typing-extensions@4.16.0"
+      ]
+    }
+  ]
 }

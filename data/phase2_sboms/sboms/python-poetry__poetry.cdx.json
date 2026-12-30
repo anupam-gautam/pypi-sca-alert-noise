@@ -2,10 +2,10 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:f58b9959-003a-4bc5-a684-4fa8c19d4b16",
+  "serialNumber": "urn:uuid:4b5202e3-57d1-4e6b-bae4-c9cac49f138a",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-30T16:00:26+00:00",
+    "timestamp": "2026-12-30T16:09:25+00:00",
     "tools": {
       "components": [
         {
@@ -20,7 +20,7 @@
       ]
     },
     "component": {
-      "bom-ref": "cc632338-9812-4595-a455-84c8b0eeb8f8",
+      "bom-ref": "dbb271a5-b6af-4fcd-943d-895da6b50d25",
       "type": "application",
       "name": "/workspace/data/phase2_sboms/lockfiles/python-poetry__poetry",
       "properties": [
@@ -33,7 +33,7 @@
   },
   "components": [
     {
-      "bom-ref": "1197746b-e5aa-4341-9304-e945fc0c6884",
+      "bom-ref": "f804c24b-ef20-463b-84ab-c4b62ee66280",
       "type": "application",
       "name": "poetry.lock",
       "properties": [
@@ -951,7 +951,13 @@
   ],
   "dependencies": [
     {
-      "ref": "1197746b-e5aa-4341-9304-e945fc0c6884",
+      "ref": "dbb271a5-b6af-4fcd-943d-895da6b50d25",
+      "dependsOn": [
+        "f804c24b-ef20-463b-84ab-c4b62ee66280"
+      ]
+    },
+    {
+      "ref": "f804c24b-ef20-463b-84ab-c4b62ee66280",
       "dependsOn": [
         "pkg:pypi/build@1.6.1",
         "pkg:pypi/cachecontrol@0.14.4",
@@ -970,12 +976,6 @@
         "pkg:pypi/trove-classifiers@2026.9.21.13",
         "pkg:pypi/virtualenv@21.15.6",
         "pkg:pypi/xattr@1.3.0"
-      ]
-    },
-    {
-      "ref": "cc632338-9812-4595-a455-84c8b0eeb8f8",
-      "dependsOn": [
-        "1197746b-e5aa-4341-9304-e945fc0c6884"
       ]
     },
     {

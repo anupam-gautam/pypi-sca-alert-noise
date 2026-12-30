@@ -2,10 +2,10 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:301958eb-d54b-472c-9f3a-9a62bafeb3f0",
+  "serialNumber": "urn:uuid:ff756fd9-6d6b-4266-9642-798b8d7e65a7",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-30T16:01:02+00:00",
+    "timestamp": "2026-12-30T16:09:47+00:00",
     "tools": {
       "components": [
         {
@@ -20,7 +20,7 @@
       ]
     },
     "component": {
-      "bom-ref": "a80a4428-4b65-4754-9b88-e4c58f5a8487",
+      "bom-ref": "0a3ff677-5308-41e3-8a8b-c5992ae4e71b",
       "type": "application",
       "name": "/workspace/data/phase2_sboms/lockfiles/koldakov__futuramaapi",
       "properties": [
@@ -33,7 +33,7 @@
   },
   "components": [
     {
-      "bom-ref": "ff35e876-a59b-4df3-81ab-8877d5db7844",
+      "bom-ref": "13396a59-65eb-4368-97c9-1fb4bae5e519",
       "type": "application",
       "name": "uv.lock",
       "properties": [
@@ -1223,13 +1223,13 @@
   ],
   "dependencies": [
     {
-      "ref": "a80a4428-4b65-4754-9b88-e4c58f5a8487",
+      "ref": "0a3ff677-5308-41e3-8a8b-c5992ae4e71b",
       "dependsOn": [
-        "ff35e876-a59b-4df3-81ab-8877d5db7844"
+        "13396a59-65eb-4368-97c9-1fb4bae5e519"
       ]
     },
     {
-      "ref": "ff35e876-a59b-4df3-81ab-8877d5db7844",
+      "ref": "13396a59-65eb-4368-97c9-1fb4bae5e519",
       "dependsOn": [
         "pkg:pypi/futuramaapi@1.13.15"
       ]

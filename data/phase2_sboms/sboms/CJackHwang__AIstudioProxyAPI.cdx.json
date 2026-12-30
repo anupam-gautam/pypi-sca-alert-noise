@@ -2,10 +2,10 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:a6a33906-43af-4bc6-89a3-cbbd5d20f576",
+  "serialNumber": "urn:uuid:fae4e3a6-8db4-4416-a507-78a1990a2306",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-30T16:00:28+00:00",
+    "timestamp": "2026-12-30T16:09:26+00:00",
     "tools": {
       "components": [
         {
@@ -20,7 +20,7 @@
       ]
     },
     "component": {
-      "bom-ref": "c9116e9d-d3da-4569-9923-b1d57d850352",
+      "bom-ref": "fbbe2a94-cff8-4797-9a77-5c2e973e8166",
       "type": "application",
       "name": "/workspace/data/phase2_sboms/lockfiles/CJackHwang__AIstudioProxyAPI",
       "properties": [
@@ -33,7 +33,7 @@
   },
   "components": [
     {
-      "bom-ref": "d86a2062-a76b-4f3d-95bd-906828149c27",
+      "bom-ref": "be0cdc07-9870-4b67-abd8-3aca68128114",
       "type": "application",
       "name": "poetry.lock",
       "properties": [
@@ -1240,13 +1240,7 @@
   ],
   "dependencies": [
     {
-      "ref": "c9116e9d-d3da-4569-9923-b1d57d850352",
-      "dependsOn": [
-        "d86a2062-a76b-4f3d-95bd-906828149c27"
-      ]
-    },
-    {
-      "ref": "d86a2062-a76b-4f3d-95bd-906828149c27",
+      "ref": "be0cdc07-9870-4b67-abd8-3aca68128114",
       "dependsOn": [
         "pkg:pypi/aiosocks@0.2.6",
         "pkg:pypi/camoufox@0.4.11",
@@ -1262,6 +1256,12 @@
         "pkg:pypi/uvicorn@0.29.0",
         "pkg:pypi/uvloop@0.22.1",
         "pkg:pypi/websockets@12.0"
+      ]
+    },
+    {
+      "ref": "fbbe2a94-cff8-4797-9a77-5c2e973e8166",
+      "dependsOn": [
+        "be0cdc07-9870-4b67-abd8-3aca68128114"
       ]
     },
     {

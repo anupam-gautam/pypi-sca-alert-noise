@@ -2,10 +2,10 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:cbee01fd-0b53-41dc-88ae-9eca91751f95",
+  "serialNumber": "urn:uuid:31bf01c8-32cc-49b9-937d-6745377827d6",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-30T16:00:52+00:00",
+    "timestamp": "2026-12-30T16:09:42+00:00",
     "tools": {
       "components": [
         {
@@ -20,7 +20,7 @@
       ]
     },
     "component": {
-      "bom-ref": "bb8a4bcc-d586-4959-bb41-98bc5717ddd3",
+      "bom-ref": "cafb0bf2-29f5-4be8-bf19-2c750b630848",
       "type": "application",
       "name": "/workspace/data/phase2_sboms/lockfiles/EnhancedJax__Bagels",
       "properties": [
@@ -33,7 +33,7 @@
   },
   "components": [
     {
-      "bom-ref": "a76fada5-41e2-4beb-8c68-2792c08d86d2",
+      "bom-ref": "3e33dfab-1495-4f9a-b40f-61d478ef5af7",
       "type": "application",
       "name": "uv.lock",
       "properties": [
@@ -832,15 +832,15 @@
   ],
   "dependencies": [
     {
-      "ref": "a76fada5-41e2-4beb-8c68-2792c08d86d2",
+      "ref": "3e33dfab-1495-4f9a-b40f-61d478ef5af7",
       "dependsOn": [
         "pkg:pypi/bagels@0.3.12"
       ]
     },
     {
-      "ref": "bb8a4bcc-d586-4959-bb41-98bc5717ddd3",
+      "ref": "cafb0bf2-29f5-4be8-bf19-2c750b630848",
       "dependsOn": [
-        "a76fada5-41e2-4beb-8c68-2792c08d86d2"
+        "3e33dfab-1495-4f9a-b40f-61d478ef5af7"
       ]
     },
     {

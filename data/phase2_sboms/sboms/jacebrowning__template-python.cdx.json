@@ -2,10 +2,10 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:ec4f2424-ab66-4b0c-8b88-9befb03a6b02",
+  "serialNumber": "urn:uuid:0cbf13fb-4562-4c48-8aad-f6936f0a6ba0",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-30T16:00:38+00:00",
+    "timestamp": "2026-12-30T16:09:33+00:00",
     "tools": {
       "components": [
         {
@@ -20,7 +20,7 @@
       ]
     },
     "component": {
-      "bom-ref": "e1ac36ca-4b83-4a78-bd2c-96d8c7424329",
+      "bom-ref": "febe5d31-3cb9-42d4-bd4d-69709b7bee9d",
       "type": "application",
       "name": "/workspace/data/phase2_sboms/lockfiles/jacebrowning__template-python",
       "properties": [
@@ -33,7 +33,7 @@
   },
   "components": [
     {
-      "bom-ref": "777200bf-ea3d-424f-a54d-d6151a20e667",
+      "bom-ref": "f16ec1fc-f690-4d5c-b60c-a37c32baa4be",
       "type": "application",
       "name": "poetry.lock",
       "properties": [
@@ -594,7 +594,7 @@
   ],
   "dependencies": [
     {
-      "ref": "777200bf-ea3d-424f-a54d-d6151a20e667",
+      "ref": "f16ec1fc-f690-4d5c-b60c-a37c32baa4be",
       "dependsOn": [
         "pkg:pypi/black@23.1.0",
         "pkg:pypi/cookiecutter@2.6.0",
@@ -603,9 +603,9 @@
       ]
     },
     {
-      "ref": "e1ac36ca-4b83-4a78-bd2c-96d8c7424329",
+      "ref": "febe5d31-3cb9-42d4-bd4d-69709b7bee9d",
       "dependsOn": [
-        "777200bf-ea3d-424f-a54d-d6151a20e667"
+        "f16ec1fc-f690-4d5c-b60c-a37c32baa4be"
       ]
     },
     {

@@ -1,42 +1,1840 @@
 {
-  "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
+  "$schema": "http://cyclonedx.org/schema/bom-1.5.schema.json",
   "bomFormat": "CycloneDX",
-  "specVersion": "1.7",
-  "serialNumber": "urn:uuid:5906d743-8767-49bc-8e25-eb34a5905381",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:3884a96e-8fcb-59c0-b90f-c3cea70ac120",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-30T16:00:25+00:00",
-    "tools": {
-      "components": [
-        {
-          "type": "application",
-          "manufacturer": {
-            "name": "Aqua Security Software Ltd."
-          },
-          "group": "aquasecurity",
-          "name": "trivy",
-          "version": "0.77.0"
-        }
-      ]
-    },
+    "timestamp": "2026-12-30T16:09:24Z",
+    "tools": [
+      {
+        "vendor": "phase2-curation",
+        "name": "pdm_to_cyclonedx",
+        "version": "1.0.0"
+      }
+    ],
     "component": {
-      "bom-ref": "8ebe2882-5c0d-453f-8b09-3f4b2b0a515d",
+      "bom-ref": "app:HornCopper/Inkar-Suki",
       "type": "application",
-      "name": "/workspace/data/phase2_sboms/lockfiles/HornCopper__Inkar-Suki",
-      "properties": [
-        {
-          "name": "aquasecurity:trivy:SchemaVersion",
-          "value": "2"
-        }
-      ]
+      "name": "HornCopper/Inkar-Suki"
     }
   },
-  "components": [],
-  "dependencies": [
+  "components": [
     {
-      "ref": "8ebe2882-5c0d-453f-8b09-3f4b2b0a515d",
-      "dependsOn": []
+      "bom-ref": "pkg:pypi/aiohappyeyeballs@2.4.3",
+      "type": "library",
+      "name": "aiohappyeyeballs",
+      "version": "2.4.3",
+      "purl": "pkg:pypi/aiohappyeyeballs@2.4.3",
+      "description": "Happy Eyeballs for asyncio"
+    },
+    {
+      "bom-ref": "pkg:pypi/aiohttp@3.11.6",
+      "type": "library",
+      "name": "aiohttp",
+      "version": "3.11.6",
+      "purl": "pkg:pypi/aiohttp@3.11.6",
+      "description": "Async http client/server framework (asyncio)"
+    },
+    {
+      "bom-ref": "pkg:pypi/aiosignal@1.3.1",
+      "type": "library",
+      "name": "aiosignal",
+      "version": "1.3.1",
+      "purl": "pkg:pypi/aiosignal@1.3.1",
+      "description": "aiosignal: a list of registered asynchronous callbacks"
+    },
+    {
+      "bom-ref": "pkg:pypi/annotated-types@0.7.0",
+      "type": "library",
+      "name": "annotated-types",
+      "version": "0.7.0",
+      "purl": "pkg:pypi/annotated-types@0.7.0",
+      "description": "Reusable constraint types to use with typing.Annotated"
+    },
+    {
+      "bom-ref": "pkg:pypi/anyio@4.4.0",
+      "type": "library",
+      "name": "anyio",
+      "version": "4.4.0",
+      "purl": "pkg:pypi/anyio@4.4.0",
+      "description": "High level compatibility layer for multiple asynchronous event loop implementations"
+    },
+    {
+      "bom-ref": "pkg:pypi/apscheduler@3.10.4",
+      "type": "library",
+      "name": "apscheduler",
+      "version": "3.10.4",
+      "purl": "pkg:pypi/apscheduler@3.10.4",
+      "description": "In-process task scheduler with Cron-like capabilities"
+    },
+    {
+      "bom-ref": "pkg:pypi/arclet-alconna@1.8.29",
+      "type": "library",
+      "name": "arclet-alconna",
+      "version": "1.8.29",
+      "purl": "pkg:pypi/arclet-alconna@1.8.29",
+      "description": "A High-performance, Generality, Humane Command Line Arguments Parser Library."
+    },
+    {
+      "bom-ref": "pkg:pypi/arclet-alconna-tools@0.7.9",
+      "type": "library",
+      "name": "arclet-alconna-tools",
+      "version": "0.7.9",
+      "purl": "pkg:pypi/arclet-alconna-tools@0.7.9",
+      "description": "Builtin Tools for Alconna"
+    },
+    {
+      "bom-ref": "pkg:pypi/arrow@1.3.0",
+      "type": "library",
+      "name": "arrow",
+      "version": "1.3.0",
+      "purl": "pkg:pypi/arrow@1.3.0",
+      "description": "Better dates & times for Python"
+    },
+    {
+      "bom-ref": "pkg:pypi/async-timeout@5.0.1",
+      "type": "library",
+      "name": "async-timeout",
+      "version": "5.0.1",
+      "purl": "pkg:pypi/async-timeout@5.0.1",
+      "description": "Timeout context manager for asyncio programs"
+    },
+    {
+      "bom-ref": "pkg:pypi/asyncio-dgram@3.0.0",
+      "type": "library",
+      "name": "asyncio-dgram",
+      "version": "3.0.0",
+      "purl": "pkg:pypi/asyncio-dgram@3.0.0",
+      "description": "Higher level Datagram support for Asyncio"
+    },
+    {
+      "bom-ref": "pkg:pypi/attrs@24.2.0",
+      "type": "library",
+      "name": "attrs",
+      "version": "24.2.0",
+      "purl": "pkg:pypi/attrs@24.2.0",
+      "description": "Classes Without Boilerplate"
+    },
+    {
+      "bom-ref": "pkg:pypi/beautifulsoup4@4.12.3",
+      "type": "library",
+      "name": "beautifulsoup4",
+      "version": "4.12.3",
+      "purl": "pkg:pypi/beautifulsoup4@4.12.3",
+      "description": "Screen-scraping library"
+    },
+    {
+      "bom-ref": "pkg:pypi/binaryornot@0.4.4",
+      "type": "library",
+      "name": "binaryornot",
+      "version": "0.4.4",
+      "purl": "pkg:pypi/binaryornot@0.4.4",
+      "description": "Ultra-lightweight pure Python package to check if a file is binary or text."
+    },
+    {
+      "bom-ref": "pkg:pypi/cashews@7.3.1",
+      "type": "library",
+      "name": "cashews",
+      "version": "7.3.1",
+      "purl": "pkg:pypi/cashews@7.3.1",
+      "description": "cache tools with async power"
+    },
+    {
+      "bom-ref": "pkg:pypi/certifi@2024.8.30",
+      "type": "library",
+      "name": "certifi",
+      "version": "2024.8.30",
+      "purl": "pkg:pypi/certifi@2024.8.30",
+      "description": "Python package for providing Mozilla's CA Bundle."
+    },
+    {
+      "bom-ref": "pkg:pypi/cffi@2.1.1",
+      "type": "library",
+      "name": "cffi",
+      "version": "2.1.1",
+      "purl": "pkg:pypi/cffi@2.1.1",
+      "description": "Foreign Function Interface for Python calling C code."
+    },
+    {
+      "bom-ref": "pkg:pypi/chardet@5.2.0",
+      "type": "library",
+      "name": "chardet",
+      "version": "5.2.0",
+      "purl": "pkg:pypi/chardet@5.2.0",
+      "description": "Universal encoding detector for Python 3"
+    },
+    {
+      "bom-ref": "pkg:pypi/charset-normalizer@3.3.2",
+      "type": "library",
+      "name": "charset-normalizer",
+      "version": "3.3.2",
+      "purl": "pkg:pypi/charset-normalizer@3.3.2",
+      "description": "The Real First Universal Charset Detector. Open, modern and actively maintained alternative to Chardet."
+    },
+    {
+      "bom-ref": "pkg:pypi/click@8.1.7",
+      "type": "library",
+      "name": "click",
+      "version": "8.1.7",
+      "purl": "pkg:pypi/click@8.1.7",
+      "description": "Composable command line interface toolkit"
+    },
+    {
+      "bom-ref": "pkg:pypi/colorama@0.4.6",
+      "type": "library",
+      "name": "colorama",
+      "version": "0.4.6",
+      "purl": "pkg:pypi/colorama@0.4.6",
+      "description": "Cross-platform colored terminal text."
+    },
+    {
+      "bom-ref": "pkg:pypi/contourpy@1.3.0",
+      "type": "library",
+      "name": "contourpy",
+      "version": "1.3.0",
+      "purl": "pkg:pypi/contourpy@1.3.0",
+      "description": "Python library for calculating contours of 2D quadrilateral grids"
+    },
+    {
+      "bom-ref": "pkg:pypi/cookiecutter@2.6.0",
+      "type": "library",
+      "name": "cookiecutter",
+      "version": "2.6.0",
+      "purl": "pkg:pypi/cookiecutter@2.6.0",
+      "description": "A command-line utility that creates projects from project templates, e.g. creating a Python package project from a Python package project template."
+    },
+    {
+      "bom-ref": "pkg:pypi/croterline@1.0.10",
+      "type": "library",
+      "name": "croterline",
+      "version": "1.0.10",
+      "purl": "pkg:pypi/croterline@1.0.10",
+      "description": "Default template for PDM package"
+    },
+    {
+      "bom-ref": "pkg:pypi/cryptography@48.0.1",
+      "type": "library",
+      "name": "cryptography",
+      "version": "48.0.1",
+      "purl": "pkg:pypi/cryptography@48.0.1",
+      "description": "cryptography is a package which provides cryptographic recipes and primitives to Python developers."
+    },
+    {
+      "bom-ref": "pkg:pypi/cycler@0.12.1",
+      "type": "library",
+      "name": "cycler",
+      "version": "0.12.1",
+      "purl": "pkg:pypi/cycler@0.12.1",
+      "description": "Composable style cycles"
+    },
+    {
+      "bom-ref": "pkg:pypi/distlib@0.3.8",
+      "type": "library",
+      "name": "distlib",
+      "version": "0.3.8",
+      "purl": "pkg:pypi/distlib@0.3.8",
+      "description": "Distribution utilities"
+    },
+    {
+      "bom-ref": "pkg:pypi/dnspython@2.8.0",
+      "type": "library",
+      "name": "dnspython",
+      "version": "2.8.0",
+      "purl": "pkg:pypi/dnspython@2.8.0",
+      "description": "DNS toolkit"
+    },
+    {
+      "bom-ref": "pkg:pypi/exceptiongroup@1.2.2",
+      "type": "library",
+      "name": "exceptiongroup",
+      "version": "1.2.2",
+      "purl": "pkg:pypi/exceptiongroup@1.2.2",
+      "description": "Backport of PEP 654 (exception groups)"
+    },
+    {
+      "bom-ref": "pkg:pypi/fastapi@0.115.0",
+      "type": "library",
+      "name": "fastapi",
+      "version": "0.115.0",
+      "purl": "pkg:pypi/fastapi@0.115.0",
+      "description": "FastAPI framework, high performance, easy to learn, fast to code, ready for production"
+    },
+    {
+      "bom-ref": "pkg:pypi/filelock@3.16.1",
+      "type": "library",
+      "name": "filelock",
+      "version": "3.16.1",
+      "purl": "pkg:pypi/filelock@3.16.1",
+      "description": "A platform independent file lock."
+    },
+    {
+      "bom-ref": "pkg:pypi/fonttools@4.53.1",
+      "type": "library",
+      "name": "fonttools",
+      "version": "4.53.1",
+      "purl": "pkg:pypi/fonttools@4.53.1",
+      "description": "Tools to manipulate font files"
+    },
+    {
+      "bom-ref": "pkg:pypi/frozenlist@1.5.0",
+      "type": "library",
+      "name": "frozenlist",
+      "version": "1.5.0",
+      "purl": "pkg:pypi/frozenlist@1.5.0",
+      "description": "A list-like structure which implements collections.abc.MutableSequence"
+    },
+    {
+      "bom-ref": "pkg:pypi/gitdb@4.0.11",
+      "type": "library",
+      "name": "gitdb",
+      "version": "4.0.11",
+      "purl": "pkg:pypi/gitdb@4.0.11",
+      "description": "Git Object Database"
+    },
+    {
+      "bom-ref": "pkg:pypi/gitpython@3.1.43",
+      "type": "library",
+      "name": "gitpython",
+      "version": "3.1.43",
+      "purl": "pkg:pypi/gitpython@3.1.43",
+      "description": "GitPython is a Python library used to interact with Git repositories"
+    },
+    {
+      "bom-ref": "pkg:pypi/greenlet@3.0.3",
+      "type": "library",
+      "name": "greenlet",
+      "version": "3.0.3",
+      "purl": "pkg:pypi/greenlet@3.0.3",
+      "description": "Lightweight in-process concurrent programming"
+    },
+    {
+      "bom-ref": "pkg:pypi/h11@0.14.0",
+      "type": "library",
+      "name": "h11",
+      "version": "0.14.0",
+      "purl": "pkg:pypi/h11@0.14.0",
+      "description": "A pure-Python, bring-your-own-I/O implementation of HTTP/1.1"
+    },
+    {
+      "bom-ref": "pkg:pypi/h2@4.4.1",
+      "type": "library",
+      "name": "h2",
+      "version": "4.4.1",
+      "purl": "pkg:pypi/h2@4.4.1",
+      "description": "Pure-Python HTTP/2 protocol implementation"
+    },
+    {
+      "bom-ref": "pkg:pypi/hpack@4.2.0",
+      "type": "library",
+      "name": "hpack",
+      "version": "4.2.0",
+      "purl": "pkg:pypi/hpack@4.2.0",
+      "description": "Pure-Python HPACK header encoding"
+    },
+    {
+      "bom-ref": "pkg:pypi/httpcore@1.0.5",
+      "type": "library",
+      "name": "httpcore",
+      "version": "1.0.5",
+      "purl": "pkg:pypi/httpcore@1.0.5",
+      "description": "A minimal low-level HTTP client."
+    },
+    {
+      "bom-ref": "pkg:pypi/httptools@0.6.1",
+      "type": "library",
+      "name": "httptools",
+      "version": "0.6.1",
+      "purl": "pkg:pypi/httptools@0.6.1",
+      "description": "A collection of framework independent HTTP protocol utils."
+    },
+    {
+      "bom-ref": "pkg:pypi/httpx@0.28.1",
+      "type": "library",
+      "name": "httpx",
+      "version": "0.28.1",
+      "purl": "pkg:pypi/httpx@0.28.1",
+      "description": "The next generation HTTP client."
+    },
+    {
+      "bom-ref": "pkg:pypi/hyperframe@6.1.0",
+      "type": "library",
+      "name": "hyperframe",
+      "version": "6.1.0",
+      "purl": "pkg:pypi/hyperframe@6.1.0",
+      "description": "Pure-Python HTTP/2 framing"
+    },
+    {
+      "bom-ref": "pkg:pypi/idna@3.10",
+      "type": "library",
+      "name": "idna",
+      "version": "3.10",
+      "purl": "pkg:pypi/idna@3.10",
+      "description": "Internationalized Domain Names in Applications (IDNA)"
+    },
+    {
+      "bom-ref": "pkg:pypi/importlib-metadata@8.5.0",
+      "type": "library",
+      "name": "importlib-metadata",
+      "version": "8.5.0",
+      "purl": "pkg:pypi/importlib-metadata@8.5.0",
+      "description": "Read metadata from Python packages"
+    },
+    {
+      "bom-ref": "pkg:pypi/jinja2@3.1.4",
+      "type": "library",
+      "name": "jinja2",
+      "version": "3.1.4",
+      "purl": "pkg:pypi/jinja2@3.1.4",
+      "description": "A very fast and expressive template engine."
+    },
+    {
+      "bom-ref": "pkg:pypi/kiwisolver@1.4.7",
+      "type": "library",
+      "name": "kiwisolver",
+      "version": "1.4.7",
+      "purl": "pkg:pypi/kiwisolver@1.4.7",
+      "description": "A fast implementation of the Cassowary constraint solver"
+    },
+    {
+      "bom-ref": "pkg:pypi/liteyukibot@6.3.16",
+      "type": "library",
+      "name": "liteyukibot",
+      "version": "6.3.16",
+      "purl": "pkg:pypi/liteyukibot@6.3.16",
+      "description": "A lightweight bot process management framework and application."
+    },
+    {
+      "bom-ref": "pkg:pypi/loguru@0.7.2",
+      "type": "library",
+      "name": "loguru",
+      "version": "0.7.2",
+      "purl": "pkg:pypi/loguru@0.7.2",
+      "description": "Python logging made (stupidly) simple"
+    },
+    {
+      "bom-ref": "pkg:pypi/magicoca@1.0.7",
+      "type": "library",
+      "name": "magicoca",
+      "version": "1.0.7",
+      "purl": "pkg:pypi/magicoca@1.0.7",
+      "description": "A communication library for Python"
+    },
+    {
+      "bom-ref": "pkg:pypi/markdown-it-py@3.0.0",
+      "type": "library",
+      "name": "markdown-it-py",
+      "version": "3.0.0",
+      "purl": "pkg:pypi/markdown-it-py@3.0.0",
+      "description": "Python port of markdown-it. Markdown parsing, done right!"
+    },
+    {
+      "bom-ref": "pkg:pypi/markupsafe@2.1.5",
+      "type": "library",
+      "name": "markupsafe",
+      "version": "2.1.5",
+      "purl": "pkg:pypi/markupsafe@2.1.5",
+      "description": "Safely add untrusted strings to HTML/XML markup."
+    },
+    {
+      "bom-ref": "pkg:pypi/matplotlib@3.9.2",
+      "type": "library",
+      "name": "matplotlib",
+      "version": "3.9.2",
+      "purl": "pkg:pypi/matplotlib@3.9.2",
+      "description": "Python plotting package"
+    },
+    {
+      "bom-ref": "pkg:pypi/mcstatus@14.2.0",
+      "type": "library",
+      "name": "mcstatus",
+      "version": "14.2.0",
+      "purl": "pkg:pypi/mcstatus@14.2.0",
+      "description": "A library to query Minecraft Servers for their status and capabilities."
+    },
+    {
+      "bom-ref": "pkg:pypi/mdurl@0.1.2",
+      "type": "library",
+      "name": "mdurl",
+      "version": "0.1.2",
+      "purl": "pkg:pypi/mdurl@0.1.2",
+      "description": "Markdown URL utilities"
+    },
+    {
+      "bom-ref": "pkg:pypi/msgpack@1.1.0",
+      "type": "library",
+      "name": "msgpack",
+      "version": "1.1.0",
+      "purl": "pkg:pypi/msgpack@1.1.0",
+      "description": "MessagePack serializer"
+    },
+    {
+      "bom-ref": "pkg:pypi/multidict@6.1.0",
+      "type": "library",
+      "name": "multidict",
+      "version": "6.1.0",
+      "purl": "pkg:pypi/multidict@6.1.0",
+      "description": "multidict implementation"
+    },
+    {
+      "bom-ref": "pkg:pypi/nb-cli@1.4.2",
+      "type": "library",
+      "name": "nb-cli",
+      "version": "1.4.2",
+      "purl": "pkg:pypi/nb-cli@1.4.2",
+      "description": "CLI for nonebot2"
+    },
+    {
+      "bom-ref": "pkg:pypi/nepattern@0.7.6",
+      "type": "library",
+      "name": "nepattern",
+      "version": "0.7.6",
+      "purl": "pkg:pypi/nepattern@0.7.6",
+      "description": "a complex pattern, support typing"
+    },
+    {
+      "bom-ref": "pkg:pypi/nonebot-adapter-onebot@2.4.5",
+      "type": "library",
+      "name": "nonebot-adapter-onebot",
+      "version": "2.4.5",
+      "purl": "pkg:pypi/nonebot-adapter-onebot@2.4.5",
+      "description": "OneBot(CQHTTP) adapter for nonebot2"
+    },
+    {
+      "bom-ref": "pkg:pypi/nonebot-adapter-qq@1.7.3",
+      "type": "library",
+      "name": "nonebot-adapter-qq",
+      "version": "1.7.3",
+      "purl": "pkg:pypi/nonebot-adapter-qq@1.7.3",
+      "description": "QQ adapter for nonebot2"
+    },
+    {
+      "bom-ref": "pkg:pypi/nonebot-plugin-alconna@0.52.2",
+      "type": "library",
+      "name": "nonebot-plugin-alconna",
+      "version": "0.52.2",
+      "purl": "pkg:pypi/nonebot-plugin-alconna@0.52.2",
+      "description": "Alconna Adapter for Nonebot"
+    },
+    {
+      "bom-ref": "pkg:pypi/nonebot-plugin-apscheduler@0.5.0",
+      "type": "library",
+      "name": "nonebot-plugin-apscheduler",
+      "version": "0.5.0",
+      "purl": "pkg:pypi/nonebot-plugin-apscheduler@0.5.0",
+      "description": "APScheduler Support for NoneBot2"
+    },
+    {
+      "bom-ref": "pkg:pypi/nonebot-plugin-handle@0.4.1",
+      "type": "library",
+      "name": "nonebot-plugin-handle",
+      "version": "0.4.1",
+      "purl": "pkg:pypi/nonebot-plugin-handle@0.4.1",
+      "description": "Nonebot2 \u6c49\u5b57Wordle \u63d2\u4ef6"
+    },
+    {
+      "bom-ref": "pkg:pypi/nonebot-plugin-liteyukibot@0.1.9",
+      "type": "library",
+      "name": "nonebot-plugin-liteyukibot",
+      "version": "0.1.9",
+      "purl": "pkg:pypi/nonebot-plugin-liteyukibot@0.1.9",
+      "description": "nonebot-plugin-liteyukibot"
+    },
+    {
+      "bom-ref": "pkg:pypi/nonebot-plugin-session@0.3.2",
+      "type": "library",
+      "name": "nonebot-plugin-session",
+      "version": "0.3.2",
+      "purl": "pkg:pypi/nonebot-plugin-session@0.3.2",
+      "description": "Nonebot2 \u4f1a\u8bdd\u4fe1\u606f\u63d0\u53d6\u4e0e\u4f1a\u8bddid\u5b9a\u4e49"
+    },
+    {
+      "bom-ref": "pkg:pypi/nonebot-plugin-waiter@0.8.0",
+      "type": "library",
+      "name": "nonebot-plugin-waiter",
+      "version": "0.8.0",
+      "purl": "pkg:pypi/nonebot-plugin-waiter@0.8.0",
+      "description": "An alternative for got-and-reject in Nonebot"
+    },
+    {
+      "bom-ref": "pkg:pypi/nonebot2@2.5.0",
+      "type": "library",
+      "name": "nonebot2",
+      "version": "2.5.0",
+      "purl": "pkg:pypi/nonebot2@2.5.0",
+      "description": "An asynchronous python bot framework."
+    },
+    {
+      "bom-ref": "pkg:pypi/noneprompt@0.1.9",
+      "type": "library",
+      "name": "noneprompt",
+      "version": "0.1.9",
+      "purl": "pkg:pypi/noneprompt@0.1.9",
+      "description": "Prompt toolkit for console interaction"
+    },
+    {
+      "bom-ref": "pkg:pypi/numpy@2.0.2",
+      "type": "library",
+      "name": "numpy",
+      "version": "2.0.2",
+      "purl": "pkg:pypi/numpy@2.0.2",
+      "description": "Fundamental package for array computing in Python"
+    },
+    {
+      "bom-ref": "pkg:pypi/packaging@24.1",
+      "type": "library",
+      "name": "packaging",
+      "version": "24.1",
+      "purl": "pkg:pypi/packaging@24.1",
+      "description": "Core utilities for Python packages"
+    },
+    {
+      "bom-ref": "pkg:pypi/pdm-backend@2.4.3",
+      "type": "library",
+      "name": "pdm-backend",
+      "version": "2.4.3",
+      "purl": "pkg:pypi/pdm-backend@2.4.3",
+      "description": "The build backend used by PDM that supports latest packaging standards"
+    },
+    {
+      "bom-ref": "pkg:pypi/pillow@10.0.0",
+      "type": "library",
+      "name": "pillow",
+      "version": "10.0.0",
+      "purl": "pkg:pypi/pillow@10.0.0",
+      "description": "Python Imaging Library (Fork)"
+    },
+    {
+      "bom-ref": "pkg:pypi/platformdirs@4.3.6",
+      "type": "library",
+      "name": "platformdirs",
+      "version": "4.3.6",
+      "purl": "pkg:pypi/platformdirs@4.3.6",
+      "description": "A small Python package for determining appropriate platform-specific dirs, e.g. a `user data dir`."
+    },
+    {
+      "bom-ref": "pkg:pypi/playwright@1.47.0",
+      "type": "library",
+      "name": "playwright",
+      "version": "1.47.0",
+      "purl": "pkg:pypi/playwright@1.47.0",
+      "description": "A high-level API to automate web browsers"
+    },
+    {
+      "bom-ref": "pkg:pypi/prompt-toolkit@3.0.47",
+      "type": "library",
+      "name": "prompt-toolkit",
+      "version": "3.0.47",
+      "purl": "pkg:pypi/prompt-toolkit@3.0.47",
+      "description": "Library for building powerful interactive command lines in Python"
+    },
+    {
+      "bom-ref": "pkg:pypi/propcache@0.5.4",
+      "type": "library",
+      "name": "propcache",
+      "version": "0.5.4",
+      "purl": "pkg:pypi/propcache@0.5.4",
+      "description": "Accelerated property cache"
+    },
+    {
+      "bom-ref": "pkg:pypi/pycparser@3.11",
+      "type": "library",
+      "name": "pycparser",
+      "version": "3.11",
+      "purl": "pkg:pypi/pycparser@3.11",
+      "description": "C parser in Python"
+    },
+    {
+      "bom-ref": "pkg:pypi/pydantic@2.9.2",
+      "type": "library",
+      "name": "pydantic",
+      "version": "2.9.2",
+      "purl": "pkg:pypi/pydantic@2.9.2",
+      "description": "Data validation using Python type hints"
+    },
+    {
+      "bom-ref": "pkg:pypi/pydantic-core@2.23.4",
+      "type": "library",
+      "name": "pydantic-core",
+      "version": "2.23.4",
+      "purl": "pkg:pypi/pydantic-core@2.23.4",
+      "description": "Core functionality for Pydantic validation and serialization"
+    },
+    {
+      "bom-ref": "pkg:pypi/pyee@12.0.0",
+      "type": "library",
+      "name": "pyee",
+      "version": "12.0.0",
+      "purl": "pkg:pypi/pyee@12.0.0",
+      "description": "A rough port of Node.js's EventEmitter to Python with a few tricks of its own"
+    },
+    {
+      "bom-ref": "pkg:pypi/pyfiglet@1.0.2",
+      "type": "library",
+      "name": "pyfiglet",
+      "version": "1.0.2",
+      "purl": "pkg:pypi/pyfiglet@1.0.2",
+      "description": "Pure-python FIGlet implementation"
+    },
+    {
+      "bom-ref": "pkg:pypi/pygments@2.18.0",
+      "type": "library",
+      "name": "pygments",
+      "version": "2.18.0",
+      "purl": "pkg:pypi/pygments@2.18.0",
+      "description": "Pygments is a syntax highlighting package written in Python."
+    },
+    {
+      "bom-ref": "pkg:pypi/pygtrie@2.5.0",
+      "type": "library",
+      "name": "pygtrie",
+      "version": "2.5.0",
+      "purl": "pkg:pypi/pygtrie@2.5.0",
+      "description": "A pure Python trie data structure implementation."
+    },
+    {
+      "bom-ref": "pkg:pypi/pyparsing@3.1.4",
+      "type": "library",
+      "name": "pyparsing",
+      "version": "3.1.4",
+      "purl": "pkg:pypi/pyparsing@3.1.4",
+      "description": "pyparsing module - Classes and methods to define and execute parsing grammars"
+    },
+    {
+      "bom-ref": "pkg:pypi/pypinyin@0.53.0",
+      "type": "library",
+      "name": "pypinyin",
+      "version": "0.53.0",
+      "purl": "pkg:pypi/pypinyin@0.53.0",
+      "description": "\u6c49\u5b57\u62fc\u97f3\u8f6c\u6362\u6a21\u5757/\u5de5\u5177."
+    },
+    {
+      "bom-ref": "pkg:pypi/python-dateutil@2.9.0.post0",
+      "type": "library",
+      "name": "python-dateutil",
+      "version": "2.9.0.post0",
+      "purl": "pkg:pypi/python-dateutil@2.9.0.post0",
+      "description": "Extensions to the standard Python datetime module"
+    },
+    {
+      "bom-ref": "pkg:pypi/python-dotenv@1.0.1",
+      "type": "library",
+      "name": "python-dotenv",
+      "version": "1.0.1",
+      "purl": "pkg:pypi/python-dotenv@1.0.1",
+      "description": "Read key-value pairs from a .env file and set them as environment variables"
+    },
+    {
+      "bom-ref": "pkg:pypi/python-slugify@8.0.4",
+      "type": "library",
+      "name": "python-slugify",
+      "version": "8.0.4",
+      "purl": "pkg:pypi/python-slugify@8.0.4",
+      "description": "A Python slugify application that also handles Unicode"
+    },
+    {
+      "bom-ref": "pkg:pypi/pytz@2024.2",
+      "type": "library",
+      "name": "pytz",
+      "version": "2024.2",
+      "purl": "pkg:pypi/pytz@2024.2",
+      "description": "World timezone definitions, modern and historical"
+    },
+    {
+      "bom-ref": "pkg:pypi/pyyaml@6.0.2",
+      "type": "library",
+      "name": "pyyaml",
+      "version": "6.0.2",
+      "purl": "pkg:pypi/pyyaml@6.0.2",
+      "description": "YAML parser and emitter for Python"
+    },
+    {
+      "bom-ref": "pkg:pypi/requests@2.32.3",
+      "type": "library",
+      "name": "requests",
+      "version": "2.32.3",
+      "purl": "pkg:pypi/requests@2.32.3",
+      "description": "Python HTTP for Humans."
+    },
+    {
+      "bom-ref": "pkg:pypi/rich@13.8.1",
+      "type": "library",
+      "name": "rich",
+      "version": "13.8.1",
+      "purl": "pkg:pypi/rich@13.8.1",
+      "description": "Render rich text, tables, progress bars, syntax highlighting, markdown and more to the terminal"
+    },
+    {
+      "bom-ref": "pkg:pypi/simpleeval@0.9.13",
+      "type": "library",
+      "name": "simpleeval",
+      "version": "0.9.13",
+      "purl": "pkg:pypi/simpleeval@0.9.13",
+      "description": "A simple, safe single expression evaluator library."
+    },
+    {
+      "bom-ref": "pkg:pypi/six@1.16.0",
+      "type": "library",
+      "name": "six",
+      "version": "1.16.0",
+      "purl": "pkg:pypi/six@1.16.0",
+      "description": "Python 2 and 3 compatibility utilities"
+    },
+    {
+      "bom-ref": "pkg:pypi/smmap@5.0.1",
+      "type": "library",
+      "name": "smmap",
+      "version": "5.0.1",
+      "purl": "pkg:pypi/smmap@5.0.1",
+      "description": "A pure Python implementation of a sliding window memory map manager"
+    },
+    {
+      "bom-ref": "pkg:pypi/sniffio@1.3.1",
+      "type": "library",
+      "name": "sniffio",
+      "version": "1.3.1",
+      "purl": "pkg:pypi/sniffio@1.3.1",
+      "description": "Sniff out which async library your code is running under"
+    },
+    {
+      "bom-ref": "pkg:pypi/soupsieve@2.6",
+      "type": "library",
+      "name": "soupsieve",
+      "version": "2.6",
+      "purl": "pkg:pypi/soupsieve@2.6",
+      "description": "A modern CSS selector implementation for Beautiful Soup."
+    },
+    {
+      "bom-ref": "pkg:pypi/starlette@0.38.5",
+      "type": "library",
+      "name": "starlette",
+      "version": "0.38.5",
+      "purl": "pkg:pypi/starlette@0.38.5",
+      "description": "The little ASGI library that shines."
+    },
+    {
+      "bom-ref": "pkg:pypi/strenum@0.4.15",
+      "type": "library",
+      "name": "strenum",
+      "version": "0.4.15",
+      "purl": "pkg:pypi/strenum@0.4.15",
+      "description": "An Enum that inherits from str."
+    },
+    {
+      "bom-ref": "pkg:pypi/tarina@0.5.8",
+      "type": "library",
+      "name": "tarina",
+      "version": "0.5.8",
+      "purl": "pkg:pypi/tarina@0.5.8",
+      "description": "A collection of common utils for Arclet"
+    },
+    {
+      "bom-ref": "pkg:pypi/text-unidecode@1.3",
+      "type": "library",
+      "name": "text-unidecode",
+      "version": "1.3",
+      "purl": "pkg:pypi/text-unidecode@1.3",
+      "description": "The most basic Text::Unidecode port"
+    },
+    {
+      "bom-ref": "pkg:pypi/toml@0.10.2",
+      "type": "library",
+      "name": "toml",
+      "version": "0.10.2",
+      "purl": "pkg:pypi/toml@0.10.2",
+      "description": "Python Library for Tom's Obvious, Minimal Language"
+    },
+    {
+      "bom-ref": "pkg:pypi/tomli@2.0.1",
+      "type": "library",
+      "name": "tomli",
+      "version": "2.0.1",
+      "purl": "pkg:pypi/tomli@2.0.1",
+      "description": "A lil' TOML parser"
+    },
+    {
+      "bom-ref": "pkg:pypi/tomlkit@0.13.2",
+      "type": "library",
+      "name": "tomlkit",
+      "version": "0.13.2",
+      "purl": "pkg:pypi/tomlkit@0.13.2",
+      "description": "Style preserving TOML library"
+    },
+    {
+      "bom-ref": "pkg:pypi/types-python-dateutil@2.9.0.20240906",
+      "type": "library",
+      "name": "types-python-dateutil",
+      "version": "2.9.0.20240906",
+      "purl": "pkg:pypi/types-python-dateutil@2.9.0.20240906",
+      "description": "Typing stubs for python-dateutil"
+    },
+    {
+      "bom-ref": "pkg:pypi/typing-extensions@4.16.0",
+      "type": "library",
+      "name": "typing-extensions",
+      "version": "4.16.0",
+      "purl": "pkg:pypi/typing-extensions@4.16.0",
+      "description": "Backported and Experimental Type Hints for Python 3.9+"
+    },
+    {
+      "bom-ref": "pkg:pypi/tzdata@2024.1",
+      "type": "library",
+      "name": "tzdata",
+      "version": "2024.1",
+      "purl": "pkg:pypi/tzdata@2024.1",
+      "description": "Provider of IANA time zone data"
+    },
+    {
+      "bom-ref": "pkg:pypi/tzlocal@5.2",
+      "type": "library",
+      "name": "tzlocal",
+      "version": "5.2",
+      "purl": "pkg:pypi/tzlocal@5.2",
+      "description": "tzinfo object for the local timezone"
+    },
+    {
+      "bom-ref": "pkg:pypi/urllib3@2.2.3",
+      "type": "library",
+      "name": "urllib3",
+      "version": "2.2.3",
+      "purl": "pkg:pypi/urllib3@2.2.3",
+      "description": "HTTP library with thread-safe connection pooling, file post, and more."
+    },
+    {
+      "bom-ref": "pkg:pypi/uvicorn@0.30.6",
+      "type": "library",
+      "name": "uvicorn",
+      "version": "0.30.6",
+      "purl": "pkg:pypi/uvicorn@0.30.6",
+      "description": "The lightning-fast ASGI server."
+    },
+    {
+      "bom-ref": "pkg:pypi/uvloop@0.20.0",
+      "type": "library",
+      "name": "uvloop",
+      "version": "0.20.0",
+      "purl": "pkg:pypi/uvloop@0.20.0",
+      "description": "Fast implementation of asyncio event loop on top of libuv"
+    },
+    {
+      "bom-ref": "pkg:pypi/virtualenv@20.26.5",
+      "type": "library",
+      "name": "virtualenv",
+      "version": "20.26.5",
+      "purl": "pkg:pypi/virtualenv@20.26.5",
+      "description": "Virtual Python Environment builder"
+    },
+    {
+      "bom-ref": "pkg:pypi/watchdog@6.0.0",
+      "type": "library",
+      "name": "watchdog",
+      "version": "6.0.0",
+      "purl": "pkg:pypi/watchdog@6.0.0",
+      "description": "Filesystem events monitoring"
+    },
+    {
+      "bom-ref": "pkg:pypi/watchfiles@0.24.0",
+      "type": "library",
+      "name": "watchfiles",
+      "version": "0.24.0",
+      "purl": "pkg:pypi/watchfiles@0.24.0",
+      "description": "Simple, modern and high performance file watching and code reload in python."
+    },
+    {
+      "bom-ref": "pkg:pypi/wcwidth@0.2.13",
+      "type": "library",
+      "name": "wcwidth",
+      "version": "0.2.13",
+      "purl": "pkg:pypi/wcwidth@0.2.13",
+      "description": "Measures the displayed width of unicode strings in a terminal"
+    },
+    {
+      "bom-ref": "pkg:pypi/websockets@16.1.1",
+      "type": "library",
+      "name": "websockets",
+      "version": "16.1.1",
+      "purl": "pkg:pypi/websockets@16.1.1",
+      "description": "An implementation of the WebSocket Protocol (RFC 6455 & 7692)"
+    },
+    {
+      "bom-ref": "pkg:pypi/win32-setctime@1.1.0",
+      "type": "library",
+      "name": "win32-setctime",
+      "version": "1.1.0",
+      "purl": "pkg:pypi/win32-setctime@1.1.0",
+      "description": "A small Python utility to set file creation time on Windows"
+    },
+    {
+      "bom-ref": "pkg:pypi/yarl@1.25.1",
+      "type": "library",
+      "name": "yarl",
+      "version": "1.25.1",
+      "purl": "pkg:pypi/yarl@1.25.1",
+      "description": "Yet another URL library"
+    },
+    {
+      "bom-ref": "pkg:pypi/zipp@3.20.2",
+      "type": "library",
+      "name": "zipp",
+      "version": "3.20.2",
+      "purl": "pkg:pypi/zipp@3.20.2",
+      "description": "Backport of pathlib-compatible object wrapper for zip files"
     }
   ],
-  "vulnerabilities": []
+  "dependencies": [
+    {
+      "ref": "app:HornCopper/Inkar-Suki",
+      "dependsOn": [
+        "pkg:pypi/aiohappyeyeballs@2.4.3",
+        "pkg:pypi/aiohttp@3.11.6",
+        "pkg:pypi/aiosignal@1.3.1",
+        "pkg:pypi/annotated-types@0.7.0",
+        "pkg:pypi/anyio@4.4.0",
+        "pkg:pypi/apscheduler@3.10.4",
+        "pkg:pypi/arclet-alconna-tools@0.7.9",
+        "pkg:pypi/arclet-alconna@1.8.29",
+        "pkg:pypi/arrow@1.3.0",
+        "pkg:pypi/async-timeout@5.0.1",
+        "pkg:pypi/asyncio-dgram@3.0.0",
+        "pkg:pypi/attrs@24.2.0",
+        "pkg:pypi/beautifulsoup4@4.12.3",
+        "pkg:pypi/binaryornot@0.4.4",
+        "pkg:pypi/cashews@7.3.1",
+        "pkg:pypi/certifi@2024.8.30",
+        "pkg:pypi/cffi@2.1.1",
+        "pkg:pypi/chardet@5.2.0",
+        "pkg:pypi/charset-normalizer@3.3.2",
+        "pkg:pypi/click@8.1.7",
+        "pkg:pypi/colorama@0.4.6",
+        "pkg:pypi/contourpy@1.3.0",
+        "pkg:pypi/cookiecutter@2.6.0",
+        "pkg:pypi/croterline@1.0.10",
+        "pkg:pypi/cryptography@48.0.1",
+        "pkg:pypi/cycler@0.12.1",
+        "pkg:pypi/distlib@0.3.8",
+        "pkg:pypi/dnspython@2.8.0",
+        "pkg:pypi/exceptiongroup@1.2.2",
+        "pkg:pypi/fastapi@0.115.0",
+        "pkg:pypi/filelock@3.16.1",
+        "pkg:pypi/fonttools@4.53.1",
+        "pkg:pypi/frozenlist@1.5.0",
+        "pkg:pypi/gitdb@4.0.11",
+        "pkg:pypi/gitpython@3.1.43",
+        "pkg:pypi/greenlet@3.0.3",
+        "pkg:pypi/h11@0.14.0",
+        "pkg:pypi/h2@4.4.1",
+        "pkg:pypi/hpack@4.2.0",
+        "pkg:pypi/httpcore@1.0.5",
+        "pkg:pypi/httptools@0.6.1",
+        "pkg:pypi/httpx@0.28.1",
+        "pkg:pypi/hyperframe@6.1.0",
+        "pkg:pypi/idna@3.10",
+        "pkg:pypi/importlib-metadata@8.5.0",
+        "pkg:pypi/jinja2@3.1.4",
+        "pkg:pypi/kiwisolver@1.4.7",
+        "pkg:pypi/liteyukibot@6.3.16",
+        "pkg:pypi/loguru@0.7.2",
+        "pkg:pypi/magicoca@1.0.7",
+        "pkg:pypi/markdown-it-py@3.0.0",
+        "pkg:pypi/markupsafe@2.1.5",
+        "pkg:pypi/matplotlib@3.9.2",
+        "pkg:pypi/mcstatus@14.2.0",
+        "pkg:pypi/mdurl@0.1.2",
+        "pkg:pypi/msgpack@1.1.0",
+        "pkg:pypi/multidict@6.1.0",
+        "pkg:pypi/nb-cli@1.4.2",
+        "pkg:pypi/nepattern@0.7.6",
+        "pkg:pypi/nonebot-adapter-onebot@2.4.5",
+        "pkg:pypi/nonebot-adapter-qq@1.7.3",
+        "pkg:pypi/nonebot-plugin-alconna@0.52.2",
+        "pkg:pypi/nonebot-plugin-apscheduler@0.5.0",
+        "pkg:pypi/nonebot-plugin-handle@0.4.1",
+        "pkg:pypi/nonebot-plugin-liteyukibot@0.1.9",
+        "pkg:pypi/nonebot-plugin-session@0.3.2",
+        "pkg:pypi/nonebot-plugin-waiter@0.8.0",
+        "pkg:pypi/nonebot2@2.5.0",
+        "pkg:pypi/noneprompt@0.1.9",
+        "pkg:pypi/numpy@2.0.2",
+        "pkg:pypi/packaging@24.1",
+        "pkg:pypi/pdm-backend@2.4.3",
+        "pkg:pypi/pillow@10.0.0",
+        "pkg:pypi/platformdirs@4.3.6",
+        "pkg:pypi/playwright@1.47.0",
+        "pkg:pypi/prompt-toolkit@3.0.47",
+        "pkg:pypi/propcache@0.5.4",
+        "pkg:pypi/pycparser@3.11",
+        "pkg:pypi/pydantic-core@2.23.4",
+        "pkg:pypi/pydantic@2.9.2",
+        "pkg:pypi/pyee@12.0.0",
+        "pkg:pypi/pyfiglet@1.0.2",
+        "pkg:pypi/pygments@2.18.0",
+        "pkg:pypi/pygtrie@2.5.0",
+        "pkg:pypi/pyparsing@3.1.4",
+        "pkg:pypi/pypinyin@0.53.0",
+        "pkg:pypi/python-dateutil@2.9.0.post0",
+        "pkg:pypi/python-dotenv@1.0.1",
+        "pkg:pypi/python-slugify@8.0.4",
+        "pkg:pypi/pytz@2024.2",
+        "pkg:pypi/pyyaml@6.0.2",
+        "pkg:pypi/requests@2.32.3",
+        "pkg:pypi/rich@13.8.1",
+        "pkg:pypi/simpleeval@0.9.13",
+        "pkg:pypi/six@1.16.0",
+        "pkg:pypi/smmap@5.0.1",
+        "pkg:pypi/sniffio@1.3.1",
+        "pkg:pypi/soupsieve@2.6",
+        "pkg:pypi/starlette@0.38.5",
+        "pkg:pypi/strenum@0.4.15",
+        "pkg:pypi/tarina@0.5.8",
+        "pkg:pypi/text-unidecode@1.3",
+        "pkg:pypi/toml@0.10.2",
+        "pkg:pypi/tomli@2.0.1",
+        "pkg:pypi/tomlkit@0.13.2",
+        "pkg:pypi/types-python-dateutil@2.9.0.20240906",
+        "pkg:pypi/typing-extensions@4.16.0",
+        "pkg:pypi/tzdata@2024.1",
+        "pkg:pypi/tzlocal@5.2",
+        "pkg:pypi/urllib3@2.2.3",
+        "pkg:pypi/uvicorn@0.30.6",
+        "pkg:pypi/uvloop@0.20.0",
+        "pkg:pypi/virtualenv@20.26.5",
+        "pkg:pypi/watchdog@6.0.0",
+        "pkg:pypi/watchfiles@0.24.0",
+        "pkg:pypi/wcwidth@0.2.13",
+        "pkg:pypi/websockets@16.1.1",
+        "pkg:pypi/win32-setctime@1.1.0",
+        "pkg:pypi/yarl@1.25.1",
+        "pkg:pypi/zipp@3.20.2"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/aiohappyeyeballs@2.4.3",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/aiohttp@3.11.6",
+      "dependsOn": [
+        "pkg:pypi/aiohappyeyeballs@2.4.3",
+        "pkg:pypi/aiosignal@1.3.1",
+        "pkg:pypi/async-timeout@5.0.1",
+        "pkg:pypi/attrs@24.2.0",
+        "pkg:pypi/frozenlist@1.5.0",
+        "pkg:pypi/multidict@6.1.0",
+        "pkg:pypi/propcache@0.5.4",
+        "pkg:pypi/yarl@1.25.1"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/aiosignal@1.3.1",
+      "dependsOn": [
+        "pkg:pypi/frozenlist@1.5.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/annotated-types@0.7.0",
+      "dependsOn": [
+        "pkg:pypi/typing-extensions@4.16.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/anyio@4.4.0",
+      "dependsOn": [
+        "pkg:pypi/exceptiongroup@1.2.2",
+        "pkg:pypi/idna@3.10",
+        "pkg:pypi/sniffio@1.3.1",
+        "pkg:pypi/typing-extensions@4.16.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/apscheduler@3.10.4",
+      "dependsOn": [
+        "pkg:pypi/importlib-metadata@8.5.0",
+        "pkg:pypi/pytz@2024.2",
+        "pkg:pypi/six@1.16.0",
+        "pkg:pypi/tzlocal@5.2"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/arclet-alconna@1.8.29",
+      "dependsOn": [
+        "pkg:pypi/nepattern@0.7.6",
+        "pkg:pypi/tarina@0.5.8",
+        "pkg:pypi/typing-extensions@4.16.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/arclet-alconna-tools@0.7.9",
+      "dependsOn": [
+        "pkg:pypi/arclet-alconna@1.8.29",
+        "pkg:pypi/nepattern@0.7.6"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/arrow@1.3.0",
+      "dependsOn": [
+        "pkg:pypi/python-dateutil@2.9.0.post0",
+        "pkg:pypi/types-python-dateutil@2.9.0.20240906"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/async-timeout@5.0.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/asyncio-dgram@3.0.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/attrs@24.2.0",
+      "dependsOn": [
+        "pkg:pypi/importlib-metadata@8.5.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/beautifulsoup4@4.12.3",
+      "dependsOn": [
+        "pkg:pypi/soupsieve@2.6"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/binaryornot@0.4.4",
+      "dependsOn": [
+        "pkg:pypi/chardet@5.2.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/cashews@7.3.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/certifi@2024.8.30",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/cffi@2.1.1",
+      "dependsOn": [
+        "pkg:pypi/pycparser@3.11"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/chardet@5.2.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/charset-normalizer@3.3.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/click@8.1.7",
+      "dependsOn": [
+        "pkg:pypi/colorama@0.4.6",
+        "pkg:pypi/importlib-metadata@8.5.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/colorama@0.4.6",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/contourpy@1.3.0",
+      "dependsOn": [
+        "pkg:pypi/numpy@2.0.2"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/cookiecutter@2.6.0",
+      "dependsOn": [
+        "pkg:pypi/arrow@1.3.0",
+        "pkg:pypi/binaryornot@0.4.4",
+        "pkg:pypi/click@8.1.7",
+        "pkg:pypi/jinja2@3.1.4",
+        "pkg:pypi/python-slugify@8.0.4",
+        "pkg:pypi/pyyaml@6.0.2",
+        "pkg:pypi/requests@2.32.3",
+        "pkg:pypi/rich@13.8.1"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/croterline@1.0.10",
+      "dependsOn": [
+        "pkg:pypi/magicoca@1.0.7"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/cryptography@48.0.1",
+      "dependsOn": [
+        "pkg:pypi/cffi@2.1.1",
+        "pkg:pypi/typing-extensions@4.16.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/cycler@0.12.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/distlib@0.3.8",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/dnspython@2.8.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/exceptiongroup@1.2.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/fastapi@0.115.0",
+      "dependsOn": [
+        "pkg:pypi/pydantic@2.9.2",
+        "pkg:pypi/starlette@0.38.5",
+        "pkg:pypi/typing-extensions@4.16.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/filelock@3.16.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/fonttools@4.53.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/frozenlist@1.5.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/gitdb@4.0.11",
+      "dependsOn": [
+        "pkg:pypi/smmap@5.0.1"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/gitpython@3.1.43",
+      "dependsOn": [
+        "pkg:pypi/gitdb@4.0.11",
+        "pkg:pypi/typing-extensions@4.16.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/greenlet@3.0.3",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/h11@0.14.0",
+      "dependsOn": [
+        "pkg:pypi/typing-extensions@4.16.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/h2@4.4.1",
+      "dependsOn": [
+        "pkg:pypi/hpack@4.2.0",
+        "pkg:pypi/hyperframe@6.1.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/hpack@4.2.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/httpcore@1.0.5",
+      "dependsOn": [
+        "pkg:pypi/certifi@2024.8.30",
+        "pkg:pypi/h11@0.14.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/httptools@0.6.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/httpx@0.28.1",
+      "dependsOn": [
+        "pkg:pypi/anyio@4.4.0",
+        "pkg:pypi/certifi@2024.8.30",
+        "pkg:pypi/h2@4.4.1",
+        "pkg:pypi/httpcore@1.0.5",
+        "pkg:pypi/idna@3.10"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/hyperframe@6.1.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/idna@3.10",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/importlib-metadata@8.5.0",
+      "dependsOn": [
+        "pkg:pypi/typing-extensions@4.16.0",
+        "pkg:pypi/zipp@3.20.2"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/jinja2@3.1.4",
+      "dependsOn": [
+        "pkg:pypi/markupsafe@2.1.5"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/kiwisolver@1.4.7",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/liteyukibot@6.3.16",
+      "dependsOn": [
+        "pkg:pypi/croterline@1.0.10",
+        "pkg:pypi/loguru@0.7.2",
+        "pkg:pypi/magicoca@1.0.7",
+        "pkg:pypi/pdm-backend@2.4.3",
+        "pkg:pypi/pydantic@2.9.2",
+        "pkg:pypi/pyyaml@6.0.2",
+        "pkg:pypi/toml@0.10.2",
+        "pkg:pypi/watchdog@6.0.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/loguru@0.7.2",
+      "dependsOn": [
+        "pkg:pypi/colorama@0.4.6",
+        "pkg:pypi/win32-setctime@1.1.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/magicoca@1.0.7",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/markdown-it-py@3.0.0",
+      "dependsOn": [
+        "pkg:pypi/mdurl@0.1.2"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/markupsafe@2.1.5",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/matplotlib@3.9.2",
+      "dependsOn": [
+        "pkg:pypi/contourpy@1.3.0",
+        "pkg:pypi/cycler@0.12.1",
+        "pkg:pypi/fonttools@4.53.1",
+        "pkg:pypi/kiwisolver@1.4.7",
+        "pkg:pypi/numpy@2.0.2",
+        "pkg:pypi/packaging@24.1",
+        "pkg:pypi/pillow@10.0.0",
+        "pkg:pypi/pyparsing@3.1.4",
+        "pkg:pypi/python-dateutil@2.9.0.post0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/mcstatus@14.2.0",
+      "dependsOn": [
+        "pkg:pypi/asyncio-dgram@3.0.0",
+        "pkg:pypi/dnspython@2.8.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/mdurl@0.1.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/msgpack@1.1.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/multidict@6.1.0",
+      "dependsOn": [
+        "pkg:pypi/typing-extensions@4.16.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/nb-cli@1.4.2",
+      "dependsOn": [
+        "pkg:pypi/anyio@4.4.0",
+        "pkg:pypi/cashews@7.3.1",
+        "pkg:pypi/click@8.1.7",
+        "pkg:pypi/cookiecutter@2.6.0",
+        "pkg:pypi/httpx@0.28.1",
+        "pkg:pypi/importlib-metadata@8.5.0",
+        "pkg:pypi/jinja2@3.1.4",
+        "pkg:pypi/noneprompt@0.1.9",
+        "pkg:pypi/pydantic@2.9.2",
+        "pkg:pypi/pyfiglet@1.0.2",
+        "pkg:pypi/tomlkit@0.13.2",
+        "pkg:pypi/typing-extensions@4.16.0",
+        "pkg:pypi/virtualenv@20.26.5",
+        "pkg:pypi/watchfiles@0.24.0",
+        "pkg:pypi/wcwidth@0.2.13"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/nepattern@0.7.6",
+      "dependsOn": [
+        "pkg:pypi/tarina@0.5.8",
+        "pkg:pypi/typing-extensions@4.16.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/nonebot-adapter-onebot@2.4.5",
+      "dependsOn": [
+        "pkg:pypi/msgpack@1.1.0",
+        "pkg:pypi/nonebot2@2.5.0",
+        "pkg:pypi/pydantic@2.9.2",
+        "pkg:pypi/typing-extensions@4.16.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/nonebot-adapter-qq@1.7.3",
+      "dependsOn": [
+        "pkg:pypi/cryptography@48.0.1",
+        "pkg:pypi/nonebot2@2.5.0",
+        "pkg:pypi/pydantic@2.9.2",
+        "pkg:pypi/typing-extensions@4.16.0",
+        "pkg:pypi/yarl@1.25.1"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/nonebot-plugin-alconna@0.52.2",
+      "dependsOn": [
+        "pkg:pypi/arclet-alconna-tools@0.7.9",
+        "pkg:pypi/arclet-alconna@1.8.29",
+        "pkg:pypi/importlib-metadata@8.5.0",
+        "pkg:pypi/nepattern@0.7.6",
+        "pkg:pypi/nonebot-plugin-waiter@0.8.0",
+        "pkg:pypi/nonebot2@2.5.0",
+        "pkg:pypi/tarina@0.5.8"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/nonebot-plugin-apscheduler@0.5.0",
+      "dependsOn": [
+        "pkg:pypi/apscheduler@3.10.4",
+        "pkg:pypi/nonebot2@2.5.0",
+        "pkg:pypi/pydantic@2.9.2"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/nonebot-plugin-handle@0.4.1",
+      "dependsOn": [
+        "pkg:pypi/nonebot-plugin-alconna@0.52.2",
+        "pkg:pypi/nonebot-plugin-session@0.3.2",
+        "pkg:pypi/nonebot2@2.5.0",
+        "pkg:pypi/pillow@10.0.0",
+        "pkg:pypi/pypinyin@0.53.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/nonebot-plugin-liteyukibot@0.1.9",
+      "dependsOn": [
+        "pkg:pypi/aiohttp@3.11.6",
+        "pkg:pypi/gitpython@3.1.43",
+        "pkg:pypi/liteyukibot@6.3.16",
+        "pkg:pypi/nonebot-adapter-onebot@2.4.5",
+        "pkg:pypi/nonebot2@2.5.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/nonebot-plugin-session@0.3.2",
+      "dependsOn": [
+        "pkg:pypi/nonebot2@2.5.0",
+        "pkg:pypi/strenum@0.4.15"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/nonebot-plugin-waiter@0.8.0",
+      "dependsOn": [
+        "pkg:pypi/nonebot2@2.5.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/nonebot2@2.5.0",
+      "dependsOn": [
+        "pkg:pypi/anyio@4.4.0",
+        "pkg:pypi/exceptiongroup@1.2.2",
+        "pkg:pypi/fastapi@0.115.0",
+        "pkg:pypi/httpx@0.28.1",
+        "pkg:pypi/loguru@0.7.2",
+        "pkg:pypi/pydantic@2.9.2",
+        "pkg:pypi/pygtrie@2.5.0",
+        "pkg:pypi/python-dotenv@1.0.1",
+        "pkg:pypi/tomli@2.0.1",
+        "pkg:pypi/typing-extensions@4.16.0",
+        "pkg:pypi/uvicorn@0.30.6",
+        "pkg:pypi/websockets@16.1.1",
+        "pkg:pypi/yarl@1.25.1"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/noneprompt@0.1.9",
+      "dependsOn": [
+        "pkg:pypi/prompt-toolkit@3.0.47"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/numpy@2.0.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/packaging@24.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/pdm-backend@2.4.3",
+      "dependsOn": [
+        "pkg:pypi/importlib-metadata@8.5.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/pillow@10.0.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/platformdirs@4.3.6",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/playwright@1.47.0",
+      "dependsOn": [
+        "pkg:pypi/greenlet@3.0.3",
+        "pkg:pypi/pyee@12.0.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/prompt-toolkit@3.0.47",
+      "dependsOn": [
+        "pkg:pypi/wcwidth@0.2.13"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/propcache@0.5.4",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/pycparser@3.11",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/pydantic@2.9.2",
+      "dependsOn": [
+        "pkg:pypi/annotated-types@0.7.0",
+        "pkg:pypi/pydantic-core@2.23.4",
+        "pkg:pypi/typing-extensions@4.16.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/pydantic-core@2.23.4",
+      "dependsOn": [
+        "pkg:pypi/typing-extensions@4.16.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/pyee@12.0.0",
+      "dependsOn": [
+        "pkg:pypi/typing-extensions@4.16.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/pyfiglet@1.0.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/pygments@2.18.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/pygtrie@2.5.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/pyparsing@3.1.4",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/pypinyin@0.53.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/python-dateutil@2.9.0.post0",
+      "dependsOn": [
+        "pkg:pypi/six@1.16.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/python-dotenv@1.0.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/python-slugify@8.0.4",
+      "dependsOn": [
+        "pkg:pypi/text-unidecode@1.3"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/pytz@2024.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/pyyaml@6.0.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/requests@2.32.3",
+      "dependsOn": [
+        "pkg:pypi/certifi@2024.8.30",
+        "pkg:pypi/charset-normalizer@3.3.2",
+        "pkg:pypi/idna@3.10",
+        "pkg:pypi/urllib3@2.2.3"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/rich@13.8.1",
+      "dependsOn": [
+        "pkg:pypi/markdown-it-py@3.0.0",
+        "pkg:pypi/pygments@2.18.0",
+        "pkg:pypi/typing-extensions@4.16.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/simpleeval@0.9.13",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/six@1.16.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/smmap@5.0.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/sniffio@1.3.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/soupsieve@2.6",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/starlette@0.38.5",
+      "dependsOn": [
+        "pkg:pypi/anyio@4.4.0",
+        "pkg:pypi/typing-extensions@4.16.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/strenum@0.4.15",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/tarina@0.5.8",
+      "dependsOn": [
+        "pkg:pypi/typing-extensions@4.16.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/text-unidecode@1.3",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/toml@0.10.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/tomli@2.0.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/tomlkit@0.13.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/types-python-dateutil@2.9.0.20240906",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/typing-extensions@4.16.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/tzdata@2024.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/tzlocal@5.2",
+      "dependsOn": [
+        "pkg:pypi/tzdata@2024.1"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/urllib3@2.2.3",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/uvicorn@0.30.6",
+      "dependsOn": [
+        "pkg:pypi/click@8.1.7",
+        "pkg:pypi/colorama@0.4.6",
+        "pkg:pypi/h11@0.14.0",
+        "pkg:pypi/httptools@0.6.1",
+        "pkg:pypi/python-dotenv@1.0.1",
+        "pkg:pypi/pyyaml@6.0.2",
+        "pkg:pypi/typing-extensions@4.16.0",
+        "pkg:pypi/uvloop@0.20.0",
+        "pkg:pypi/watchfiles@0.24.0",
+        "pkg:pypi/websockets@16.1.1"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/uvloop@0.20.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/virtualenv@20.26.5",
+      "dependsOn": [
+        "pkg:pypi/distlib@0.3.8",
+        "pkg:pypi/filelock@3.16.1",
+        "pkg:pypi/importlib-metadata@8.5.0",
+        "pkg:pypi/platformdirs@4.3.6"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/watchdog@6.0.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/watchfiles@0.24.0",
+      "dependsOn": [
+        "pkg:pypi/anyio@4.4.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/wcwidth@0.2.13",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/websockets@16.1.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/win32-setctime@1.1.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/yarl@1.25.1",
+      "dependsOn": [
+        "pkg:pypi/idna@3.10",
+        "pkg:pypi/multidict@6.1.0",
+        "pkg:pypi/propcache@0.5.4"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/zipp@3.20.2",
+      "dependsOn": []
+    }
+  ]
 }

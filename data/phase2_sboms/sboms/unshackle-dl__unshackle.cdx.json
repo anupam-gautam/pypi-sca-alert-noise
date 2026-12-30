@@ -2,10 +2,10 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:e7b5b692-a3d1-4029-b6de-665fa8b5045d",
+  "serialNumber": "urn:uuid:e63e8c26-85f9-4e17-9457-a685e5d63b71",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-30T16:01:00+00:00",
+    "timestamp": "2026-12-30T16:09:46+00:00",
     "tools": {
       "components": [
         {
@@ -20,7 +20,7 @@
       ]
     },
     "component": {
-      "bom-ref": "8266783b-b31d-4e1c-a763-f659a392ef6b",
+      "bom-ref": "f76019c4-9953-4543-b15e-8215d5441749",
       "type": "application",
       "name": "/workspace/data/phase2_sboms/lockfiles/unshackle-dl__unshackle",
       "properties": [
@@ -33,7 +33,7 @@
   },
   "components": [
     {
-      "bom-ref": "0848a31c-1319-48b4-9ac6-a81ce57cb8f4",
+      "bom-ref": "54713fb1-29a6-453a-9a86-ecd25a5a37a5",
       "type": "application",
       "name": "uv.lock",
       "properties": [
@@ -1342,16 +1342,16 @@
   ],
   "dependencies": [
     {
-      "ref": "0848a31c-1319-48b4-9ac6-a81ce57cb8f4",
+      "ref": "54713fb1-29a6-453a-9a86-ecd25a5a37a5",
       "dependsOn": [
         "pkg:pypi/soupsieve@2.10",
         "pkg:pypi/unshackle@7.2.0"
       ]
     },
     {
-      "ref": "8266783b-b31d-4e1c-a763-f659a392ef6b",
+      "ref": "f76019c4-9953-4543-b15e-8215d5441749",
       "dependsOn": [
-        "0848a31c-1319-48b4-9ac6-a81ce57cb8f4"
+        "54713fb1-29a6-453a-9a86-ecd25a5a37a5"
       ]
     },
     {

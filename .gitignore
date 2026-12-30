@@ -1,0 +1,25 @@
+# Local caches & raw bulk dumps (re-downloadable via scripts)
+data/cache/
+
+# Cloned third-party repos (for Phase 3 static analysis)
+repos/
+tmp/
+
+# Python artifacts & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+
+# Secrets & local environment files
+.env
+.env.*
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

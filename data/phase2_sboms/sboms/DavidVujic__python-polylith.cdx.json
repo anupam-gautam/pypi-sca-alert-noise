@@ -2,10 +2,10 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:318dcc44-9de8-4e02-850b-0a68ad5c412e",
+  "serialNumber": "urn:uuid:90b68b22-c677-4740-b1d3-7fd1ab86b45e",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-30T16:00:40+00:00",
+    "timestamp": "2026-12-30T16:09:34+00:00",
     "tools": {
       "components": [
         {
@@ -20,7 +20,7 @@
       ]
     },
     "component": {
-      "bom-ref": "4b0d8989-f348-41bf-b087-4df3b16d2ade",
+      "bom-ref": "11e20cf9-6570-4beb-ab0f-23d437136a0b",
       "type": "application",
       "name": "/workspace/data/phase2_sboms/lockfiles/DavidVujic__python-polylith",
       "properties": [
@@ -33,7 +33,7 @@
   },
   "components": [
     {
-      "bom-ref": "d716d064-d809-4ffa-8ef0-cd64f032a830",
+      "bom-ref": "0265acf2-fad2-44c0-93b1-42d18d1e0351",
       "type": "application",
       "name": "poetry.lock",
       "properties": [
@@ -1138,18 +1138,18 @@
   ],
   "dependencies": [
     {
-      "ref": "4b0d8989-f348-41bf-b087-4df3b16d2ade",
-      "dependsOn": [
-        "d716d064-d809-4ffa-8ef0-cd64f032a830"
-      ]
-    },
-    {
-      "ref": "d716d064-d809-4ffa-8ef0-cd64f032a830",
+      "ref": "0265acf2-fad2-44c0-93b1-42d18d1e0351",
       "dependsOn": [
         "pkg:pypi/hatchling@1.27.0",
         "pkg:pypi/poetry@2.5.2",
         "pkg:pypi/pyyaml@6.0.2",
         "pkg:pypi/typer@0.15.2"
+      ]
+    },
+    {
+      "ref": "11e20cf9-6570-4beb-ab0f-23d437136a0b",
+      "dependsOn": [
+        "0265acf2-fad2-44c0-93b1-42d18d1e0351"
       ]
     },
     {

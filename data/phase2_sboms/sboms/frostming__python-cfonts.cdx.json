@@ -1,42 +1,587 @@
 {
-  "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
+  "$schema": "http://cyclonedx.org/schema/bom-1.5.schema.json",
   "bomFormat": "CycloneDX",
-  "specVersion": "1.7",
-  "serialNumber": "urn:uuid:735bf3e4-596f-4887-ae60-83baaa9d4c38",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:971b00d3-0fe0-56f9-8004-329ef226e652",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-30T16:00:23+00:00",
-    "tools": {
-      "components": [
-        {
-          "type": "application",
-          "manufacturer": {
-            "name": "Aqua Security Software Ltd."
-          },
-          "group": "aquasecurity",
-          "name": "trivy",
-          "version": "0.77.0"
-        }
-      ]
-    },
+    "timestamp": "2026-12-30T16:09:22Z",
+    "tools": [
+      {
+        "vendor": "phase2-curation",
+        "name": "pdm_to_cyclonedx",
+        "version": "1.0.0"
+      }
+    ],
     "component": {
-      "bom-ref": "dc8f1d11-c8a0-4c1f-aacc-6db1764522a7",
+      "bom-ref": "app:frostming/python-cfonts",
       "type": "application",
-      "name": "/workspace/data/phase2_sboms/lockfiles/frostming__python-cfonts",
-      "properties": [
-        {
-          "name": "aquasecurity:trivy:SchemaVersion",
-          "value": "2"
-        }
-      ]
+      "name": "frostming/python-cfonts"
     }
   },
-  "components": [],
-  "dependencies": [
+  "components": [
     {
-      "ref": "dc8f1d11-c8a0-4c1f-aacc-6db1764522a7",
-      "dependsOn": []
+      "bom-ref": "pkg:pypi/alabaster@0.7.12",
+      "type": "library",
+      "name": "alabaster",
+      "version": "0.7.12",
+      "purl": "pkg:pypi/alabaster@0.7.12",
+      "description": "A configurable sidebar-enabled Sphinx theme"
+    },
+    {
+      "bom-ref": "pkg:pypi/atomicwrites@1.4.0",
+      "type": "library",
+      "name": "atomicwrites",
+      "version": "1.4.0",
+      "purl": "pkg:pypi/atomicwrites@1.4.0",
+      "description": "Atomic file writes."
+    },
+    {
+      "bom-ref": "pkg:pypi/attrs@21.2.0",
+      "type": "library",
+      "name": "attrs",
+      "version": "21.2.0",
+      "purl": "pkg:pypi/attrs@21.2.0",
+      "description": "Classes Without Boilerplate"
+    },
+    {
+      "bom-ref": "pkg:pypi/babel@2.9.1",
+      "type": "library",
+      "name": "babel",
+      "version": "2.9.1",
+      "purl": "pkg:pypi/babel@2.9.1",
+      "description": "Internationalization utilities"
+    },
+    {
+      "bom-ref": "pkg:pypi/certifi@2021.5.30",
+      "type": "library",
+      "name": "certifi",
+      "version": "2021.5.30",
+      "purl": "pkg:pypi/certifi@2021.5.30",
+      "description": "Python package for providing Mozilla's CA Bundle."
+    },
+    {
+      "bom-ref": "pkg:pypi/chardet@4.0.0",
+      "type": "library",
+      "name": "chardet",
+      "version": "4.0.0",
+      "purl": "pkg:pypi/chardet@4.0.0",
+      "description": "Universal encoding detector for Python 2 and 3"
+    },
+    {
+      "bom-ref": "pkg:pypi/colorama@0.4.4",
+      "type": "library",
+      "name": "colorama",
+      "version": "0.4.4",
+      "purl": "pkg:pypi/colorama@0.4.4",
+      "description": "Cross-platform colored terminal text."
+    },
+    {
+      "bom-ref": "pkg:pypi/docutils@0.17.1",
+      "type": "library",
+      "name": "docutils",
+      "version": "0.17.1",
+      "purl": "pkg:pypi/docutils@0.17.1",
+      "description": "Docutils -- Python Documentation Utilities"
+    },
+    {
+      "bom-ref": "pkg:pypi/flake8@3.9.2",
+      "type": "library",
+      "name": "flake8",
+      "version": "3.9.2",
+      "purl": "pkg:pypi/flake8@3.9.2",
+      "description": "the modular source code checker: pep8 pyflakes and co"
+    },
+    {
+      "bom-ref": "pkg:pypi/idna@2.10",
+      "type": "library",
+      "name": "idna",
+      "version": "2.10",
+      "purl": "pkg:pypi/idna@2.10",
+      "description": "Internationalized Domain Names in Applications (IDNA)"
+    },
+    {
+      "bom-ref": "pkg:pypi/imagesize@1.2.0",
+      "type": "library",
+      "name": "imagesize",
+      "version": "1.2.0",
+      "purl": "pkg:pypi/imagesize@1.2.0",
+      "description": "Getting image size from png/jpeg/jpeg2000/gif file"
+    },
+    {
+      "bom-ref": "pkg:pypi/importlib-metadata@4.5.0",
+      "type": "library",
+      "name": "importlib-metadata",
+      "version": "4.5.0",
+      "purl": "pkg:pypi/importlib-metadata@4.5.0",
+      "description": "Read metadata from Python packages"
+    },
+    {
+      "bom-ref": "pkg:pypi/iniconfig@1.1.1",
+      "type": "library",
+      "name": "iniconfig",
+      "version": "1.1.1",
+      "purl": "pkg:pypi/iniconfig@1.1.1",
+      "description": "iniconfig: brain-dead simple config-ini parsing"
+    },
+    {
+      "bom-ref": "pkg:pypi/jinja2@3.0.1",
+      "type": "library",
+      "name": "Jinja2",
+      "version": "3.0.1",
+      "purl": "pkg:pypi/jinja2@3.0.1",
+      "description": "A very fast and expressive template engine."
+    },
+    {
+      "bom-ref": "pkg:pypi/markupsafe@2.0.1",
+      "type": "library",
+      "name": "MarkupSafe",
+      "version": "2.0.1",
+      "purl": "pkg:pypi/markupsafe@2.0.1",
+      "description": "Safely add untrusted strings to HTML/XML markup."
+    },
+    {
+      "bom-ref": "pkg:pypi/mccabe@0.6.1",
+      "type": "library",
+      "name": "mccabe",
+      "version": "0.6.1",
+      "purl": "pkg:pypi/mccabe@0.6.1",
+      "description": "McCabe checker, plugin for flake8"
+    },
+    {
+      "bom-ref": "pkg:pypi/packaging@20.9",
+      "type": "library",
+      "name": "packaging",
+      "version": "20.9",
+      "purl": "pkg:pypi/packaging@20.9",
+      "description": "Core utilities for Python packages"
+    },
+    {
+      "bom-ref": "pkg:pypi/pluggy@0.13.1",
+      "type": "library",
+      "name": "pluggy",
+      "version": "0.13.1",
+      "purl": "pkg:pypi/pluggy@0.13.1",
+      "description": "plugin and hook calling mechanisms for python"
+    },
+    {
+      "bom-ref": "pkg:pypi/py@1.10.0",
+      "type": "library",
+      "name": "py",
+      "version": "1.10.0",
+      "purl": "pkg:pypi/py@1.10.0",
+      "description": "library with cross-python path, ini-parsing, io, code, log facilities"
+    },
+    {
+      "bom-ref": "pkg:pypi/pycodestyle@2.7.0",
+      "type": "library",
+      "name": "pycodestyle",
+      "version": "2.7.0",
+      "purl": "pkg:pypi/pycodestyle@2.7.0",
+      "description": "Python style guide checker"
+    },
+    {
+      "bom-ref": "pkg:pypi/pyflakes@2.3.1",
+      "type": "library",
+      "name": "pyflakes",
+      "version": "2.3.1",
+      "purl": "pkg:pypi/pyflakes@2.3.1",
+      "description": "passive checker of Python programs"
+    },
+    {
+      "bom-ref": "pkg:pypi/pygments@2.9.0",
+      "type": "library",
+      "name": "Pygments",
+      "version": "2.9.0",
+      "purl": "pkg:pypi/pygments@2.9.0",
+      "description": "Pygments is a syntax highlighting package written in Python."
+    },
+    {
+      "bom-ref": "pkg:pypi/pyparsing@2.4.7",
+      "type": "library",
+      "name": "pyparsing",
+      "version": "2.4.7",
+      "purl": "pkg:pypi/pyparsing@2.4.7",
+      "description": "Python parsing module"
+    },
+    {
+      "bom-ref": "pkg:pypi/pytest@6.2.4",
+      "type": "library",
+      "name": "pytest",
+      "version": "6.2.4",
+      "purl": "pkg:pypi/pytest@6.2.4",
+      "description": "pytest: simple powerful testing with Python"
+    },
+    {
+      "bom-ref": "pkg:pypi/pytz@2021.1",
+      "type": "library",
+      "name": "pytz",
+      "version": "2021.1",
+      "purl": "pkg:pypi/pytz@2021.1",
+      "description": "World timezone definitions, modern and historical"
+    },
+    {
+      "bom-ref": "pkg:pypi/requests@2.25.1",
+      "type": "library",
+      "name": "requests",
+      "version": "2.25.1",
+      "purl": "pkg:pypi/requests@2.25.1",
+      "description": "Python HTTP for Humans."
+    },
+    {
+      "bom-ref": "pkg:pypi/setuptools@57.0.0",
+      "type": "library",
+      "name": "setuptools",
+      "version": "57.0.0",
+      "purl": "pkg:pypi/setuptools@57.0.0",
+      "description": "Easily download, build, install, upgrade, and uninstall Python packages"
+    },
+    {
+      "bom-ref": "pkg:pypi/snowballstemmer@2.1.0",
+      "type": "library",
+      "name": "snowballstemmer",
+      "version": "2.1.0",
+      "purl": "pkg:pypi/snowballstemmer@2.1.0",
+      "description": "This package provides 29 stemmers for 28 languages generated from Snowball algorithms."
+    },
+    {
+      "bom-ref": "pkg:pypi/sphinx@4.0.2",
+      "type": "library",
+      "name": "sphinx",
+      "version": "4.0.2",
+      "purl": "pkg:pypi/sphinx@4.0.2",
+      "description": "Python documentation generator"
+    },
+    {
+      "bom-ref": "pkg:pypi/sphinxcontrib-applehelp@1.0.2",
+      "type": "library",
+      "name": "sphinxcontrib-applehelp",
+      "version": "1.0.2",
+      "purl": "pkg:pypi/sphinxcontrib-applehelp@1.0.2",
+      "description": "sphinxcontrib-applehelp is a sphinx extension which outputs Apple help books"
+    },
+    {
+      "bom-ref": "pkg:pypi/sphinxcontrib-devhelp@1.0.2",
+      "type": "library",
+      "name": "sphinxcontrib-devhelp",
+      "version": "1.0.2",
+      "purl": "pkg:pypi/sphinxcontrib-devhelp@1.0.2",
+      "description": "sphinxcontrib-devhelp is a sphinx extension which outputs Devhelp document."
+    },
+    {
+      "bom-ref": "pkg:pypi/sphinxcontrib-htmlhelp@2.0.0",
+      "type": "library",
+      "name": "sphinxcontrib-htmlhelp",
+      "version": "2.0.0",
+      "purl": "pkg:pypi/sphinxcontrib-htmlhelp@2.0.0",
+      "description": "sphinxcontrib-htmlhelp is a sphinx extension which renders HTML help files"
+    },
+    {
+      "bom-ref": "pkg:pypi/sphinxcontrib-jsmath@1.0.1",
+      "type": "library",
+      "name": "sphinxcontrib-jsmath",
+      "version": "1.0.1",
+      "purl": "pkg:pypi/sphinxcontrib-jsmath@1.0.1",
+      "description": "A sphinx extension which renders display math in HTML via JavaScript"
+    },
+    {
+      "bom-ref": "pkg:pypi/sphinxcontrib-qthelp@1.0.3",
+      "type": "library",
+      "name": "sphinxcontrib-qthelp",
+      "version": "1.0.3",
+      "purl": "pkg:pypi/sphinxcontrib-qthelp@1.0.3",
+      "description": "sphinxcontrib-qthelp is a sphinx extension which outputs QtHelp document."
+    },
+    {
+      "bom-ref": "pkg:pypi/sphinxcontrib-serializinghtml@1.1.5",
+      "type": "library",
+      "name": "sphinxcontrib-serializinghtml",
+      "version": "1.1.5",
+      "purl": "pkg:pypi/sphinxcontrib-serializinghtml@1.1.5",
+      "description": "sphinxcontrib-serializinghtml is a sphinx extension which outputs \"serialized\" HTML files (json and pickle)."
+    },
+    {
+      "bom-ref": "pkg:pypi/toml@0.10.2",
+      "type": "library",
+      "name": "toml",
+      "version": "0.10.2",
+      "purl": "pkg:pypi/toml@0.10.2",
+      "description": "Python Library for Tom's Obvious, Minimal Language"
+    },
+    {
+      "bom-ref": "pkg:pypi/typing-extensions@3.10.0.0",
+      "type": "library",
+      "name": "typing-extensions",
+      "version": "3.10.0.0",
+      "purl": "pkg:pypi/typing-extensions@3.10.0.0",
+      "description": "Backported and Experimental Type Hints for Python 3.5+"
+    },
+    {
+      "bom-ref": "pkg:pypi/urllib3@1.26.5",
+      "type": "library",
+      "name": "urllib3",
+      "version": "1.26.5",
+      "purl": "pkg:pypi/urllib3@1.26.5",
+      "description": "HTTP library with thread-safe connection pooling, file post, and more."
+    },
+    {
+      "bom-ref": "pkg:pypi/zipp@3.4.1",
+      "type": "library",
+      "name": "zipp",
+      "version": "3.4.1",
+      "purl": "pkg:pypi/zipp@3.4.1",
+      "description": "Backport of pathlib-compatible object wrapper for zip files"
     }
   ],
-  "vulnerabilities": []
+  "dependencies": [
+    {
+      "ref": "app:frostming/python-cfonts",
+      "dependsOn": [
+        "pkg:pypi/alabaster@0.7.12",
+        "pkg:pypi/atomicwrites@1.4.0",
+        "pkg:pypi/attrs@21.2.0",
+        "pkg:pypi/babel@2.9.1",
+        "pkg:pypi/certifi@2021.5.30",
+        "pkg:pypi/chardet@4.0.0",
+        "pkg:pypi/colorama@0.4.4",
+        "pkg:pypi/docutils@0.17.1",
+        "pkg:pypi/flake8@3.9.2",
+        "pkg:pypi/idna@2.10",
+        "pkg:pypi/imagesize@1.2.0",
+        "pkg:pypi/importlib-metadata@4.5.0",
+        "pkg:pypi/iniconfig@1.1.1",
+        "pkg:pypi/jinja2@3.0.1",
+        "pkg:pypi/markupsafe@2.0.1",
+        "pkg:pypi/mccabe@0.6.1",
+        "pkg:pypi/packaging@20.9",
+        "pkg:pypi/pluggy@0.13.1",
+        "pkg:pypi/py@1.10.0",
+        "pkg:pypi/pycodestyle@2.7.0",
+        "pkg:pypi/pyflakes@2.3.1",
+        "pkg:pypi/pygments@2.9.0",
+        "pkg:pypi/pyparsing@2.4.7",
+        "pkg:pypi/pytest@6.2.4",
+        "pkg:pypi/pytz@2021.1",
+        "pkg:pypi/requests@2.25.1",
+        "pkg:pypi/setuptools@57.0.0",
+        "pkg:pypi/snowballstemmer@2.1.0",
+        "pkg:pypi/sphinx@4.0.2",
+        "pkg:pypi/sphinxcontrib-applehelp@1.0.2",
+        "pkg:pypi/sphinxcontrib-devhelp@1.0.2",
+        "pkg:pypi/sphinxcontrib-htmlhelp@2.0.0",
+        "pkg:pypi/sphinxcontrib-jsmath@1.0.1",
+        "pkg:pypi/sphinxcontrib-qthelp@1.0.3",
+        "pkg:pypi/sphinxcontrib-serializinghtml@1.1.5",
+        "pkg:pypi/toml@0.10.2",
+        "pkg:pypi/typing-extensions@3.10.0.0",
+        "pkg:pypi/urllib3@1.26.5",
+        "pkg:pypi/zipp@3.4.1"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/alabaster@0.7.12",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/atomicwrites@1.4.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/attrs@21.2.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/babel@2.9.1",
+      "dependsOn": [
+        "pkg:pypi/pytz@2021.1"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/certifi@2021.5.30",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/chardet@4.0.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/colorama@0.4.4",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/docutils@0.17.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/flake8@3.9.2",
+      "dependsOn": [
+        "pkg:pypi/importlib-metadata@4.5.0",
+        "pkg:pypi/mccabe@0.6.1",
+        "pkg:pypi/pycodestyle@2.7.0",
+        "pkg:pypi/pyflakes@2.3.1"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/idna@2.10",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/imagesize@1.2.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/importlib-metadata@4.5.0",
+      "dependsOn": [
+        "pkg:pypi/typing-extensions@3.10.0.0",
+        "pkg:pypi/zipp@3.4.1"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/iniconfig@1.1.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/jinja2@3.0.1",
+      "dependsOn": [
+        "pkg:pypi/markupsafe@2.0.1"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/markupsafe@2.0.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/mccabe@0.6.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/packaging@20.9",
+      "dependsOn": [
+        "pkg:pypi/pyparsing@2.4.7"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/pluggy@0.13.1",
+      "dependsOn": [
+        "pkg:pypi/importlib-metadata@4.5.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/py@1.10.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/pycodestyle@2.7.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/pyflakes@2.3.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/pygments@2.9.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/pyparsing@2.4.7",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/pytest@6.2.4",
+      "dependsOn": [
+        "pkg:pypi/atomicwrites@1.4.0",
+        "pkg:pypi/attrs@21.2.0",
+        "pkg:pypi/colorama@0.4.4",
+        "pkg:pypi/importlib-metadata@4.5.0",
+        "pkg:pypi/iniconfig@1.1.1",
+        "pkg:pypi/packaging@20.9",
+        "pkg:pypi/pluggy@0.13.1",
+        "pkg:pypi/py@1.10.0",
+        "pkg:pypi/toml@0.10.2"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/pytz@2021.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/requests@2.25.1",
+      "dependsOn": [
+        "pkg:pypi/certifi@2021.5.30",
+        "pkg:pypi/chardet@4.0.0",
+        "pkg:pypi/idna@2.10",
+        "pkg:pypi/urllib3@1.26.5"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/setuptools@57.0.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/snowballstemmer@2.1.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/sphinx@4.0.2",
+      "dependsOn": [
+        "pkg:pypi/alabaster@0.7.12",
+        "pkg:pypi/babel@2.9.1",
+        "pkg:pypi/colorama@0.4.4",
+        "pkg:pypi/docutils@0.17.1",
+        "pkg:pypi/imagesize@1.2.0",
+        "pkg:pypi/jinja2@3.0.1",
+        "pkg:pypi/packaging@20.9",
+        "pkg:pypi/pygments@2.9.0",
+        "pkg:pypi/requests@2.25.1",
+        "pkg:pypi/setuptools@57.0.0",
+        "pkg:pypi/snowballstemmer@2.1.0",
+        "pkg:pypi/sphinxcontrib-applehelp@1.0.2",
+        "pkg:pypi/sphinxcontrib-devhelp@1.0.2",
+        "pkg:pypi/sphinxcontrib-htmlhelp@2.0.0",
+        "pkg:pypi/sphinxcontrib-jsmath@1.0.1",
+        "pkg:pypi/sphinxcontrib-qthelp@1.0.3",
+        "pkg:pypi/sphinxcontrib-serializinghtml@1.1.5"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/sphinxcontrib-applehelp@1.0.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/sphinxcontrib-devhelp@1.0.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/sphinxcontrib-htmlhelp@2.0.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/sphinxcontrib-jsmath@1.0.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/sphinxcontrib-qthelp@1.0.3",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/sphinxcontrib-serializinghtml@1.1.5",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/toml@0.10.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/typing-extensions@3.10.0.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/urllib3@1.26.5",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/zipp@3.4.1",
+      "dependsOn": []
+    }
+  ]
 }

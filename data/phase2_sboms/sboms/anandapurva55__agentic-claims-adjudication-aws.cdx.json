@@ -2,10 +2,10 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:ccf36fb1-6690-47c1-a913-39d8c366e593",
+  "serialNumber": "urn:uuid:647f3f2a-b494-463d-8be2-828957580394",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-30T16:01:13+00:00",
+    "timestamp": "2026-12-30T16:09:53+00:00",
     "tools": {
       "components": [
         {
@@ -20,7 +20,7 @@
       ]
     },
     "component": {
-      "bom-ref": "684470b6-2e54-4ef0-bfa5-fb543b612936",
+      "bom-ref": "10a17c91-6000-42ce-a569-78787ec08b10",
       "type": "application",
       "name": "/workspace/data/phase2_sboms/lockfiles/anandapurva55__agentic-claims-adjudication-aws",
       "properties": [
@@ -33,7 +33,7 @@
   },
   "components": [
     {
-      "bom-ref": "2f83fcc5-f728-43c5-b800-6ab2cfc9f2b7",
+      "bom-ref": "d515ea0c-e396-4825-83a5-5cf93dde3c6a",
       "type": "application",
       "name": "uv.lock",
       "properties": [
@@ -1070,15 +1070,15 @@
   ],
   "dependencies": [
     {
-      "ref": "2f83fcc5-f728-43c5-b800-6ab2cfc9f2b7",
+      "ref": "10a17c91-6000-42ce-a569-78787ec08b10",
       "dependsOn": [
-        "pkg:pypi/agentic-claims-adjudication-aws@1.0.0"
+        "d515ea0c-e396-4825-83a5-5cf93dde3c6a"
       ]
     },
     {
-      "ref": "684470b6-2e54-4ef0-bfa5-fb543b612936",
+      "ref": "d515ea0c-e396-4825-83a5-5cf93dde3c6a",
       "dependsOn": [
-        "2f83fcc5-f728-43c5-b800-6ab2cfc9f2b7"
+        "pkg:pypi/agentic-claims-adjudication-aws@1.0.0"
       ]
     },
     {

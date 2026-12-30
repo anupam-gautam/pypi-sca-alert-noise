@@ -2,10 +2,10 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:e595512e-104d-46e4-bb31-7669af939426",
+  "serialNumber": "urn:uuid:b6cf557a-134e-4dc6-8657-739ab24e79ce",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-30T16:00:45+00:00",
+    "timestamp": "2026-12-30T16:09:38+00:00",
     "tools": {
       "components": [
         {
@@ -20,7 +20,7 @@
       ]
     },
     "component": {
-      "bom-ref": "2ebe7e80-3f4f-4a25-be55-d3c057fcf93d",
+      "bom-ref": "4f2df153-dde8-4a96-9740-79509da025f4",
       "type": "application",
       "name": "/workspace/data/phase2_sboms/lockfiles/max-pfeiffer__uvicorn-poetry",
       "properties": [
@@ -33,7 +33,7 @@
   },
   "components": [
     {
-      "bom-ref": "dc8f7bf9-a967-4e5f-9700-9f8157119851",
+      "bom-ref": "e886cf3d-c5fc-41bb-8298-337b4d0d4918",
       "type": "application",
       "name": "poetry.lock",
       "properties": [
@@ -798,13 +798,13 @@
   ],
   "dependencies": [
     {
-      "ref": "2ebe7e80-3f4f-4a25-be55-d3c057fcf93d",
+      "ref": "4f2df153-dde8-4a96-9740-79509da025f4",
       "dependsOn": [
-        "dc8f7bf9-a967-4e5f-9700-9f8157119851"
+        "e886cf3d-c5fc-41bb-8298-337b4d0d4918"
       ]
     },
     {
-      "ref": "dc8f7bf9-a967-4e5f-9700-9f8157119851",
+      "ref": "e886cf3d-c5fc-41bb-8298-337b4d0d4918",
       "dependsOn": [
         "pkg:pypi/bcrypt@4.1.2",
         "pkg:pypi/docker-image-py@0.1.12",

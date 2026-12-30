@@ -3,7 +3,9 @@
 `generate_sboms.py` automates **Stage 1 of Phase 2**. For each repo in `data/phase1_curated/repos_manifest.json`, it:
 
 1. Downloads **only** the exact pinned lock file (`poetry.lock`, `uv.lock`, or `pdm.lock`) at the repo's recorded `commit_sha` into `data/phase2_sboms/lockfiles/` (cached locally).
-2. Runs `trivy fs --format cyclonedx` inside your offline Docker sandbox (`2` CPUs, `4 GB` RAM, `120s` timeout, `--network=none`).
+2. Runs inside your offline Docker sandbox (`2` CPUs, `4 GB` RAM, `120s` timeout, `--network=none`):
+   - `trivy fs --format cyclonedx` for `poetry.lock` and `uv.lock` repos (28 repos).
+   - `pdm_to_cyclonedx.py` (Python 3.12 stdlib `tomllib`) for `pdm.lock` repos (12 repos), since Trivy v0.77.0 does not natively parse `pdm.lock`.
 3. Saves one deterministic CycloneDX SBOM per repo and writes a summary report.
 
 ## How to Execute

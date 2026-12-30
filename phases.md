@@ -126,7 +126,7 @@ Follow these 10 ordered steps across 13 weeks to take your Python (PyPI) SCA ale
 
 - [x] **Step 1 (Week 1):** Lock scope, RQs, and read the 3 baseline methodologies
 - [x] **Step 2 (Week 2):** Curate 30–50 Python repos (`40` done) & 20–30 OSV CVEs (`25` done)
-- [ ] **Step 3 (Week 3):** Set up Dockerized workspace and generate lock-file SBOMs
+- [x] **Step 3 (Week 3):** Set up Dockerized workspace and generate lock-file SBOMs *(40/40 populated: 28 via `trivy`, 12 `pdm.lock` via `pdm_to_cyclonedx`)*
 - [ ] **Step 4 (Week 4):** Run `OSV-Scanner` + `Trivy` baseline scans and normalize alerts to OSV *(Checkpoint 1)*
 - [ ] **Step 5 (Week 5):** Map flagged CVEs to vulnerable Python functions + Missing Metadata log
 - [ ] **Step 6 (Week 6):** Build and test MVP reachability script ($C_{\text{mod}}$ and $C_{\text{vuln\_func}}$) on 5–15 repos

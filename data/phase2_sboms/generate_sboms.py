@@ -52,10 +52,19 @@ def download_pinned_lockfile(repo: dict) -> Path:
     return dest_file
 
 
-def generate_sbom_in_docker(slug: str, lockfile_type: str, timeout_s: int) -> tuple[bool, str]:
+def generate_sbom_in_docker(slug: str, full_name: str, lockfile_type: str, timeout_s: int) -> tuple[bool, str, str]:
     container_lock_dir = f"/workspace/data/phase2_sboms/lockfiles/{slug}"
     container_sbom_out = f"/workspace/data/phase2_sboms/sboms/{slug}.cdx.json"
-    cmd = f"trivy fs --quiet --format cyclonedx --output {container_sbom_out} {container_lock_dir}"
+
+    if lockfile_type == "pdm.lock":
+        generator = "pdm_to_cyclonedx"
+        cmd = (
+            f"python /workspace/data/phase2_sboms/pdm_to_cyclonedx.py "
+            f"{container_lock_dir}/pdm.lock {container_sbom_out} {full_name}"
+        )
+    else:
+        generator = "trivy"
+        cmd = f"trivy fs --quiet --format cyclonedx --output {container_sbom_out} {container_lock_dir}"
 
     proc = subprocess.run(
         [
@@ -75,8 +84,8 @@ def generate_sbom_in_docker(slug: str, lockfile_type: str, timeout_s: int) -> tu
     )
     if proc.returncode != 0:
         err = (proc.stderr or proc.stdout or "").strip()
-        return False, err[:300]
-    return True, "ok"
+        return False, generator, err[:300]
+    return True, generator, "ok"
 
 
 def main() -> int:
@@ -108,21 +117,22 @@ def main() -> int:
             results.append({"repo": full_name, "status": "download_failed", "error": str(exc)})
             continue
 
-        ok, msg = generate_sbom_in_docker(slug, repo["lockfile_type"], args.timeout)
+        ok, generator, msg = generate_sbom_in_docker(slug, full_name, repo["lockfile_type"], args.timeout)
         if not ok or not sbom_path.exists():
             print(f"FAILED: {msg}")
-            results.append({"repo": full_name, "status": "sbom_failed", "error": msg})
+            results.append({"repo": full_name, "status": "sbom_failed", "sbom_generator": generator, "error": msg})
             continue
 
         sbom_data = json.loads(sbom_path.read_text(encoding="utf-8"))
         comp_count = len(sbom_data.get("components") or [])
         ok_count += 1
-        print(f"OK ({comp_count} components)")
+        print(f"OK ({comp_count} components via {generator})")
         results.append(
             {
                 "repo": full_name,
                 "lockfile_type": repo["lockfile_type"],
                 "commit_sha": repo["commit_sha"],
+                "sbom_generator": generator,
                 "sbom_path": str(sbom_path.relative_to(REPO_ROOT)).replace("\\", "/"),
                 "component_count": comp_count,
                 "status": "ok",

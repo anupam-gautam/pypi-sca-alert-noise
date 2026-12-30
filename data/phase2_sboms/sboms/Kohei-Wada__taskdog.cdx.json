@@ -2,10 +2,10 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:1959631a-7207-4b5e-a1a9-5f57e08f0ac1",
+  "serialNumber": "urn:uuid:fb4a89d9-fd33-444a-89df-61da41b67e30",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-30T16:01:07+00:00",
+    "timestamp": "2026-12-30T16:09:50+00:00",
     "tools": {
       "components": [
         {
@@ -20,7 +20,7 @@
       ]
     },
     "component": {
-      "bom-ref": "28f5dd51-d672-47ae-8259-6f13a495ac3c",
+      "bom-ref": "1c6be963-b477-4148-b83c-5f842b570946",
       "type": "application",
       "name": "/workspace/data/phase2_sboms/lockfiles/Kohei-Wada__taskdog",
       "properties": [
@@ -33,7 +33,7 @@
   },
   "components": [
     {
-      "bom-ref": "f385ce8d-d78b-4f46-a1e0-011360edb627",
+      "bom-ref": "3189638e-fdd2-46a0-a010-d1074341d07b",
       "type": "application",
       "name": "uv.lock",
       "properties": [
@@ -1852,13 +1852,13 @@
   ],
   "dependencies": [
     {
-      "ref": "28f5dd51-d672-47ae-8259-6f13a495ac3c",
+      "ref": "1c6be963-b477-4148-b83c-5f842b570946",
       "dependsOn": [
-        "f385ce8d-d78b-4f46-a1e0-011360edb627"
+        "3189638e-fdd2-46a0-a010-d1074341d07b"
       ]
     },
     {
-      "ref": "f385ce8d-d78b-4f46-a1e0-011360edb627",
+      "ref": "3189638e-fdd2-46a0-a010-d1074341d07b",
       "dependsOn": [
         "pkg:pypi/taskdog-workspace@0.32.0"
       ]

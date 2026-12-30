@@ -2,10 +2,10 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:2f4cb638-a59c-4789-a381-7bf15dc2e48a",
+  "serialNumber": "urn:uuid:c64511ea-bb83-472c-acec-af6b2550fe89",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-30T16:01:04+00:00",
+    "timestamp": "2026-12-30T16:09:49+00:00",
     "tools": {
       "components": [
         {
@@ -20,7 +20,7 @@
       ]
     },
     "component": {
-      "bom-ref": "d59f2d1b-13d9-4f07-b81d-848373d7b1b6",
+      "bom-ref": "faabf16c-3670-4ada-84a1-22c03d75760a",
       "type": "application",
       "name": "/workspace/data/phase2_sboms/lockfiles/a5chin__python-uv",
       "properties": [
@@ -33,7 +33,7 @@
   },
   "components": [
     {
-      "bom-ref": "77aa27b7-26b0-4e13-bd16-9646dfbd5496",
+      "bom-ref": "3f4971f1-3f82-4313-9386-875c81c2e690",
       "type": "application",
       "name": "uv.lock",
       "properties": [
@@ -628,15 +628,15 @@
   ],
   "dependencies": [
     {
-      "ref": "77aa27b7-26b0-4e13-bd16-9646dfbd5496",
+      "ref": "3f4971f1-3f82-4313-9386-875c81c2e690",
       "dependsOn": [
         "pkg:pypi/default@0.1.0"
       ]
     },
     {
-      "ref": "d59f2d1b-13d9-4f07-b81d-848373d7b1b6",
+      "ref": "faabf16c-3670-4ada-84a1-22c03d75760a",
       "dependsOn": [
-        "77aa27b7-26b0-4e13-bd16-9646dfbd5496"
+        "3f4971f1-3f82-4313-9386-875c81c2e690"
       ]
     },
     {

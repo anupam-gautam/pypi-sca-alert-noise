@@ -2,10 +2,10 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:d6dcd63b-2abb-43c9-a4b1-c0a130858438",
+  "serialNumber": "urn:uuid:a94bf2d0-91f0-4099-a6d6-b67f59fa0f7d",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-30T16:00:35+00:00",
+    "timestamp": "2026-12-30T16:09:31+00:00",
     "tools": {
       "components": [
         {
@@ -20,7 +20,7 @@
       ]
     },
     "component": {
-      "bom-ref": "0940b568-c5f5-466d-be10-c058c3371e8b",
+      "bom-ref": "2d5208e4-4500-4469-966b-09619065791c",
       "type": "application",
       "name": "/workspace/data/phase2_sboms/lockfiles/drmingler__docling-api",
       "properties": [
@@ -33,7 +33,7 @@
   },
   "components": [
     {
-      "bom-ref": "ca02b7ba-e55e-44bf-94d2-5d980dda93aa",
+      "bom-ref": "79e7fb76-3122-4fa3-a685-7820ce99d85e",
       "type": "application",
       "name": "poetry.lock",
       "properties": [
@@ -2175,13 +2175,13 @@
   ],
   "dependencies": [
     {
-      "ref": "0940b568-c5f5-466d-be10-c058c3371e8b",
+      "ref": "2d5208e4-4500-4469-966b-09619065791c",
       "dependsOn": [
-        "ca02b7ba-e55e-44bf-94d2-5d980dda93aa"
+        "79e7fb76-3122-4fa3-a685-7820ce99d85e"
       ]
     },
     {
-      "ref": "ca02b7ba-e55e-44bf-94d2-5d980dda93aa",
+      "ref": "79e7fb76-3122-4fa3-a685-7820ce99d85e",
       "dependsOn": [
         "pkg:pypi/docling@2.25.1",
         "pkg:pypi/fastapi@0.115.11",

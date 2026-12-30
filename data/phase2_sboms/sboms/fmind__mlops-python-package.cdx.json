@@ -2,10 +2,10 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:5761068b-165f-4e7d-b18e-bff73211abb8",
+  "serialNumber": "urn:uuid:486d3700-c5fa-4408-8028-0bb2bbdba6e9",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-30T16:00:54+00:00",
+    "timestamp": "2026-12-30T16:09:43+00:00",
     "tools": {
       "components": [
         {
@@ -20,7 +20,7 @@
       ]
     },
     "component": {
-      "bom-ref": "22837b09-c0c1-4c7e-924e-829fde8abb69",
+      "bom-ref": "d4eb0941-712e-4180-9776-8be73eedb5d1",
       "type": "application",
       "name": "/workspace/data/phase2_sboms/lockfiles/fmind__mlops-python-package",
       "properties": [
@@ -33,7 +33,7 @@
   },
   "components": [
     {
-      "bom-ref": "a8a54ca8-d586-4eeb-aa6d-6c92e831338e",
+      "bom-ref": "0afb1ed3-1343-4c7f-9e16-3aa9af00ea00",
       "type": "application",
       "name": "uv.lock",
       "properties": [
@@ -1920,15 +1920,15 @@
   ],
   "dependencies": [
     {
-      "ref": "22837b09-c0c1-4c7e-924e-829fde8abb69",
+      "ref": "0afb1ed3-1343-4c7f-9e16-3aa9af00ea00",
       "dependsOn": [
-        "a8a54ca8-d586-4eeb-aa6d-6c92e831338e"
+        "pkg:pypi/bikes@7.0.2"
       ]
     },
     {
-      "ref": "a8a54ca8-d586-4eeb-aa6d-6c92e831338e",
+      "ref": "d4eb0941-712e-4180-9776-8be73eedb5d1",
       "dependsOn": [
-        "pkg:pypi/bikes@7.0.2"
+        "0afb1ed3-1343-4c7f-9e16-3aa9af00ea00"
       ]
     },
     {

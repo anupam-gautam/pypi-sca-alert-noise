@@ -2,10 +2,10 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:a36a0b5e-2026-4c1a-ada5-afcc6da8f013",
+  "serialNumber": "urn:uuid:aeb17bd9-c905-446e-b3e0-477b0e476ad2",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-30T16:00:44+00:00",
+    "timestamp": "2026-12-30T16:09:36+00:00",
     "tools": {
       "components": [
         {
@@ -20,7 +20,7 @@
       ]
     },
     "component": {
-      "bom-ref": "9839877d-6908-4b9c-9eeb-a5c1e1714549",
+      "bom-ref": "1c3d4914-d680-44a1-9ce1-7d22f01fc2e3",
       "type": "application",
       "name": "/workspace/data/phase2_sboms/lockfiles/cjolowicz__nox-poetry",
       "properties": [
@@ -33,7 +33,7 @@
   },
   "components": [
     {
-      "bom-ref": "ec493c42-1aad-4752-87b6-9147953af229",
+      "bom-ref": "ffc3990d-42e5-4cef-9dd8-52fe18200b05",
       "type": "application",
       "name": "poetry.lock",
       "properties": [
@@ -407,13 +407,13 @@
   ],
   "dependencies": [
     {
-      "ref": "9839877d-6908-4b9c-9eeb-a5c1e1714549",
+      "ref": "1c3d4914-d680-44a1-9ce1-7d22f01fc2e3",
       "dependsOn": [
-        "ec493c42-1aad-4752-87b6-9147953af229"
+        "ffc3990d-42e5-4cef-9dd8-52fe18200b05"
       ]
     },
     {
-      "ref": "ec493c42-1aad-4752-87b6-9147953af229",
+      "ref": "ffc3990d-42e5-4cef-9dd8-52fe18200b05",
       "dependsOn": [
         "pkg:pypi/build@1.6.1",
         "pkg:pypi/nox@2026.10.20",

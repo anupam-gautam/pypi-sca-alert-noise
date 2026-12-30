@@ -1,42 +1,1180 @@
 {
-  "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
+  "$schema": "http://cyclonedx.org/schema/bom-1.5.schema.json",
   "bomFormat": "CycloneDX",
-  "specVersion": "1.7",
-  "serialNumber": "urn:uuid:d3bb8979-25de-45c2-9481-05b50bb07d8e",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:e5cee414-ec82-517c-8801-55a58fb51861",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-30T16:00:22+00:00",
-    "tools": {
-      "components": [
-        {
-          "type": "application",
-          "manufacturer": {
-            "name": "Aqua Security Software Ltd."
-          },
-          "group": "aquasecurity",
-          "name": "trivy",
-          "version": "0.77.0"
-        }
-      ]
-    },
+    "timestamp": "2026-12-30T16:09:21Z",
+    "tools": [
+      {
+        "vendor": "phase2-curation",
+        "name": "pdm_to_cyclonedx",
+        "version": "1.0.0"
+      }
+    ],
     "component": {
-      "bom-ref": "e6426e95-4fba-4039-92f5-624bba008afd",
+      "bom-ref": "app:djangostarter/web",
       "type": "application",
-      "name": "/workspace/data/phase2_sboms/lockfiles/djangostarter__web",
-      "properties": [
-        {
-          "name": "aquasecurity:trivy:SchemaVersion",
-          "value": "2"
-        }
-      ]
+      "name": "djangostarter/web"
     }
   },
-  "components": [],
-  "dependencies": [
+  "components": [
     {
-      "ref": "e6426e95-4fba-4039-92f5-624bba008afd",
-      "dependsOn": []
+      "bom-ref": "pkg:pypi/annotated-types@0.6.0",
+      "type": "library",
+      "name": "annotated-types",
+      "version": "0.6.0",
+      "purl": "pkg:pypi/annotated-types@0.6.0",
+      "description": "Reusable constraint types to use with typing.Annotated"
+    },
+    {
+      "bom-ref": "pkg:pypi/anyio@4.11.0",
+      "type": "library",
+      "name": "anyio",
+      "version": "4.11.0",
+      "purl": "pkg:pypi/anyio@4.11.0",
+      "description": "High-level concurrency and networking framework on top of asyncio or Trio"
+    },
+    {
+      "bom-ref": "pkg:pypi/argon2-cffi@23.1.0",
+      "type": "library",
+      "name": "argon2-cffi",
+      "version": "23.1.0",
+      "purl": "pkg:pypi/argon2-cffi@23.1.0",
+      "description": "Argon2 for Python"
+    },
+    {
+      "bom-ref": "pkg:pypi/argon2-cffi-bindings@21.2.0",
+      "type": "library",
+      "name": "argon2-cffi-bindings",
+      "version": "21.2.0",
+      "purl": "pkg:pypi/argon2-cffi-bindings@21.2.0",
+      "description": "Low-level CFFI bindings for Argon2"
+    },
+    {
+      "bom-ref": "pkg:pypi/asgiref@3.8.1",
+      "type": "library",
+      "name": "asgiref",
+      "version": "3.8.1",
+      "purl": "pkg:pypi/asgiref@3.8.1",
+      "description": "ASGI specs, helper code, and adapters"
+    },
+    {
+      "bom-ref": "pkg:pypi/attrs@24.2.0",
+      "type": "library",
+      "name": "attrs",
+      "version": "24.2.0",
+      "purl": "pkg:pypi/attrs@24.2.0",
+      "description": "Classes Without Boilerplate"
+    },
+    {
+      "bom-ref": "pkg:pypi/autobahn@24.4.2",
+      "type": "library",
+      "name": "autobahn",
+      "version": "24.4.2",
+      "purl": "pkg:pypi/autobahn@24.4.2",
+      "description": "WebSocket client & server library, WAMP real-time framework"
+    },
+    {
+      "bom-ref": "pkg:pypi/automat@24.8.1",
+      "type": "library",
+      "name": "automat",
+      "version": "24.8.1",
+      "purl": "pkg:pypi/automat@24.8.1",
+      "description": "Self-service finite-state machines for the programmer on the go."
+    },
+    {
+      "bom-ref": "pkg:pypi/certifi@2024.2.2",
+      "type": "library",
+      "name": "certifi",
+      "version": "2024.2.2",
+      "purl": "pkg:pypi/certifi@2024.2.2",
+      "description": "Python package for providing Mozilla's CA Bundle."
+    },
+    {
+      "bom-ref": "pkg:pypi/cffi@1.16.0",
+      "type": "library",
+      "name": "cffi",
+      "version": "1.16.0",
+      "purl": "pkg:pypi/cffi@1.16.0",
+      "description": "Foreign Function Interface for Python calling C code."
+    },
+    {
+      "bom-ref": "pkg:pypi/charset-normalizer@3.3.2",
+      "type": "library",
+      "name": "charset-normalizer",
+      "version": "3.3.2",
+      "purl": "pkg:pypi/charset-normalizer@3.3.2",
+      "description": "The Real First Universal Charset Detector. Open, modern and actively maintained alternative to Chardet."
+    },
+    {
+      "bom-ref": "pkg:pypi/click@8.3.0",
+      "type": "library",
+      "name": "click",
+      "version": "8.3.0",
+      "purl": "pkg:pypi/click@8.3.0",
+      "description": "Composable command line interface toolkit"
+    },
+    {
+      "bom-ref": "pkg:pypi/colorama@0.4.6",
+      "type": "library",
+      "name": "colorama",
+      "version": "0.4.6",
+      "purl": "pkg:pypi/colorama@0.4.6",
+      "description": "Cross-platform colored terminal text."
+    },
+    {
+      "bom-ref": "pkg:pypi/constantly@23.10.4",
+      "type": "library",
+      "name": "constantly",
+      "version": "23.10.4",
+      "purl": "pkg:pypi/constantly@23.10.4",
+      "description": "Symbolic constants in Python"
+    },
+    {
+      "bom-ref": "pkg:pypi/cryptography@43.0.0",
+      "type": "library",
+      "name": "cryptography",
+      "version": "43.0.0",
+      "purl": "pkg:pypi/cryptography@43.0.0",
+      "description": "cryptography is a package which provides cryptographic recipes and primitives to Python developers."
+    },
+    {
+      "bom-ref": "pkg:pypi/daphne@4.1.2",
+      "type": "library",
+      "name": "daphne",
+      "version": "4.1.2",
+      "purl": "pkg:pypi/daphne@4.1.2",
+      "description": "Django ASGI (HTTP/WebSocket) server"
+    },
+    {
+      "bom-ref": "pkg:pypi/django@5.2",
+      "type": "library",
+      "name": "django",
+      "version": "5.2",
+      "purl": "pkg:pypi/django@5.2",
+      "description": "A high-level Python web framework that encourages rapid development and clean, pragmatic design."
+    },
+    {
+      "bom-ref": "pkg:pypi/django-cors-headers@4.7.0",
+      "type": "library",
+      "name": "django-cors-headers",
+      "version": "4.7.0",
+      "purl": "pkg:pypi/django-cors-headers@4.7.0",
+      "description": "django-cors-headers is a Django application for handling the server headers required for Cross-Origin Resource Sharing (CORS)."
+    },
+    {
+      "bom-ref": "pkg:pypi/django-debug-toolbar@5.1.0",
+      "type": "library",
+      "name": "django-debug-toolbar",
+      "version": "5.1.0",
+      "purl": "pkg:pypi/django-debug-toolbar@5.1.0",
+      "description": "A configurable set of panels that display various debug information about the current request/response."
+    },
+    {
+      "bom-ref": "pkg:pypi/django-jazzmin@3.0.1",
+      "type": "library",
+      "name": "django-jazzmin",
+      "version": "3.0.1",
+      "purl": "pkg:pypi/django-jazzmin@3.0.1",
+      "description": "Drop-in theme for django admin, that utilises AdminLTE 3 & Bootstrap 4 to make yo' admin look jazzy"
+    },
+    {
+      "bom-ref": "pkg:pypi/django-multi-captcha-admin@2.0.0",
+      "type": "library",
+      "name": "django-multi-captcha-admin",
+      "version": "2.0.0",
+      "purl": "pkg:pypi/django-multi-captcha-admin@2.0.0",
+      "description": "easy added captcha to login page of django admin"
+    },
+    {
+      "bom-ref": "pkg:pypi/django-ninja@1.4.1",
+      "type": "library",
+      "name": "django-ninja",
+      "version": "1.4.1",
+      "purl": "pkg:pypi/django-ninja@1.4.1",
+      "description": "Django Ninja - Fast Django REST framework"
+    },
+    {
+      "bom-ref": "pkg:pypi/django-ranged-response@0.2.0",
+      "type": "library",
+      "name": "django-ranged-response",
+      "version": "0.2.0",
+      "purl": "pkg:pypi/django-ranged-response@0.2.0",
+      "description": "Modified Django FileResponse that adds Content-Range headers."
+    },
+    {
+      "bom-ref": "pkg:pypi/django-ratelimit@4.1.0",
+      "type": "library",
+      "name": "django-ratelimit",
+      "version": "4.1.0",
+      "purl": "pkg:pypi/django-ratelimit@4.1.0",
+      "description": "Cache-based rate-limiting for Django."
+    },
+    {
+      "bom-ref": "pkg:pypi/django-redis@5.4.0",
+      "type": "library",
+      "name": "django-redis",
+      "version": "5.4.0",
+      "purl": "pkg:pypi/django-redis@5.4.0",
+      "description": "Full featured redis cache backend for Django."
+    },
+    {
+      "bom-ref": "pkg:pypi/django-simple-captcha@0.6.2",
+      "type": "library",
+      "name": "django-simple-captcha",
+      "version": "0.6.2",
+      "purl": "pkg:pypi/django-simple-captcha@0.6.2",
+      "description": "A very simple, yet powerful, Django captcha application"
+    },
+    {
+      "bom-ref": "pkg:pypi/django-simple-history@3.10.1",
+      "type": "library",
+      "name": "django-simple-history",
+      "version": "3.10.1",
+      "purl": "pkg:pypi/django-simple-history@3.10.1",
+      "description": "Store model history and view/revert changes from admin site."
+    },
+    {
+      "bom-ref": "pkg:pypi/django-split-settings@1.3.2",
+      "type": "library",
+      "name": "django-split-settings",
+      "version": "1.3.2",
+      "purl": "pkg:pypi/django-split-settings@1.3.2",
+      "description": "Organize Django settings into multiple files and directories. Easily override and modify settings. Use wildcards and optional settings files."
+    },
+    {
+      "bom-ref": "pkg:pypi/faker@37.1.0",
+      "type": "library",
+      "name": "faker",
+      "version": "37.1.0",
+      "purl": "pkg:pypi/faker@37.1.0",
+      "description": "Faker is a Python package that generates fake data for you."
+    },
+    {
+      "bom-ref": "pkg:pypi/granian@2.5.6",
+      "type": "library",
+      "name": "granian",
+      "version": "2.5.6",
+      "purl": "pkg:pypi/granian@2.5.6",
+      "description": "A Rust HTTP server for Python applications"
+    },
+    {
+      "bom-ref": "pkg:pypi/gunicorn@23.0.0",
+      "type": "library",
+      "name": "gunicorn",
+      "version": "23.0.0",
+      "purl": "pkg:pypi/gunicorn@23.0.0",
+      "description": "WSGI HTTP Server for UNIX"
+    },
+    {
+      "bom-ref": "pkg:pypi/h11@0.16.0",
+      "type": "library",
+      "name": "h11",
+      "version": "0.16.0",
+      "purl": "pkg:pypi/h11@0.16.0",
+      "description": "A pure-Python, bring-your-own-I/O implementation of HTTP/1.1"
+    },
+    {
+      "bom-ref": "pkg:pypi/h2@4.3.0",
+      "type": "library",
+      "name": "h2",
+      "version": "4.3.0",
+      "purl": "pkg:pypi/h2@4.3.0",
+      "description": "Pure-Python HTTP/2 protocol implementation"
+    },
+    {
+      "bom-ref": "pkg:pypi/hpack@4.1.0",
+      "type": "library",
+      "name": "hpack",
+      "version": "4.1.0",
+      "purl": "pkg:pypi/hpack@4.1.0",
+      "description": "Pure-Python HPACK header encoding"
+    },
+    {
+      "bom-ref": "pkg:pypi/hypercorn@0.18.0",
+      "type": "library",
+      "name": "hypercorn",
+      "version": "0.18.0",
+      "purl": "pkg:pypi/hypercorn@0.18.0",
+      "description": "A ASGI Server based on Hyper libraries and inspired by Gunicorn"
+    },
+    {
+      "bom-ref": "pkg:pypi/hyperframe@6.1.0",
+      "type": "library",
+      "name": "hyperframe",
+      "version": "6.1.0",
+      "purl": "pkg:pypi/hyperframe@6.1.0",
+      "description": "Pure-Python HTTP/2 framing"
+    },
+    {
+      "bom-ref": "pkg:pypi/hyperlink@21.0.0",
+      "type": "library",
+      "name": "hyperlink",
+      "version": "21.0.0",
+      "purl": "pkg:pypi/hyperlink@21.0.0",
+      "description": "A featureful, immutable, and correct URL for Python."
+    },
+    {
+      "bom-ref": "pkg:pypi/idna@3.6",
+      "type": "library",
+      "name": "idna",
+      "version": "3.6",
+      "purl": "pkg:pypi/idna@3.6",
+      "description": "Internationalized Domain Names in Applications (IDNA)"
+    },
+    {
+      "bom-ref": "pkg:pypi/incremental@24.7.2",
+      "type": "library",
+      "name": "incremental",
+      "version": "24.7.2",
+      "purl": "pkg:pypi/incremental@24.7.2",
+      "description": "A small library that versions your Python projects."
+    },
+    {
+      "bom-ref": "pkg:pypi/iniconfig@2.0.0",
+      "type": "library",
+      "name": "iniconfig",
+      "version": "2.0.0",
+      "purl": "pkg:pypi/iniconfig@2.0.0",
+      "description": "brain-dead simple config-ini parsing"
+    },
+    {
+      "bom-ref": "pkg:pypi/jinja2@3.1.6",
+      "type": "library",
+      "name": "jinja2",
+      "version": "3.1.6",
+      "purl": "pkg:pypi/jinja2@3.1.6",
+      "description": "A very fast and expressive template engine."
+    },
+    {
+      "bom-ref": "pkg:pypi/markupsafe@2.1.5",
+      "type": "library",
+      "name": "markupsafe",
+      "version": "2.1.5",
+      "purl": "pkg:pypi/markupsafe@2.1.5",
+      "description": "Safely add untrusted strings to HTML/XML markup."
+    },
+    {
+      "bom-ref": "pkg:pypi/optionaldict@0.1.2",
+      "type": "library",
+      "name": "optionaldict",
+      "version": "0.1.2",
+      "purl": "pkg:pypi/optionaldict@0.1.2",
+      "description": "A dict-like object that ignore NoneType values for Python"
+    },
+    {
+      "bom-ref": "pkg:pypi/orjson@3.10.18",
+      "type": "library",
+      "name": "orjson",
+      "version": "3.10.18",
+      "purl": "pkg:pypi/orjson@3.10.18",
+      "description": "Fast, correct Python JSON library supporting dataclasses, datetimes, and numpy"
+    },
+    {
+      "bom-ref": "pkg:pypi/packaging@24.0",
+      "type": "library",
+      "name": "packaging",
+      "version": "24.0",
+      "purl": "pkg:pypi/packaging@24.0",
+      "description": "Core utilities for Python packages"
+    },
+    {
+      "bom-ref": "pkg:pypi/pillow@11.2.1",
+      "type": "library",
+      "name": "pillow",
+      "version": "11.2.1",
+      "purl": "pkg:pypi/pillow@11.2.1",
+      "description": "Python Imaging Library (Fork)"
+    },
+    {
+      "bom-ref": "pkg:pypi/pluggy@1.5.0",
+      "type": "library",
+      "name": "pluggy",
+      "version": "1.5.0",
+      "purl": "pkg:pypi/pluggy@1.5.0",
+      "description": "plugin and hook calling mechanisms for python"
+    },
+    {
+      "bom-ref": "pkg:pypi/priority@2.0.0",
+      "type": "library",
+      "name": "priority",
+      "version": "2.0.0",
+      "purl": "pkg:pypi/priority@2.0.0",
+      "description": "A pure-Python implementation of the HTTP/2 priority tree"
+    },
+    {
+      "bom-ref": "pkg:pypi/prometheus-client@0.21.1",
+      "type": "library",
+      "name": "prometheus-client",
+      "version": "0.21.1",
+      "purl": "pkg:pypi/prometheus-client@0.21.1",
+      "description": "Python client for the Prometheus monitoring system."
+    },
+    {
+      "bom-ref": "pkg:pypi/pyasn1@0.6.0",
+      "type": "library",
+      "name": "pyasn1",
+      "version": "0.6.0",
+      "purl": "pkg:pypi/pyasn1@0.6.0",
+      "description": "Pure-Python implementation of ASN.1 types and DER/BER/CER codecs (X.208)"
+    },
+    {
+      "bom-ref": "pkg:pypi/pyasn1-modules@0.4.0",
+      "type": "library",
+      "name": "pyasn1-modules",
+      "version": "0.4.0",
+      "purl": "pkg:pypi/pyasn1-modules@0.4.0",
+      "description": "A collection of ASN.1-based protocols modules"
+    },
+    {
+      "bom-ref": "pkg:pypi/pycparser@2.22",
+      "type": "library",
+      "name": "pycparser",
+      "version": "2.22",
+      "purl": "pkg:pypi/pycparser@2.22",
+      "description": "C parser in Python"
+    },
+    {
+      "bom-ref": "pkg:pypi/pycryptodome@3.22.0",
+      "type": "library",
+      "name": "pycryptodome",
+      "version": "3.22.0",
+      "purl": "pkg:pypi/pycryptodome@3.22.0",
+      "description": "Cryptographic library for Python"
+    },
+    {
+      "bom-ref": "pkg:pypi/pydantic@2.11.4",
+      "type": "library",
+      "name": "pydantic",
+      "version": "2.11.4",
+      "purl": "pkg:pypi/pydantic@2.11.4",
+      "description": "Data validation using Python type hints"
+    },
+    {
+      "bom-ref": "pkg:pypi/pydantic-core@2.33.2",
+      "type": "library",
+      "name": "pydantic-core",
+      "version": "2.33.2",
+      "purl": "pkg:pypi/pydantic-core@2.33.2",
+      "description": "Core functionality for Pydantic validation and serialization"
+    },
+    {
+      "bom-ref": "pkg:pypi/pyjwt@2.10.1",
+      "type": "library",
+      "name": "pyjwt",
+      "version": "2.10.1",
+      "purl": "pkg:pypi/pyjwt@2.10.1",
+      "description": "JSON Web Token implementation in Python"
+    },
+    {
+      "bom-ref": "pkg:pypi/pyopenssl@24.2.1",
+      "type": "library",
+      "name": "pyopenssl",
+      "version": "24.2.1",
+      "purl": "pkg:pypi/pyopenssl@24.2.1",
+      "description": "Python wrapper module around the OpenSSL library"
+    },
+    {
+      "bom-ref": "pkg:pypi/pytest@8.3.5",
+      "type": "library",
+      "name": "pytest",
+      "version": "8.3.5",
+      "purl": "pkg:pypi/pytest@8.3.5",
+      "description": "pytest: simple powerful testing with Python"
+    },
+    {
+      "bom-ref": "pkg:pypi/python-dateutil@2.9.0.post0",
+      "type": "library",
+      "name": "python-dateutil",
+      "version": "2.9.0.post0",
+      "purl": "pkg:pypi/python-dateutil@2.9.0.post0",
+      "description": "Extensions to the standard Python datetime module"
+    },
+    {
+      "bom-ref": "pkg:pypi/redis@6.1.0",
+      "type": "library",
+      "name": "redis",
+      "version": "6.1.0",
+      "purl": "pkg:pypi/redis@6.1.0",
+      "description": "Python client for Redis database and key-value store"
+    },
+    {
+      "bom-ref": "pkg:pypi/requests@2.32.3",
+      "type": "library",
+      "name": "requests",
+      "version": "2.32.3",
+      "purl": "pkg:pypi/requests@2.32.3",
+      "description": "Python HTTP for Humans."
+    },
+    {
+      "bom-ref": "pkg:pypi/service-identity@24.1.0",
+      "type": "library",
+      "name": "service-identity",
+      "version": "24.1.0",
+      "purl": "pkg:pypi/service-identity@24.1.0",
+      "description": "Service identity verification for pyOpenSSL & cryptography."
+    },
+    {
+      "bom-ref": "pkg:pypi/setuptools@73.0.1",
+      "type": "library",
+      "name": "setuptools",
+      "version": "73.0.1",
+      "purl": "pkg:pypi/setuptools@73.0.1",
+      "description": "Easily download, build, install, upgrade, and uninstall Python packages"
+    },
+    {
+      "bom-ref": "pkg:pypi/six@1.16.0",
+      "type": "library",
+      "name": "six",
+      "version": "1.16.0",
+      "purl": "pkg:pypi/six@1.16.0",
+      "description": "Python 2 and 3 compatibility utilities"
+    },
+    {
+      "bom-ref": "pkg:pypi/sniffio@1.3.1",
+      "type": "library",
+      "name": "sniffio",
+      "version": "1.3.1",
+      "purl": "pkg:pypi/sniffio@1.3.1",
+      "description": "Sniff out which async library your code is running under"
+    },
+    {
+      "bom-ref": "pkg:pypi/sqlparse@0.4.4",
+      "type": "library",
+      "name": "sqlparse",
+      "version": "0.4.4",
+      "purl": "pkg:pypi/sqlparse@0.4.4",
+      "description": "A non-validating SQL parser."
+    },
+    {
+      "bom-ref": "pkg:pypi/tblib@3.1.0",
+      "type": "library",
+      "name": "tblib",
+      "version": "3.1.0",
+      "purl": "pkg:pypi/tblib@3.1.0",
+      "description": "Traceback serialization library."
+    },
+    {
+      "bom-ref": "pkg:pypi/twisted@24.7.0",
+      "type": "library",
+      "name": "twisted",
+      "version": "24.7.0",
+      "purl": "pkg:pypi/twisted@24.7.0",
+      "description": "An asynchronous networking framework written in Python"
+    },
+    {
+      "bom-ref": "pkg:pypi/txaio@23.1.1",
+      "type": "library",
+      "name": "txaio",
+      "version": "23.1.1",
+      "purl": "pkg:pypi/txaio@23.1.1",
+      "description": "Compatibility API between asyncio/Twisted/Trollius"
+    },
+    {
+      "bom-ref": "pkg:pypi/typing-extensions@4.13.2",
+      "type": "library",
+      "name": "typing-extensions",
+      "version": "4.13.2",
+      "purl": "pkg:pypi/typing-extensions@4.13.2",
+      "description": "Backported and Experimental Type Hints for Python 3.8+"
+    },
+    {
+      "bom-ref": "pkg:pypi/typing-inspection@0.4.0",
+      "type": "library",
+      "name": "typing-inspection",
+      "version": "0.4.0",
+      "purl": "pkg:pypi/typing-inspection@0.4.0",
+      "description": "Runtime typing introspection tools"
+    },
+    {
+      "bom-ref": "pkg:pypi/tzdata@2024.1",
+      "type": "library",
+      "name": "tzdata",
+      "version": "2024.1",
+      "purl": "pkg:pypi/tzdata@2024.1",
+      "description": "Provider of IANA time zone data"
+    },
+    {
+      "bom-ref": "pkg:pypi/urllib3@2.2.1",
+      "type": "library",
+      "name": "urllib3",
+      "version": "2.2.1",
+      "purl": "pkg:pypi/urllib3@2.2.1",
+      "description": "HTTP library with thread-safe connection pooling, file post, and more."
+    },
+    {
+      "bom-ref": "pkg:pypi/uvicorn@0.38.0",
+      "type": "library",
+      "name": "uvicorn",
+      "version": "0.38.0",
+      "purl": "pkg:pypi/uvicorn@0.38.0",
+      "description": "The lightning-fast ASGI server."
+    },
+    {
+      "bom-ref": "pkg:pypi/wechatpy@1.8.18",
+      "type": "library",
+      "name": "wechatpy",
+      "version": "1.8.18",
+      "purl": "pkg:pypi/wechatpy@1.8.18",
+      "description": "WeChat SDK for Python"
+    },
+    {
+      "bom-ref": "pkg:pypi/wsproto@1.3.2",
+      "type": "library",
+      "name": "wsproto",
+      "version": "1.3.2",
+      "purl": "pkg:pypi/wsproto@1.3.2",
+      "description": "Pure-Python WebSocket protocol implementation"
+    },
+    {
+      "bom-ref": "pkg:pypi/xmltodict@0.13.0",
+      "type": "library",
+      "name": "xmltodict",
+      "version": "0.13.0",
+      "purl": "pkg:pypi/xmltodict@0.13.0",
+      "description": "Makes working with XML feel like you are working with JSON"
+    },
+    {
+      "bom-ref": "pkg:pypi/zope-interface@7.0.1",
+      "type": "library",
+      "name": "zope-interface",
+      "version": "7.0.1",
+      "purl": "pkg:pypi/zope-interface@7.0.1",
+      "description": "Interfaces for Python"
     }
   ],
-  "vulnerabilities": []
+  "dependencies": [
+    {
+      "ref": "app:djangostarter/web",
+      "dependsOn": [
+        "pkg:pypi/annotated-types@0.6.0",
+        "pkg:pypi/anyio@4.11.0",
+        "pkg:pypi/argon2-cffi-bindings@21.2.0",
+        "pkg:pypi/argon2-cffi@23.1.0",
+        "pkg:pypi/asgiref@3.8.1",
+        "pkg:pypi/attrs@24.2.0",
+        "pkg:pypi/autobahn@24.4.2",
+        "pkg:pypi/automat@24.8.1",
+        "pkg:pypi/certifi@2024.2.2",
+        "pkg:pypi/cffi@1.16.0",
+        "pkg:pypi/charset-normalizer@3.3.2",
+        "pkg:pypi/click@8.3.0",
+        "pkg:pypi/colorama@0.4.6",
+        "pkg:pypi/constantly@23.10.4",
+        "pkg:pypi/cryptography@43.0.0",
+        "pkg:pypi/daphne@4.1.2",
+        "pkg:pypi/django-cors-headers@4.7.0",
+        "pkg:pypi/django-debug-toolbar@5.1.0",
+        "pkg:pypi/django-jazzmin@3.0.1",
+        "pkg:pypi/django-multi-captcha-admin@2.0.0",
+        "pkg:pypi/django-ninja@1.4.1",
+        "pkg:pypi/django-ranged-response@0.2.0",
+        "pkg:pypi/django-ratelimit@4.1.0",
+        "pkg:pypi/django-redis@5.4.0",
+        "pkg:pypi/django-simple-captcha@0.6.2",
+        "pkg:pypi/django-simple-history@3.10.1",
+        "pkg:pypi/django-split-settings@1.3.2",
+        "pkg:pypi/django@5.2",
+        "pkg:pypi/faker@37.1.0",
+        "pkg:pypi/granian@2.5.6",
+        "pkg:pypi/gunicorn@23.0.0",
+        "pkg:pypi/h11@0.16.0",
+        "pkg:pypi/h2@4.3.0",
+        "pkg:pypi/hpack@4.1.0",
+        "pkg:pypi/hypercorn@0.18.0",
+        "pkg:pypi/hyperframe@6.1.0",
+        "pkg:pypi/hyperlink@21.0.0",
+        "pkg:pypi/idna@3.6",
+        "pkg:pypi/incremental@24.7.2",
+        "pkg:pypi/iniconfig@2.0.0",
+        "pkg:pypi/jinja2@3.1.6",
+        "pkg:pypi/markupsafe@2.1.5",
+        "pkg:pypi/optionaldict@0.1.2",
+        "pkg:pypi/orjson@3.10.18",
+        "pkg:pypi/packaging@24.0",
+        "pkg:pypi/pillow@11.2.1",
+        "pkg:pypi/pluggy@1.5.0",
+        "pkg:pypi/priority@2.0.0",
+        "pkg:pypi/prometheus-client@0.21.1",
+        "pkg:pypi/pyasn1-modules@0.4.0",
+        "pkg:pypi/pyasn1@0.6.0",
+        "pkg:pypi/pycparser@2.22",
+        "pkg:pypi/pycryptodome@3.22.0",
+        "pkg:pypi/pydantic-core@2.33.2",
+        "pkg:pypi/pydantic@2.11.4",
+        "pkg:pypi/pyjwt@2.10.1",
+        "pkg:pypi/pyopenssl@24.2.1",
+        "pkg:pypi/pytest@8.3.5",
+        "pkg:pypi/python-dateutil@2.9.0.post0",
+        "pkg:pypi/redis@6.1.0",
+        "pkg:pypi/requests@2.32.3",
+        "pkg:pypi/service-identity@24.1.0",
+        "pkg:pypi/setuptools@73.0.1",
+        "pkg:pypi/six@1.16.0",
+        "pkg:pypi/sniffio@1.3.1",
+        "pkg:pypi/sqlparse@0.4.4",
+        "pkg:pypi/tblib@3.1.0",
+        "pkg:pypi/twisted@24.7.0",
+        "pkg:pypi/txaio@23.1.1",
+        "pkg:pypi/typing-extensions@4.13.2",
+        "pkg:pypi/typing-inspection@0.4.0",
+        "pkg:pypi/tzdata@2024.1",
+        "pkg:pypi/urllib3@2.2.1",
+        "pkg:pypi/uvicorn@0.38.0",
+        "pkg:pypi/wechatpy@1.8.18",
+        "pkg:pypi/wsproto@1.3.2",
+        "pkg:pypi/xmltodict@0.13.0",
+        "pkg:pypi/zope-interface@7.0.1"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/annotated-types@0.6.0",
+      "dependsOn": [
+        "pkg:pypi/typing-extensions@4.13.2"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/anyio@4.11.0",
+      "dependsOn": [
+        "pkg:pypi/idna@3.6",
+        "pkg:pypi/sniffio@1.3.1",
+        "pkg:pypi/typing-extensions@4.13.2"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/argon2-cffi@23.1.0",
+      "dependsOn": [
+        "pkg:pypi/argon2-cffi-bindings@21.2.0",
+        "pkg:pypi/typing-extensions@4.13.2"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/argon2-cffi-bindings@21.2.0",
+      "dependsOn": [
+        "pkg:pypi/cffi@1.16.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/asgiref@3.8.1",
+      "dependsOn": [
+        "pkg:pypi/typing-extensions@4.13.2"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/attrs@24.2.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/autobahn@24.4.2",
+      "dependsOn": [
+        "pkg:pypi/cryptography@43.0.0",
+        "pkg:pypi/hyperlink@21.0.0",
+        "pkg:pypi/setuptools@73.0.1",
+        "pkg:pypi/txaio@23.1.1"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/automat@24.8.1",
+      "dependsOn": [
+        "pkg:pypi/typing-extensions@4.13.2"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/certifi@2024.2.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/cffi@1.16.0",
+      "dependsOn": [
+        "pkg:pypi/pycparser@2.22"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/charset-normalizer@3.3.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/click@8.3.0",
+      "dependsOn": [
+        "pkg:pypi/colorama@0.4.6"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/colorama@0.4.6",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/constantly@23.10.4",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/cryptography@43.0.0",
+      "dependsOn": [
+        "pkg:pypi/cffi@1.16.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/daphne@4.1.2",
+      "dependsOn": [
+        "pkg:pypi/asgiref@3.8.1",
+        "pkg:pypi/autobahn@24.4.2",
+        "pkg:pypi/twisted@24.7.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/django@5.2",
+      "dependsOn": [
+        "pkg:pypi/argon2-cffi@23.1.0",
+        "pkg:pypi/asgiref@3.8.1",
+        "pkg:pypi/sqlparse@0.4.4",
+        "pkg:pypi/tzdata@2024.1"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/django-cors-headers@4.7.0",
+      "dependsOn": [
+        "pkg:pypi/asgiref@3.8.1",
+        "pkg:pypi/django@5.2"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/django-debug-toolbar@5.1.0",
+      "dependsOn": [
+        "pkg:pypi/django@5.2",
+        "pkg:pypi/sqlparse@0.4.4"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/django-jazzmin@3.0.1",
+      "dependsOn": [
+        "pkg:pypi/django@5.2"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/django-multi-captcha-admin@2.0.0",
+      "dependsOn": [
+        "pkg:pypi/django@5.2"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/django-ninja@1.4.1",
+      "dependsOn": [
+        "pkg:pypi/django@5.2",
+        "pkg:pypi/pydantic@2.11.4"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/django-ranged-response@0.2.0",
+      "dependsOn": [
+        "pkg:pypi/django@5.2"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/django-ratelimit@4.1.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/django-redis@5.4.0",
+      "dependsOn": [
+        "pkg:pypi/django@5.2",
+        "pkg:pypi/redis@6.1.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/django-simple-captcha@0.6.2",
+      "dependsOn": [
+        "pkg:pypi/django-ranged-response@0.2.0",
+        "pkg:pypi/django@5.2",
+        "pkg:pypi/pillow@11.2.1"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/django-simple-history@3.10.1",
+      "dependsOn": [
+        "pkg:pypi/django@5.2"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/django-split-settings@1.3.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/faker@37.1.0",
+      "dependsOn": [
+        "pkg:pypi/tzdata@2024.1"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/granian@2.5.6",
+      "dependsOn": [
+        "pkg:pypi/click@8.3.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/gunicorn@23.0.0",
+      "dependsOn": [
+        "pkg:pypi/packaging@24.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/h11@0.16.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/h2@4.3.0",
+      "dependsOn": [
+        "pkg:pypi/hpack@4.1.0",
+        "pkg:pypi/hyperframe@6.1.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/hpack@4.1.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/hypercorn@0.18.0",
+      "dependsOn": [
+        "pkg:pypi/h11@0.16.0",
+        "pkg:pypi/h2@4.3.0",
+        "pkg:pypi/priority@2.0.0",
+        "pkg:pypi/typing-extensions@4.13.2",
+        "pkg:pypi/wsproto@1.3.2"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/hyperframe@6.1.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/hyperlink@21.0.0",
+      "dependsOn": [
+        "pkg:pypi/idna@3.6"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/idna@3.6",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/incremental@24.7.2",
+      "dependsOn": [
+        "pkg:pypi/setuptools@73.0.1"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/iniconfig@2.0.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/jinja2@3.1.6",
+      "dependsOn": [
+        "pkg:pypi/markupsafe@2.1.5"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/markupsafe@2.1.5",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/optionaldict@0.1.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/orjson@3.10.18",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/packaging@24.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/pillow@11.2.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/pluggy@1.5.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/priority@2.0.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/prometheus-client@0.21.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/pyasn1@0.6.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/pyasn1-modules@0.4.0",
+      "dependsOn": [
+        "pkg:pypi/pyasn1@0.6.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/pycparser@2.22",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/pycryptodome@3.22.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/pydantic@2.11.4",
+      "dependsOn": [
+        "pkg:pypi/annotated-types@0.6.0",
+        "pkg:pypi/pydantic-core@2.33.2",
+        "pkg:pypi/typing-extensions@4.13.2",
+        "pkg:pypi/typing-inspection@0.4.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/pydantic-core@2.33.2",
+      "dependsOn": [
+        "pkg:pypi/typing-extensions@4.13.2"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/pyjwt@2.10.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/pyopenssl@24.2.1",
+      "dependsOn": [
+        "pkg:pypi/cryptography@43.0.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/pytest@8.3.5",
+      "dependsOn": [
+        "pkg:pypi/colorama@0.4.6",
+        "pkg:pypi/iniconfig@2.0.0",
+        "pkg:pypi/packaging@24.0",
+        "pkg:pypi/pluggy@1.5.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/python-dateutil@2.9.0.post0",
+      "dependsOn": [
+        "pkg:pypi/six@1.16.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/redis@6.1.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/requests@2.32.3",
+      "dependsOn": [
+        "pkg:pypi/certifi@2024.2.2",
+        "pkg:pypi/charset-normalizer@3.3.2",
+        "pkg:pypi/idna@3.6",
+        "pkg:pypi/urllib3@2.2.1"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/service-identity@24.1.0",
+      "dependsOn": [
+        "pkg:pypi/attrs@24.2.0",
+        "pkg:pypi/cryptography@43.0.0",
+        "pkg:pypi/pyasn1-modules@0.4.0",
+        "pkg:pypi/pyasn1@0.6.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/setuptools@73.0.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/six@1.16.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/sniffio@1.3.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/sqlparse@0.4.4",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/tblib@3.1.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/twisted@24.7.0",
+      "dependsOn": [
+        "pkg:pypi/attrs@24.2.0",
+        "pkg:pypi/automat@24.8.1",
+        "pkg:pypi/constantly@23.10.4",
+        "pkg:pypi/hyperlink@21.0.0",
+        "pkg:pypi/idna@3.6",
+        "pkg:pypi/incremental@24.7.2",
+        "pkg:pypi/pyopenssl@24.2.1",
+        "pkg:pypi/service-identity@24.1.0",
+        "pkg:pypi/typing-extensions@4.13.2",
+        "pkg:pypi/zope-interface@7.0.1"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/txaio@23.1.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/typing-extensions@4.13.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/typing-inspection@0.4.0",
+      "dependsOn": [
+        "pkg:pypi/typing-extensions@4.13.2"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/tzdata@2024.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/urllib3@2.2.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/uvicorn@0.38.0",
+      "dependsOn": [
+        "pkg:pypi/click@8.3.0",
+        "pkg:pypi/h11@0.16.0",
+        "pkg:pypi/typing-extensions@4.13.2"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/wechatpy@1.8.18",
+      "dependsOn": [
+        "pkg:pypi/optionaldict@0.1.2",
+        "pkg:pypi/python-dateutil@2.9.0.post0",
+        "pkg:pypi/requests@2.32.3",
+        "pkg:pypi/six@1.16.0",
+        "pkg:pypi/xmltodict@0.13.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/wsproto@1.3.2",
+      "dependsOn": [
+        "pkg:pypi/h11@0.16.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/xmltodict@0.13.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/zope-interface@7.0.1",
+      "dependsOn": [
+        "pkg:pypi/setuptools@73.0.1"
+      ]
+    }
+  ]
 }

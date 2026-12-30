@@ -2,10 +2,10 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:002f491a-1f23-4e5d-b824-54454b834e23",
+  "serialNumber": "urn:uuid:a9462e6f-0b5f-4081-be1f-a988c90a643d",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-30T16:01:11+00:00",
+    "timestamp": "2026-12-30T16:09:52+00:00",
     "tools": {
       "components": [
         {
@@ -20,7 +20,7 @@
       ]
     },
     "component": {
-      "bom-ref": "af445dcd-763f-40b6-adeb-c8f648f82a23",
+      "bom-ref": "1462327a-ce13-420a-bae6-08a0b7cf5079",
       "type": "application",
       "name": "/workspace/data/phase2_sboms/lockfiles/Role1776__netmon",
       "properties": [
@@ -33,7 +33,7 @@
   },
   "components": [
     {
-      "bom-ref": "2f5c0b81-e609-42fa-9f13-3e3b4b9eb346",
+      "bom-ref": "84e0ef8a-d86d-4c86-960a-a99d629921d8",
       "type": "application",
       "name": "uv.lock",
       "properties": [
@@ -645,15 +645,15 @@
   ],
   "dependencies": [
     {
-      "ref": "2f5c0b81-e609-42fa-9f13-3e3b4b9eb346",
+      "ref": "1462327a-ce13-420a-bae6-08a0b7cf5079",
       "dependsOn": [
-        "pkg:pypi/netmon@0.1.0"
+        "84e0ef8a-d86d-4c86-960a-a99d629921d8"
       ]
     },
     {
-      "ref": "af445dcd-763f-40b6-adeb-c8f648f82a23",
+      "ref": "84e0ef8a-d86d-4c86-960a-a99d629921d8",
       "dependsOn": [
-        "2f5c0b81-e609-42fa-9f13-3e3b4b9eb346"
+        "pkg:pypi/netmon@0.1.0"
       ]
     },
     {

@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-30T16:01:16Z",
+  "generated_at_utc": "2026-12-30T16:09:55Z",
   "total_attempted": 40,
   "succeeded": 40,
   "failed": 0,
@@ -8,102 +8,115 @@
       "repo": "pdm-project/pdm",
       "lockfile_type": "pdm.lock",
       "commit_sha": "e85bed59a14ae442fd16c6ab17f71ab078df79c6",
+      "sbom_generator": "pdm_to_cyclonedx",
       "sbom_path": "data/phase2_sboms/sboms/pdm-project__pdm.cdx.json",
-      "component_count": 0,
+      "component_count": 94,
       "status": "ok"
     },
     {
       "repo": "openapi-generators/openapi-python-client",
       "lockfile_type": "pdm.lock",
       "commit_sha": "7c4b9f4e660c7db21d798ab19b62b4035263d327",
+      "sbom_generator": "pdm_to_cyclonedx",
       "sbom_path": "data/phase2_sboms/sboms/openapi-generators__openapi-python-client.cdx.json",
-      "component_count": 0,
+      "component_count": 43,
       "status": "ok"
     },
     {
       "repo": "yihong0618/gitblog",
       "lockfile_type": "pdm.lock",
       "commit_sha": "eca1e6cc24c0a06a8347faa1a7e5515a41a4978c",
+      "sbom_generator": "pdm_to_cyclonedx",
       "sbom_path": "data/phase2_sboms/sboms/yihong0618__gitblog.cdx.json",
-      "component_count": 0,
+      "component_count": 19,
       "status": "ok"
     },
     {
       "repo": "amisadmin/fastapi-amis-admin",
       "lockfile_type": "pdm.lock",
       "commit_sha": "028359b092f4ef6cc7aa0a44725c8fe4493e4f21",
+      "sbom_generator": "pdm_to_cyclonedx",
       "sbom_path": "data/phase2_sboms/sboms/amisadmin__fastapi-amis-admin.cdx.json",
-      "component_count": 0,
+      "component_count": 56,
       "status": "ok"
     },
     {
       "repo": "askui/python-sdk",
       "lockfile_type": "pdm.lock",
       "commit_sha": "f5740b4bbb39c6ca225837eb0dc8604516830daa",
+      "sbom_generator": "pdm_to_cyclonedx",
       "sbom_path": "data/phase2_sboms/sboms/askui__python-sdk.cdx.json",
-      "component_count": 0,
+      "component_count": 218,
       "status": "ok"
     },
     {
       "repo": "dranjan/python-plyfile",
       "lockfile_type": "pdm.lock",
       "commit_sha": "9191fccd3a83fcac1f1154b8cb8c756f36897144",
+      "sbom_generator": "pdm_to_cyclonedx",
       "sbom_path": "data/phase2_sboms/sboms/dranjan__python-plyfile.cdx.json",
-      "component_count": 0,
+      "component_count": 52,
       "status": "ok"
     },
     {
       "repo": "KimigaiiWuyi/Bangumi_Auto_Rename",
       "lockfile_type": "pdm.lock",
       "commit_sha": "b91e3897972e2f8b0eec2b2c2350c1b47d903e2f",
+      "sbom_generator": "pdm_to_cyclonedx",
       "sbom_path": "data/phase2_sboms/sboms/KimigaiiWuyi__Bangumi_Auto_Rename.cdx.json",
-      "component_count": 0,
+      "component_count": 58,
       "status": "ok"
     },
     {
       "repo": "LlmKira/fast-langdetect",
       "lockfile_type": "pdm.lock",
       "commit_sha": "939f2a7f202b7bf8e36216f8d8a4975ee9ee35f9",
+      "sbom_generator": "pdm_to_cyclonedx",
       "sbom_path": "data/phase2_sboms/sboms/LlmKira__fast-langdetect.cdx.json",
-      "component_count": 0,
+      "component_count": 17,
       "status": "ok"
     },
     {
       "repo": "abersheeran/kui",
       "lockfile_type": "pdm.lock",
       "commit_sha": "329bb28bf8176be34d88641802c3258c31e28159",
+      "sbom_generator": "pdm_to_cyclonedx",
       "sbom_path": "data/phase2_sboms/sboms/abersheeran__kui.cdx.json",
-      "component_count": 0,
+      "component_count": 31,
       "status": "ok"
     },
     {
       "repo": "djangostarter/web",
       "lockfile_type": "pdm.lock",
       "commit_sha": "2cce2f972b9a794e4830e29d1320f7e470246080",
+      "sbom_generator": "pdm_to_cyclonedx",
       "sbom_path": "data/phase2_sboms/sboms/djangostarter__web.cdx.json",
-      "component_count": 0,
+      "component_count": 78,
       "status": "ok"
     },
     {
       "repo": "frostming/python-cfonts",
       "lockfile_type": "pdm.lock",
       "commit_sha": "ea07cd237d08a622ceb68f77595ce56182338db5",
+      "sbom_generator": "pdm_to_cyclonedx",
       "sbom_path": "data/phase2_sboms/sboms/frostming__python-cfonts.cdx.json",
-      "component_count": 0,
+      "component_count": 39,
       "status": "ok"
     },
     {
       "repo": "HornCopper/Inkar-Suki",
       "lockfile_type": "pdm.lock",
       "commit_sha": "03995b9088d7c80641d732b1c9a5e58da44df79d",
+      "sbom_generator": "pdm_to_cyclonedx",
       "sbom_path": "data/phase2_sboms/sboms/HornCopper__Inkar-Suki.cdx.json",
-      "component_count": 0,
+      "component_count": 120,
       "status": "ok"
     },
     {
       "repo": "python-poetry/poetry",
       "lockfile_type": "poetry.lock",
       "commit_sha": "2ff8206a5117bd6cc945eb024426497224580d87",
+      "sbom_generator": "trivy",
       "sbom_path": "data/phase2_sboms/sboms/python-poetry__poetry.cdx.json",
       "component_count": 54,
       "status": "ok"
@@ -112,6 +125,7 @@
       "repo": "CJackHwang/AIstudioProxyAPI",
       "lockfile_type": "poetry.lock",
       "commit_sha": "044c3db48e956097d4c509c87ebf0ecadb4e79e2",
+      "sbom_generator": "trivy",
       "sbom_path": "data/phase2_sboms/sboms/CJackHwang__AIstudioProxyAPI.cdx.json",
       "component_count": 71,
       "status": "ok"
@@ -120,6 +134,7 @@
       "repo": "nat-n/poethepoet",
       "lockfile_type": "poetry.lock",
       "commit_sha": "b8e96a9c244b6dd1d8b8b46f36957f4420cfa7fd",
+      "sbom_generator": "trivy",
       "sbom_path": "data/phase2_sboms/sboms/nat-n__poethepoet.cdx.json",
       "component_count": 55,
       "status": "ok"
@@ -128,6 +143,7 @@
       "repo": "laurentS/slowapi",
       "lockfile_type": "poetry.lock",
       "commit_sha": "d3442b2e1425a9db535732a0a06248470c7f9fd5",
+      "sbom_generator": "trivy",
       "sbom_path": "data/phase2_sboms/sboms/laurentS__slowapi.cdx.json",
       "component_count": 10,
       "status": "ok"
@@ -136,6 +152,7 @@
       "repo": "ormar-orm/ormar",
       "lockfile_type": "poetry.lock",
       "commit_sha": "ae1f0c8598b98474c003ab6735f409a1723cbff8",
+      "sbom_generator": "trivy",
       "sbom_path": "data/phase2_sboms/sboms/ormar-orm__ormar.cdx.json",
       "component_count": 22,
       "status": "ok"
@@ -144,6 +161,7 @@
       "repo": "drmingler/docling-api",
       "lockfile_type": "poetry.lock",
       "commit_sha": "6ba1ce740ec84a2338c99e5df9463a65616a45e2",
+      "sbom_generator": "trivy",
       "sbom_path": "data/phase2_sboms/sboms/drmingler__docling-api.cdx.json",
       "component_count": 126,
       "status": "ok"
@@ -152,6 +170,7 @@
       "repo": "mtkennerly/poetry-dynamic-versioning",
       "lockfile_type": "poetry.lock",
       "commit_sha": "13894c90f5b08f7c3c8b2d5bb02d11a29502bd1b",
+      "sbom_generator": "trivy",
       "sbom_path": "data/phase2_sboms/sboms/mtkennerly__poetry-dynamic-versioning.cdx.json",
       "component_count": 58,
       "status": "ok"
@@ -160,6 +179,7 @@
       "repo": "jacebrowning/template-python",
       "lockfile_type": "poetry.lock",
       "commit_sha": "258a8c205d7857311d25a43e5b34f28e519f5718",
+      "sbom_generator": "trivy",
       "sbom_path": "data/phase2_sboms/sboms/jacebrowning__template-python.cdx.json",
       "component_count": 33,
       "status": "ok"
@@ -168,6 +188,7 @@
       "repo": "DavidVujic/python-polylith",
       "lockfile_type": "poetry.lock",
       "commit_sha": "ef84798b5108c656b6d9b07276f3d7358c5bbe05",
+      "sbom_generator": "trivy",
       "sbom_path": "data/phase2_sboms/sboms/DavidVujic__python-polylith.cdx.json",
       "component_count": 65,
       "status": "ok"
@@ -176,6 +197,7 @@
       "repo": "mousabaker/poetry-plugin-up",
       "lockfile_type": "poetry.lock",
       "commit_sha": "3abff477d31627bdf9d05100484455786920f7ab",
+      "sbom_generator": "trivy",
       "sbom_path": "data/phase2_sboms/sboms/mousabaker__poetry-plugin-up.cdx.json",
       "component_count": 45,
       "status": "ok"
@@ -184,6 +206,7 @@
       "repo": "cjolowicz/nox-poetry",
       "lockfile_type": "poetry.lock",
       "commit_sha": "1de61fedf266a9f78a24fd1530cb195a7c5e0f93",
+      "sbom_generator": "trivy",
       "sbom_path": "data/phase2_sboms/sboms/cjolowicz__nox-poetry.cdx.json",
       "component_count": 22,
       "status": "ok"
@@ -192,6 +215,7 @@
       "repo": "max-pfeiffer/uvicorn-poetry",
       "lockfile_type": "poetry.lock",
       "commit_sha": "827fea742b83baf65d85aa1bb4e9a7e74f1abea8",
+      "sbom_generator": "trivy",
       "sbom_path": "data/phase2_sboms/sboms/max-pfeiffer__uvicorn-poetry.cdx.json",
       "component_count": 45,
       "status": "ok"
@@ -200,6 +224,7 @@
       "repo": "fedejaure/cookiecutter-modern-pypackage",
       "lockfile_type": "poetry.lock",
       "commit_sha": "d4e1d7bb0c5374beaf38314f7471f44ae81bf48d",
+      "sbom_generator": "trivy",
       "sbom_path": "data/phase2_sboms/sboms/fedejaure__cookiecutter-modern-pypackage.cdx.json",
       "component_count": 83,
       "status": "ok"
@@ -208,6 +233,7 @@
       "repo": "fit-project/fit",
       "lockfile_type": "poetry.lock",
       "commit_sha": "25f5ad9ae6a204faca5e4adae7e500c2b91ff3b2",
+      "sbom_generator": "trivy",
       "sbom_path": "data/phase2_sboms/sboms/fit-project__fit.cdx.json",
       "component_count": 118,
       "status": "ok"
@@ -216,6 +242,7 @@
       "repo": "Kludex/uvicorn",
       "lockfile_type": "uv.lock",
       "commit_sha": "2a9369d442e16d565f51f70d3520dfd7cfcbc87b",
+      "sbom_generator": "trivy",
       "sbom_path": "data/phase2_sboms/sboms/Kludex__uvicorn.cdx.json",
       "component_count": 13,
       "status": "ok"
@@ -224,6 +251,7 @@
       "repo": "EnhancedJax/Bagels",
       "lockfile_type": "uv.lock",
       "commit_sha": "e8fe086a0a18bc31b9fa106516ba2177e60c78d7",
+      "sbom_generator": "trivy",
       "sbom_path": "data/phase2_sboms/sboms/EnhancedJax__Bagels.cdx.json",
       "component_count": 47,
       "status": "ok"
@@ -232,6 +260,7 @@
       "repo": "fmind/mlops-python-package",
       "lockfile_type": "uv.lock",
       "commit_sha": "3b298ab854200228bdc2e4ab9208ce5a36e60d5a",
+      "sbom_generator": "trivy",
       "sbom_path": "data/phase2_sboms/sboms/fmind__mlops-python-package.cdx.json",
       "component_count": 111,
       "status": "ok"
@@ -240,6 +269,7 @@
       "repo": "osprey-oss/cookiecutter-uv",
       "lockfile_type": "uv.lock",
       "commit_sha": "0a28c18c95ebb38633166a91ff2ac485f7cb6583",
+      "sbom_generator": "trivy",
       "sbom_path": "data/phase2_sboms/sboms/osprey-oss__cookiecutter-uv.cdx.json",
       "component_count": 24,
       "status": "ok"
@@ -248,6 +278,7 @@
       "repo": "johnthagen/python-blueprint",
       "lockfile_type": "uv.lock",
       "commit_sha": "d8d6bc6a8660cbb0cb38dd7013fa38eeec74a65b",
+      "sbom_generator": "trivy",
       "sbom_path": "data/phase2_sboms/sboms/johnthagen__python-blueprint.cdx.json",
       "component_count": 15,
       "status": "ok"
@@ -256,6 +287,7 @@
       "repo": "unshackle-dl/unshackle",
       "lockfile_type": "uv.lock",
       "commit_sha": "5a39120332d53f327a1abe48a4ea19d9e7a364f4",
+      "sbom_generator": "trivy",
       "sbom_path": "data/phase2_sboms/sboms/unshackle-dl__unshackle.cdx.json",
       "component_count": 77,
       "status": "ok"
@@ -264,6 +296,7 @@
       "repo": "koldakov/futuramaapi",
       "lockfile_type": "uv.lock",
       "commit_sha": "44a276e1603bdac2e9ec3e7f9ab0f19ca5a33ffa",
+      "sbom_generator": "trivy",
       "sbom_path": "data/phase2_sboms/sboms/koldakov__futuramaapi.cdx.json",
       "component_count": 70,
       "status": "ok"
@@ -272,6 +305,7 @@
       "repo": "a5chin/python-uv",
       "lockfile_type": "uv.lock",
       "commit_sha": "ac62546763bde45d79564b5b54f9b8494ddbb0a5",
+      "sbom_generator": "trivy",
       "sbom_path": "data/phase2_sboms/sboms/a5chin__python-uv.cdx.json",
       "component_count": 35,
       "status": "ok"
@@ -280,6 +314,7 @@
       "repo": "Kohei-Wada/taskdog",
       "lockfile_type": "uv.lock",
       "commit_sha": "2267e5178c675f276887b15c90297eb7365e609c",
+      "sbom_generator": "trivy",
       "sbom_path": "data/phase2_sboms/sboms/Kohei-Wada__taskdog.cdx.json",
       "component_count": 107,
       "status": "ok"
@@ -288,6 +323,7 @@
       "repo": "plynx-team/plynx",
       "lockfile_type": "uv.lock",
       "commit_sha": "23d8ca7620f64d46d0b8242d8dd377e5b542873a",
+      "sbom_generator": "trivy",
       "sbom_path": "data/phase2_sboms/sboms/plynx-team__plynx.cdx.json",
       "component_count": 21,
       "status": "ok"
@@ -296,6 +332,7 @@
       "repo": "Role1776/netmon",
       "lockfile_type": "uv.lock",
       "commit_sha": "8b103de505c82a0860d5b6766d21820b08f7e2f1",
+      "sbom_generator": "trivy",
       "sbom_path": "data/phase2_sboms/sboms/Role1776__netmon.cdx.json",
       "component_count": 36,
       "status": "ok"
@@ -304,6 +341,7 @@
       "repo": "anandapurva55/agentic-claims-adjudication-aws",
       "lockfile_type": "uv.lock",
       "commit_sha": "8a82e1d952e5d053d30a084cdd20bf92a3bf8f72",
+      "sbom_generator": "trivy",
       "sbom_path": "data/phase2_sboms/sboms/anandapurva55__agentic-claims-adjudication-aws.cdx.json",
       "component_count": 61,
       "status": "ok"
@@ -312,6 +350,7 @@
       "repo": "ry-ops/proxmox-mcp-server",
       "lockfile_type": "uv.lock",
       "commit_sha": "810139a4014de64cfca1c8236c38403b0b91c655",
+      "sbom_generator": "trivy",
       "sbom_path": "data/phase2_sboms/sboms/ry-ops__proxmox-mcp-server.cdx.json",
       "component_count": 43,
       "status": "ok"
@@ -320,6 +359,7 @@
       "repo": "john-broadway/proximo",
       "lockfile_type": "uv.lock",
       "commit_sha": "47ccee2f6c34ff2f8f652adf17bb964518642212",
+      "sbom_generator": "trivy",
       "sbom_path": "data/phase2_sboms/sboms/john-broadway__proximo.cdx.json",
       "component_count": 57,
       "status": "ok"

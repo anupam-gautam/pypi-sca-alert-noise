@@ -2,10 +2,10 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:e3c75d56-30f5-45fd-9154-676d7dc84bbb",
+  "serialNumber": "urn:uuid:71c1157b-b9f0-454c-acc0-6664b4d7052d",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-30T16:00:56+00:00",
+    "timestamp": "2026-12-30T16:09:44+00:00",
     "tools": {
       "components": [
         {
@@ -20,7 +20,7 @@
       ]
     },
     "component": {
-      "bom-ref": "04de5d46-4ce0-4e85-8180-108693708ab5",
+      "bom-ref": "26ef1be7-e1bd-4373-9f41-a1b730493ca3",
       "type": "application",
       "name": "/workspace/data/phase2_sboms/lockfiles/osprey-oss__cookiecutter-uv",
       "properties": [
@@ -33,7 +33,7 @@
   },
   "components": [
     {
-      "bom-ref": "c87e36f8-5a04-43f5-8ee4-1fc58d22d444",
+      "bom-ref": "85d5dd65-f8d4-49a5-814e-ce59f5b8cc07",
       "type": "application",
       "name": "uv.lock",
       "properties": [
@@ -441,13 +441,13 @@
   ],
   "dependencies": [
     {
-      "ref": "04de5d46-4ce0-4e85-8180-108693708ab5",
+      "ref": "26ef1be7-e1bd-4373-9f41-a1b730493ca3",
       "dependsOn": [
-        "c87e36f8-5a04-43f5-8ee4-1fc58d22d444"
+        "85d5dd65-f8d4-49a5-814e-ce59f5b8cc07"
       ]
     },
     {
-      "ref": "c87e36f8-5a04-43f5-8ee4-1fc58d22d444",
+      "ref": "85d5dd65-f8d4-49a5-814e-ce59f5b8cc07",
       "dependsOn": [
         "pkg:pypi/cookiecutter-uv@0.0.1"
       ]

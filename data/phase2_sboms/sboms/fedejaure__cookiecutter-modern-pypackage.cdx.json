@@ -2,10 +2,10 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:7ebcb783-e0ef-4c93-a8ae-857d52c0edef",
+  "serialNumber": "urn:uuid:3129442c-c48d-4702-8806-531c42ba14c5",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-30T16:00:47+00:00",
+    "timestamp": "2026-12-30T16:09:39+00:00",
     "tools": {
       "components": [
         {
@@ -20,7 +20,7 @@
       ]
     },
     "component": {
-      "bom-ref": "b32b8563-7cbd-4298-9048-2949d4a694c1",
+      "bom-ref": "277d1097-bb97-40cf-97fa-48ebba6a2905",
       "type": "application",
       "name": "/workspace/data/phase2_sboms/lockfiles/fedejaure__cookiecutter-modern-pypackage",
       "properties": [
@@ -33,7 +33,7 @@
   },
   "components": [
     {
-      "bom-ref": "0b42d2bb-9d6e-4ecf-b111-3fe054ccd65f",
+      "bom-ref": "73b67900-3fc0-4fa4-ab87-0d8f74fa6dec",
       "type": "application",
       "name": "poetry.lock",
       "properties": [
@@ -1444,7 +1444,13 @@
   ],
   "dependencies": [
     {
-      "ref": "0b42d2bb-9d6e-4ecf-b111-3fe054ccd65f",
+      "ref": "277d1097-bb97-40cf-97fa-48ebba6a2905",
+      "dependsOn": [
+        "73b67900-3fc0-4fa4-ab87-0d8f74fa6dec"
+      ]
+    },
+    {
+      "ref": "73b67900-3fc0-4fa4-ab87-0d8f74fa6dec",
       "dependsOn": [
         "pkg:pypi/black@24.10.0",
         "pkg:pypi/bump2version@1.0.1",
@@ -1458,12 +1464,6 @@
         "pkg:pypi/safety@3.2.11",
         "pkg:pypi/watchdog@6.0.0",
         "pkg:pypi/xdoctest@1.2.0"
-      ]
-    },
-    {
-      "ref": "b32b8563-7cbd-4298-9048-2949d4a694c1",
-      "dependsOn": [
-        "0b42d2bb-9d6e-4ecf-b111-3fe054ccd65f"
       ]
     },
     {

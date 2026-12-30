@@ -2,10 +2,10 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:5c47d473-0f8a-4867-9b28-e064d1328c9d",
+  "serialNumber": "urn:uuid:a244f636-a034-4414-b417-e567ce82513a",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-30T16:00:49+00:00",
+    "timestamp": "2026-12-30T16:09:40+00:00",
     "tools": {
       "components": [
         {
@@ -20,7 +20,7 @@
       ]
     },
     "component": {
-      "bom-ref": "f4d6ae91-5b70-4de5-80e2-b68dae4527e9",
+      "bom-ref": "b6587f48-1364-4b22-914f-08dd2e14ef4b",
       "type": "application",
       "name": "/workspace/data/phase2_sboms/lockfiles/fit-project__fit",
       "properties": [
@@ -33,7 +33,7 @@
   },
   "components": [
     {
-      "bom-ref": "1b780594-3fe5-466d-ae4e-edbe560bb4bc",
+      "bom-ref": "14dc67a0-0afb-4683-b90a-8f20c1109ad7",
       "type": "application",
       "name": "poetry.lock",
       "properties": [
@@ -2039,7 +2039,7 @@
   ],
   "dependencies": [
     {
-      "ref": "1b780594-3fe5-466d-ae4e-edbe560bb4bc",
+      "ref": "14dc67a0-0afb-4683-b90a-8f20c1109ad7",
       "dependsOn": [
         "pkg:pypi/brotlipy@0.7.0",
         "pkg:pypi/bs4@0.0.1",
@@ -2063,9 +2063,9 @@
       ]
     },
     {
-      "ref": "f4d6ae91-5b70-4de5-80e2-b68dae4527e9",
+      "ref": "b6587f48-1364-4b22-914f-08dd2e14ef4b",
       "dependsOn": [
-        "1b780594-3fe5-466d-ae4e-edbe560bb4bc"
+        "14dc67a0-0afb-4683-b90a-8f20c1109ad7"
       ]
     },
     {

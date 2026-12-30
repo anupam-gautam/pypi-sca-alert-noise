@@ -2,10 +2,10 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:f60aac97-663c-4feb-8787-07fc3b3b9b36",
+  "serialNumber": "urn:uuid:0638052c-1df9-42d9-b5d2-fc37315d85da",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-30T16:01:16+00:00",
+    "timestamp": "2026-12-30T16:09:55+00:00",
     "tools": {
       "components": [
         {
@@ -20,7 +20,7 @@
       ]
     },
     "component": {
-      "bom-ref": "55f05e2b-2bc4-402a-aaf1-5d8db97c730d",
+      "bom-ref": "6852163e-f27a-43bf-8ba0-a552209feebf",
       "type": "application",
       "name": "/workspace/data/phase2_sboms/lockfiles/john-broadway__proximo",
       "properties": [
@@ -33,7 +33,7 @@
   },
   "components": [
     {
-      "bom-ref": "71727a2e-e8a3-4ebe-96ea-647040c56ba9",
+      "bom-ref": "c4a9de37-3222-4eb1-bd60-2bdaf9903266",
       "type": "application",
       "name": "uv.lock",
       "properties": [
@@ -1002,13 +1002,13 @@
   ],
   "dependencies": [
     {
-      "ref": "55f05e2b-2bc4-402a-aaf1-5d8db97c730d",
+      "ref": "6852163e-f27a-43bf-8ba0-a552209feebf",
       "dependsOn": [
-        "71727a2e-e8a3-4ebe-96ea-647040c56ba9"
+        "c4a9de37-3222-4eb1-bd60-2bdaf9903266"
       ]
     },
     {
-      "ref": "71727a2e-e8a3-4ebe-96ea-647040c56ba9",
+      "ref": "c4a9de37-3222-4eb1-bd60-2bdaf9903266",
       "dependsOn": [
         "pkg:pypi/proximo-proxmox@0.59.0"
       ]
