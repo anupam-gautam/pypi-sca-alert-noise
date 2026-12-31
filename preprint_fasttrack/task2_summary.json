@@ -1,0 +1,55 @@
+{
+  "generated_at_utc": "2026-12-31T02:09:00Z",
+  "total_alerts": 1070,
+  "dependency_class_counts": {
+    "transitive": 689,
+    "direct": 381
+  },
+  "dependency_class_pct": {
+    "transitive": 64.39,
+    "direct": 35.61
+  },
+  "direct_scope_counts": {
+    "transitive": 689,
+    "direct_runtime": 350,
+    "direct_dev_or_optional": 31
+  },
+  "direct_scope_pct": {
+    "transitive": 64.39,
+    "direct_runtime": 32.71,
+    "direct_dev_or_optional": 2.9
+  },
+  "hop_bucket_counts": {
+    "1": 381,
+    "2": 526,
+    "3": 129,
+    "4": 34,
+    "5+": 0,
+    "unresolved": 0
+  },
+  "hop_bucket_pct": {
+    "1": 35.61,
+    "2": 49.16,
+    "3": 12.06,
+    "4": 3.18,
+    "5+": 0.0,
+    "unresolved": 0.0
+  },
+  "hop_source_counts": {
+    "pyproject_bfs": 1070
+  },
+  "by_lockfile_type": {
+    "pdm.lock": {
+      "transitive": 297,
+      "direct": 164
+    },
+    "poetry.lock": {
+      "direct": 172,
+      "transitive": 344
+    },
+    "uv.lock": {
+      "direct": 45,
+      "transitive": 48
+    }
+  }
+}

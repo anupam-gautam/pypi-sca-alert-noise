@@ -1,0 +1,1626 @@
+{
+  "SchemaVersion": 2,
+  "Trivy": {
+    "Version": "0.77.0"
+  },
+  "ReportID": "01a2c7d4-07fe-782e-824f-b776959c8d47",
+  "CreatedAt": "2026-12-30T16:41:31.390539653Z",
+  "ArtifactName": "/workspace/data/phase2_sboms/sboms/fmind__mlops-python-package.cdx.json",
+  "ArtifactType": "cyclonedx",
+  "Results": [
+    {
+      "Target": "uv.lock",
+      "Class": "lang-pkgs",
+      "Type": "uv",
+      "Packages": [
+        {
+          "ID": "aiohappyeyeballs@2.7.1",
+          "Name": "aiohappyeyeballs",
+          "Identifier": {
+            "PURL": "pkg:pypi/aiohappyeyeballs@2.7.1",
+            "UID": "df486840d7f069f5",
+            "BOMRef": "pkg:pypi/aiohappyeyeballs@2.7.1"
+          },
+          "Version": "2.7.1"
+        },
+        {
+          "ID": "aiohttp@3.14.5",
+          "Name": "aiohttp",
+          "Identifier": {
+            "PURL": "pkg:pypi/aiohttp@3.14.5",
+            "UID": "7e410dc47929ad4b",
+            "BOMRef": "pkg:pypi/aiohttp@3.14.5"
+          },
+          "Version": "3.14.5",
+          "DependsOn": [
+            "aiohappyeyeballs@2.7.1",
+            "aiosignal@1.4.0",
+            "attrs@26.1.0",
+            "frozenlist@1.8.0",
+            "multidict@7.1.0",
+            "propcache@0.5.4",
+            "yarl@1.25.1"
+          ]
+        },
+        {
+          "ID": "aiosignal@1.4.0",
+          "Name": "aiosignal",
+          "Identifier": {
+            "PURL": "pkg:pypi/aiosignal@1.4.0",
+            "UID": "f532f4a5a606f511",
+            "BOMRef": "pkg:pypi/aiosignal@1.4.0"
+          },
+          "Version": "1.4.0",
+          "DependsOn": [
+            "frozenlist@1.8.0"
+          ]
+        },
+        {
+          "ID": "alembic@1.20.0",
+          "Name": "alembic",
+          "Identifier": {
+            "PURL": "pkg:pypi/alembic@1.20.0",
+            "UID": "b8d522803bf263f5",
+            "BOMRef": "pkg:pypi/alembic@1.20.0"
+          },
+          "Version": "1.20.0",
+          "DependsOn": [
+            "mako@1.4.3",
+            "sqlalchemy@2.1.4",
+            "typing-extensions@4.16.0"
+          ]
+        },
+        {
+          "ID": "annotated-doc@0.0.5",
+          "Name": "annotated-doc",
+          "Identifier": {
+            "PURL": "pkg:pypi/annotated-doc@0.0.5",
+            "UID": "78bcabeaed3316b2",
+            "BOMRef": "pkg:pypi/annotated-doc@0.0.5"
+          },
+          "Version": "0.0.5"
+        },
+        {
+          "ID": "annotated-types@0.8.0",
+          "Name": "annotated-types",
+          "Identifier": {
+            "PURL": "pkg:pypi/annotated-types@0.8.0",
+            "UID": "5fb9c7f4637c0f56",
+            "BOMRef": "pkg:pypi/annotated-types@0.8.0"
+          },
+          "Version": "0.8.0"
+        },
+        {
+          "ID": "anyio@4.15.1",
+          "Name": "anyio",
+          "Identifier": {
+            "PURL": "pkg:pypi/anyio@4.15.1",
+            "UID": "a8e0835a6f3bc923",
+            "BOMRef": "pkg:pypi/anyio@4.15.1"
+          },
+          "Version": "4.15.1",
+          "DependsOn": [
+            "idna@3.20",
+            "typing-extensions@4.16.0"
+          ]
+        },
+        {
+          "ID": "attrs@26.1.0",
+          "Name": "attrs",
+          "Identifier": {
+            "PURL": "pkg:pypi/attrs@26.1.0",
+            "UID": "39d10c90cbb8e4bb",
+            "BOMRef": "pkg:pypi/attrs@26.1.0"
+          },
+          "Version": "26.1.0"
+        },
+        {
+          "ID": "bikes@7.0.2",
+          "Name": "bikes",
+          "Identifier": {
+            "PURL": "pkg:pypi/bikes@7.0.2",
+            "UID": "51d8528cda80ed0d",
+            "BOMRef": "pkg:pypi/bikes@7.0.2"
+          },
+          "Version": "7.0.2",
+          "DependsOn": [
+            "loguru@0.7.3",
+            "matplotlib@3.11.2",
+            "mlflow@3.18.1",
+            "numba@0.68.0",
+            "numpy@2.5.4",
+            "nvidia-ml-py@13.615.71",
+            "omegaconf@2.4.0",
+            "pandas@3.0.6",
+            "pandera@0.34.1",
+            "plyer@2.1.0",
+            "psutil@7.2.2",
+            "pyarrow@25.0.1",
+            "pydantic-settings@2.15.0",
+            "pydantic@2.14.1",
+            "scikit-learn@1.9.1",
+            "setuptools@84.2.1",
+            "shap@0.53.0",
+            "skops@0.16.0"
+          ]
+        },
+        {
+          "ID": "blinker@1.9.0",
+          "Name": "blinker",
+          "Identifier": {
+            "PURL": "pkg:pypi/blinker@1.9.0",
+            "UID": "1a330dbf34ad87e3",
+            "BOMRef": "pkg:pypi/blinker@1.9.0"
+          },
+          "Version": "1.9.0"
+        },
+        {
+          "ID": "cachetools@7.2.1",
+          "Name": "cachetools",
+          "Identifier": {
+            "PURL": "pkg:pypi/cachetools@7.2.1",
+            "UID": "c9702e73a01d50a6",
+            "BOMRef": "pkg:pypi/cachetools@7.2.1"
+          },
+          "Version": "7.2.1"
+        },
+        {
+          "ID": "certifi@2026.10.23",
+          "Name": "certifi",
+          "Identifier": {
+            "PURL": "pkg:pypi/certifi@2026.10.23",
+            "UID": "143c3e985ab78594",
+            "BOMRef": "pkg:pypi/certifi@2026.10.23"
+          },
+          "Version": "2026.10.23"
+        },
+        {
+          "ID": "cffi@2.1.1",
+          "Name": "cffi",
+          "Identifier": {
+            "PURL": "pkg:pypi/cffi@2.1.1",
+            "UID": "1e6ed977924f0cd6",
+            "BOMRef": "pkg:pypi/cffi@2.1.1"
+          },
+          "Version": "2.1.1",
+          "DependsOn": [
+            "pycparser@3.11"
+          ]
+        },
+        {
+          "ID": "charset-normalizer@3.5.2",
+          "Name": "charset-normalizer",
+          "Identifier": {
+            "PURL": "pkg:pypi/charset-normalizer@3.5.2",
+            "UID": "439321534624476f",
+            "BOMRef": "pkg:pypi/charset-normalizer@3.5.2"
+          },
+          "Version": "3.5.2"
+        },
+        {
+          "ID": "click@8.5.0",
+          "Name": "click",
+          "Identifier": {
+            "PURL": "pkg:pypi/click@8.5.0",
+            "UID": "326384e62d85d44f",
+            "BOMRef": "pkg:pypi/click@8.5.0"
+          },
+          "Version": "8.5.0"
+        },
+        {
+          "ID": "cloudpickle@3.1.2",
+          "Name": "cloudpickle",
+          "Identifier": {
+            "PURL": "pkg:pypi/cloudpickle@3.1.2",
+            "UID": "36dc3da2f6c8ba8c",
+            "BOMRef": "pkg:pypi/cloudpickle@3.1.2"
+          },
+          "Version": "3.1.2"
+        },
+        {
+          "ID": "colorama@0.4.6",
+          "Name": "colorama",
+          "Identifier": {
+            "PURL": "pkg:pypi/colorama@0.4.6",
+            "UID": "a2a056caa2e6e942",
+            "BOMRef": "pkg:pypi/colorama@0.4.6"
+          },
+          "Version": "0.4.6"
+        },
+        {
+          "ID": "contourpy@1.4.0",
+          "Name": "contourpy",
+          "Identifier": {
+            "PURL": "pkg:pypi/contourpy@1.4.0",
+            "UID": "db5d4fc8d28406e2",
+            "BOMRef": "pkg:pypi/contourpy@1.4.0"
+          },
+          "Version": "1.4.0",
+          "DependsOn": [
+            "numpy@2.5.4"
+          ]
+        },
+        {
+          "ID": "cryptography@50.0.2",
+          "Name": "cryptography",
+          "Identifier": {
+            "PURL": "pkg:pypi/cryptography@50.0.2",
+            "UID": "f2a0196ac031eaf7",
+            "BOMRef": "pkg:pypi/cryptography@50.0.2"
+          },
+          "Version": "50.0.2",
+          "DependsOn": [
+            "cffi@2.1.1"
+          ]
+        },
+        {
+          "ID": "cycler@0.12.1",
+          "Name": "cycler",
+          "Identifier": {
+            "PURL": "pkg:pypi/cycler@0.12.1",
+            "UID": "fc5763daed747361",
+            "BOMRef": "pkg:pypi/cycler@0.12.1"
+          },
+          "Version": "0.12.1"
+        },
+        {
+          "ID": "databricks-sdk@0.151.0",
+          "Name": "databricks-sdk",
+          "Identifier": {
+            "PURL": "pkg:pypi/databricks-sdk@0.151.0",
+            "UID": "8aa4433c09bfab26",
+            "BOMRef": "pkg:pypi/databricks-sdk@0.151.0"
+          },
+          "Version": "0.151.0",
+          "DependsOn": [
+            "google-auth@2.61.0",
+            "protobuf@6.33.6",
+            "requests@2.34.2",
+            "urllib3@2.8.0"
+          ]
+        },
+        {
+          "ID": "docker@7.2.0",
+          "Name": "docker",
+          "Identifier": {
+            "PURL": "pkg:pypi/docker@7.2.0",
+            "UID": "e7d87c405a1b49cb",
+            "BOMRef": "pkg:pypi/docker@7.2.0"
+          },
+          "Version": "7.2.0",
+          "DependsOn": [
+            "pywin32@312",
+            "requests@2.34.2",
+            "urllib3@2.8.0"
+          ]
+        },
+        {
+          "ID": "fastapi@0.143.0",
+          "Name": "fastapi",
+          "Identifier": {
+            "PURL": "pkg:pypi/fastapi@0.143.0",
+            "UID": "3ba94a4593fdb50f",
+            "BOMRef": "pkg:pypi/fastapi@0.143.0"
+          },
+          "Version": "0.143.0",
+          "DependsOn": [
+            "annotated-doc@0.0.5",
+            "opentelemetry-api@1.45.2",
+            "pydantic@2.14.1",
+            "starlette@1.7.0",
+            "typing-extensions@4.16.0",
+            "typing-inspection@0.4.4"
+          ]
+        },
+        {
+          "ID": "flask@3.1.3",
+          "Name": "flask",
+          "Identifier": {
+            "PURL": "pkg:pypi/flask@3.1.3",
+            "UID": "a96e57a7ec1b25e3",
+            "BOMRef": "pkg:pypi/flask@3.1.3"
+          },
+          "Version": "3.1.3",
+          "DependsOn": [
+            "blinker@1.9.0",
+            "click@8.5.0",
+            "itsdangerous@2.2.0",
+            "jinja2@3.1.6",
+            "markupsafe@3.0.4",
+            "werkzeug@3.1.9"
+          ]
+        },
+        {
+          "ID": "flask-cors@6.0.5",
+          "Name": "flask-cors",
+          "Identifier": {
+            "PURL": "pkg:pypi/flask-cors@6.0.5",
+            "UID": "3cffda57eb9831da",
+            "BOMRef": "pkg:pypi/flask-cors@6.0.5"
+          },
+          "Version": "6.0.5",
+          "DependsOn": [
+            "flask@3.1.3",
+            "werkzeug@3.1.9"
+          ]
+        },
+        {
+          "ID": "fonttools@4.66.1",
+          "Name": "fonttools",
+          "Identifier": {
+            "PURL": "pkg:pypi/fonttools@4.66.1",
+            "UID": "10fe8efd61c44ffc",
+            "BOMRef": "pkg:pypi/fonttools@4.66.1"
+          },
+          "Version": "4.66.1"
+        },
+        {
+          "ID": "frozenlist@1.8.0",
+          "Name": "frozenlist",
+          "Identifier": {
+            "PURL": "pkg:pypi/frozenlist@1.8.0",
+            "UID": "e18793b616ac95b5",
+            "BOMRef": "pkg:pypi/frozenlist@1.8.0"
+          },
+          "Version": "1.8.0"
+        },
+        {
+          "ID": "gitdb@4.0.12",
+          "Name": "gitdb",
+          "Identifier": {
+            "PURL": "pkg:pypi/gitdb@4.0.12",
+            "UID": "f3f92ea1a288e925",
+            "BOMRef": "pkg:pypi/gitdb@4.0.12"
+          },
+          "Version": "4.0.12",
+          "DependsOn": [
+            "smmap@5.0.3"
+          ]
+        },
+        {
+          "ID": "gitpython@3.2.1",
+          "Name": "gitpython",
+          "Identifier": {
+            "PURL": "pkg:pypi/gitpython@3.2.1",
+            "UID": "1d9c633ccfd5ad62",
+            "BOMRef": "pkg:pypi/gitpython@3.2.1"
+          },
+          "Version": "3.2.1",
+          "DependsOn": [
+            "gitdb@4.0.12"
+          ]
+        },
+        {
+          "ID": "google-auth@2.61.0",
+          "Name": "google-auth",
+          "Identifier": {
+            "PURL": "pkg:pypi/google-auth@2.61.0",
+            "UID": "efc871eabe4ab3ef",
+            "BOMRef": "pkg:pypi/google-auth@2.61.0"
+          },
+          "Version": "2.61.0",
+          "DependsOn": [
+            "cryptography@50.0.2",
+            "pyasn1-modules@0.4.2"
+          ]
+        },
+        {
+          "ID": "graphene@3.4.3",
+          "Name": "graphene",
+          "Identifier": {
+            "PURL": "pkg:pypi/graphene@3.4.3",
+            "UID": "160ed33a20cd21d5",
+            "BOMRef": "pkg:pypi/graphene@3.4.3"
+          },
+          "Version": "3.4.3",
+          "DependsOn": [
+            "graphql-core@3.2.13",
+            "graphql-relay@3.2.0",
+            "python-dateutil@2.9.0.post0",
+            "typing-extensions@4.16.0"
+          ]
+        },
+        {
+          "ID": "graphql-core@3.2.13",
+          "Name": "graphql-core",
+          "Identifier": {
+            "PURL": "pkg:pypi/graphql-core@3.2.13",
+            "UID": "288d6c8062b50970",
+            "BOMRef": "pkg:pypi/graphql-core@3.2.13"
+          },
+          "Version": "3.2.13"
+        },
+        {
+          "ID": "graphql-relay@3.2.0",
+          "Name": "graphql-relay",
+          "Identifier": {
+            "PURL": "pkg:pypi/graphql-relay@3.2.0",
+            "UID": "ccc8f52f138ac15",
+            "BOMRef": "pkg:pypi/graphql-relay@3.2.0"
+          },
+          "Version": "3.2.0",
+          "DependsOn": [
+            "graphql-core@3.2.13"
+          ]
+        },
+        {
+          "ID": "gunicorn@26.2.0",
+          "Name": "gunicorn",
+          "Identifier": {
+            "PURL": "pkg:pypi/gunicorn@26.2.0",
+            "UID": "8b670da05623a428",
+            "BOMRef": "pkg:pypi/gunicorn@26.2.0"
+          },
+          "Version": "26.2.0"
+        },
+        {
+          "ID": "h11@0.16.0",
+          "Name": "h11",
+          "Identifier": {
+            "PURL": "pkg:pypi/h11@0.16.0",
+            "UID": "df39dcf5a46e68e5",
+            "BOMRef": "pkg:pypi/h11@0.16.0"
+          },
+          "Version": "0.16.0"
+        },
+        {
+          "ID": "huey@3.4.0",
+          "Name": "huey",
+          "Identifier": {
+            "PURL": "pkg:pypi/huey@3.4.0",
+            "UID": "bc028d78376f984d",
+            "BOMRef": "pkg:pypi/huey@3.4.0"
+          },
+          "Version": "3.4.0"
+        },
+        {
+          "ID": "idna@3.20",
+          "Name": "idna",
+          "Identifier": {
+            "PURL": "pkg:pypi/idna@3.20",
+            "UID": "65da2a1aad3acc5e",
+            "BOMRef": "pkg:pypi/idna@3.20"
+          },
+          "Version": "3.20"
+        },
+        {
+          "ID": "importlib-metadata@9.0.1",
+          "Name": "importlib-metadata",
+          "Identifier": {
+            "PURL": "pkg:pypi/importlib-metadata@9.0.1",
+            "UID": "4f78f5d9b3390917",
+            "BOMRef": "pkg:pypi/importlib-metadata@9.0.1"
+          },
+          "Version": "9.0.1",
+          "DependsOn": [
+            "zipp@4.1.1"
+          ]
+        },
+        {
+          "ID": "itsdangerous@2.2.0",
+          "Name": "itsdangerous",
+          "Identifier": {
+            "PURL": "pkg:pypi/itsdangerous@2.2.0",
+            "UID": "9c5f147933e7bdb",
+            "BOMRef": "pkg:pypi/itsdangerous@2.2.0"
+          },
+          "Version": "2.2.0"
+        },
+        {
+          "ID": "jinja2@3.1.6",
+          "Name": "jinja2",
+          "Identifier": {
+            "PURL": "pkg:pypi/jinja2@3.1.6",
+            "UID": "d61aeb4e163c4389",
+            "BOMRef": "pkg:pypi/jinja2@3.1.6"
+          },
+          "Version": "3.1.6",
+          "DependsOn": [
+            "markupsafe@3.0.4"
+          ]
+        },
+        {
+          "ID": "joblib@1.6.0",
+          "Name": "joblib",
+          "Identifier": {
+            "PURL": "pkg:pypi/joblib@1.6.0",
+            "UID": "d19c363ea80e6735",
+            "BOMRef": "pkg:pypi/joblib@1.6.0"
+          },
+          "Version": "1.6.0",
+          "DependsOn": [
+            "cloudpickle@3.1.2"
+          ]
+        },
+        {
+          "ID": "kiwisolver@1.5.1",
+          "Name": "kiwisolver",
+          "Identifier": {
+            "PURL": "pkg:pypi/kiwisolver@1.5.1",
+            "UID": "9aa842013cc7ee25",
+            "BOMRef": "pkg:pypi/kiwisolver@1.5.1"
+          },
+          "Version": "1.5.1"
+        },
+        {
+          "ID": "llvmlite@0.50.0",
+          "Name": "llvmlite",
+          "Identifier": {
+            "PURL": "pkg:pypi/llvmlite@0.50.0",
+            "UID": "fe7f3b483813172f",
+            "BOMRef": "pkg:pypi/llvmlite@0.50.0"
+          },
+          "Version": "0.50.0"
+        },
+        {
+          "ID": "loguru@0.7.3",
+          "Name": "loguru",
+          "Identifier": {
+            "PURL": "pkg:pypi/loguru@0.7.3",
+            "UID": "f21e04c9732842cf",
+            "BOMRef": "pkg:pypi/loguru@0.7.3"
+          },
+          "Version": "0.7.3",
+          "DependsOn": [
+            "colorama@0.4.6",
+            "win32-setctime@1.2.0"
+          ]
+        },
+        {
+          "ID": "mako@1.4.3",
+          "Name": "mako",
+          "Identifier": {
+            "PURL": "pkg:pypi/mako@1.4.3",
+            "UID": "fb8372c185b0fb26",
+            "BOMRef": "pkg:pypi/mako@1.4.3"
+          },
+          "Version": "1.4.3",
+          "DependsOn": [
+            "markupsafe@3.0.4"
+          ]
+        },
+        {
+          "ID": "markupsafe@3.0.4",
+          "Name": "markupsafe",
+          "Identifier": {
+            "PURL": "pkg:pypi/markupsafe@3.0.4",
+            "UID": "bfc45d660c9f2897",
+            "BOMRef": "pkg:pypi/markupsafe@3.0.4"
+          },
+          "Version": "3.0.4"
+        },
+        {
+          "ID": "matplotlib@3.11.2",
+          "Name": "matplotlib",
+          "Identifier": {
+            "PURL": "pkg:pypi/matplotlib@3.11.2",
+            "UID": "7a6e092428d58652",
+            "BOMRef": "pkg:pypi/matplotlib@3.11.2"
+          },
+          "Version": "3.11.2",
+          "DependsOn": [
+            "contourpy@1.4.0",
+            "cycler@0.12.1",
+            "fonttools@4.66.1",
+            "kiwisolver@1.5.1",
+            "numpy@2.5.4",
+            "packaging@26.3",
+            "pillow@13.0.0",
+            "pyparsing@3.3.3",
+            "python-dateutil@2.9.0.post0"
+          ]
+        },
+        {
+          "ID": "mlflow@3.18.1",
+          "Name": "mlflow",
+          "Identifier": {
+            "PURL": "pkg:pypi/mlflow@3.18.1",
+            "UID": "32bc7562281f6d37",
+            "BOMRef": "pkg:pypi/mlflow@3.18.1"
+          },
+          "Version": "3.18.1",
+          "DependsOn": [
+            "aiohttp@3.14.5",
+            "alembic@1.20.0",
+            "cryptography@50.0.2",
+            "docker@7.2.0",
+            "flask-cors@6.0.5",
+            "flask@3.1.3",
+            "graphene@3.4.3",
+            "gunicorn@26.2.0",
+            "huey@3.4.0",
+            "matplotlib@3.11.2",
+            "mlflow-skinny@3.18.1",
+            "mlflow-tracing@3.18.1",
+            "numpy@2.5.4",
+            "pandas@3.0.6",
+            "pyarrow@25.0.1",
+            "scikit-learn@1.9.1",
+            "scipy@1.18.1",
+            "skops@0.16.0",
+            "sqlalchemy@2.1.4",
+            "waitress@3.0.2"
+          ]
+        },
+        {
+          "ID": "mlflow-skinny@3.18.1",
+          "Name": "mlflow-skinny",
+          "Identifier": {
+            "PURL": "pkg:pypi/mlflow-skinny@3.18.1",
+            "UID": "5b17a2a222ea564d",
+            "BOMRef": "pkg:pypi/mlflow-skinny@3.18.1"
+          },
+          "Version": "3.18.1",
+          "DependsOn": [
+            "anyio@4.15.1",
+            "cachetools@7.2.1",
+            "click@8.5.0",
+            "cloudpickle@3.1.2",
+            "databricks-sdk@0.151.0",
+            "fastapi@0.143.0",
+            "gitpython@3.2.1",
+            "importlib-metadata@9.0.1",
+            "opentelemetry-api@1.45.2",
+            "opentelemetry-proto@1.45.1",
+            "opentelemetry-sdk@1.45.2",
+            "packaging@26.3",
+            "protobuf@6.33.6",
+            "pydantic@2.14.1",
+            "python-dotenv@1.2.4",
+            "python-multipart@0.0.34",
+            "pyyaml@6.0.3",
+            "requests@2.34.2",
+            "sqlparse@0.6.1",
+            "starlette@1.7.0",
+            "typing-extensions@4.16.0",
+            "uvicorn@0.54.0"
+          ]
+        },
+        {
+          "ID": "mlflow-tracing@3.18.1",
+          "Name": "mlflow-tracing",
+          "Identifier": {
+            "PURL": "pkg:pypi/mlflow-tracing@3.18.1",
+            "UID": "a83a8bc0b1a3e16d",
+            "BOMRef": "pkg:pypi/mlflow-tracing@3.18.1"
+          },
+          "Version": "3.18.1",
+          "DependsOn": [
+            "cachetools@7.2.1",
+            "databricks-sdk@0.151.0",
+            "opentelemetry-api@1.45.2",
+            "opentelemetry-proto@1.45.1",
+            "opentelemetry-sdk@1.45.2",
+            "packaging@26.3",
+            "protobuf@6.33.6",
+            "pydantic@2.14.1"
+          ]
+        },
+        {
+          "ID": "multidict@7.1.0",
+          "Name": "multidict",
+          "Identifier": {
+            "PURL": "pkg:pypi/multidict@7.1.0",
+            "UID": "b717f114c31a782b",
+            "BOMRef": "pkg:pypi/multidict@7.1.0"
+          },
+          "Version": "7.1.0"
+        },
+        {
+          "ID": "mypy-extensions@1.1.0",
+          "Name": "mypy-extensions",
+          "Identifier": {
+            "PURL": "pkg:pypi/mypy-extensions@1.1.0",
+            "UID": "d5eaf434a22cc38a",
+            "BOMRef": "pkg:pypi/mypy-extensions@1.1.0"
+          },
+          "Version": "1.1.0"
+        },
+        {
+          "ID": "narwhals@2.27.1",
+          "Name": "narwhals",
+          "Identifier": {
+            "PURL": "pkg:pypi/narwhals@2.27.1",
+            "UID": "2c69225b3d6607f6",
+            "BOMRef": "pkg:pypi/narwhals@2.27.1"
+          },
+          "Version": "2.27.1"
+        },
+        {
+          "ID": "numba@0.68.0",
+          "Name": "numba",
+          "Identifier": {
+            "PURL": "pkg:pypi/numba@0.68.0",
+            "UID": "35ad0fdf7f76588f",
+            "BOMRef": "pkg:pypi/numba@0.68.0"
+          },
+          "Version": "0.68.0",
+          "DependsOn": [
+            "llvmlite@0.50.0",
+            "numpy@2.5.4"
+          ]
+        },
+        {
+          "ID": "numpy@2.5.4",
+          "Name": "numpy",
+          "Identifier": {
+            "PURL": "pkg:pypi/numpy@2.5.4",
+            "UID": "5e9f89bb3bdf6ef6",
+            "BOMRef": "pkg:pypi/numpy@2.5.4"
+          },
+          "Version": "2.5.4"
+        },
+        {
+          "ID": "nvidia-ml-py@13.615.71",
+          "Name": "nvidia-ml-py",
+          "Identifier": {
+            "PURL": "pkg:pypi/nvidia-ml-py@13.615.71",
+            "UID": "fbba84ad89ae7449",
+            "BOMRef": "pkg:pypi/nvidia-ml-py@13.615.71"
+          },
+          "Version": "13.615.71"
+        },
+        {
+          "ID": "omegaconf@2.4.0",
+          "Name": "omegaconf",
+          "Identifier": {
+            "PURL": "pkg:pypi/omegaconf@2.4.0",
+            "UID": "53eee86a97996a2b",
+            "BOMRef": "pkg:pypi/omegaconf@2.4.0"
+          },
+          "Version": "2.4.0",
+          "DependsOn": [
+            "pyyaml@6.0.3"
+          ]
+        },
+        {
+          "ID": "opentelemetry-api@1.45.2",
+          "Name": "opentelemetry-api",
+          "Identifier": {
+            "PURL": "pkg:pypi/opentelemetry-api@1.45.2",
+            "UID": "d0d2bd75c8ce16f1",
+            "BOMRef": "pkg:pypi/opentelemetry-api@1.45.2"
+          },
+          "Version": "1.45.2",
+          "DependsOn": [
+            "typing-extensions@4.16.0"
+          ]
+        },
+        {
+          "ID": "opentelemetry-proto@1.45.1",
+          "Name": "opentelemetry-proto",
+          "Identifier": {
+            "PURL": "pkg:pypi/opentelemetry-proto@1.45.1",
+            "UID": "b5a6283e739db0f9",
+            "BOMRef": "pkg:pypi/opentelemetry-proto@1.45.1"
+          },
+          "Version": "1.45.1",
+          "DependsOn": [
+            "protobuf@6.33.6"
+          ]
+        },
+        {
+          "ID": "opentelemetry-sdk@1.45.2",
+          "Name": "opentelemetry-sdk",
+          "Identifier": {
+            "PURL": "pkg:pypi/opentelemetry-sdk@1.45.2",
+            "UID": "df958a2589da3f3f",
+            "BOMRef": "pkg:pypi/opentelemetry-sdk@1.45.2"
+          },
+          "Version": "1.45.2",
+          "DependsOn": [
+            "opentelemetry-api@1.45.2",
+            "opentelemetry-semantic-conventions@0.66b2",
+            "typing-extensions@4.16.0"
+          ]
+        },
+        {
+          "ID": "opentelemetry-semantic-conventions@0.66b2",
+          "Name": "opentelemetry-semantic-conventions",
+          "Identifier": {
+            "PURL": "pkg:pypi/opentelemetry-semantic-conventions@0.66b2",
+            "UID": "83d81f9cb219a8ee",
+            "BOMRef": "pkg:pypi/opentelemetry-semantic-conventions@0.66b2"
+          },
+          "Version": "0.66b2",
+          "DependsOn": [
+            "opentelemetry-api@1.45.2",
+            "typing-extensions@4.16.0"
+          ]
+        },
+        {
+          "ID": "packaging@26.3",
+          "Name": "packaging",
+          "Identifier": {
+            "PURL": "pkg:pypi/packaging@26.3",
+            "UID": "e8224893dcaf4408",
+            "BOMRef": "pkg:pypi/packaging@26.3"
+          },
+          "Version": "26.3"
+        },
+        {
+          "ID": "pandas@3.0.6",
+          "Name": "pandas",
+          "Identifier": {
+            "PURL": "pkg:pypi/pandas@3.0.6",
+            "UID": "a8237f3dcd2e61db",
+            "BOMRef": "pkg:pypi/pandas@3.0.6"
+          },
+          "Version": "3.0.6",
+          "DependsOn": [
+            "numpy@2.5.4",
+            "python-dateutil@2.9.0.post0",
+            "tzdata@2026.5"
+          ]
+        },
+        {
+          "ID": "pandera@0.34.1",
+          "Name": "pandera",
+          "Identifier": {
+            "PURL": "pkg:pypi/pandera@0.34.1",
+            "UID": "ed7c2d82262990dc",
+            "BOMRef": "pkg:pypi/pandera@0.34.1"
+          },
+          "Version": "0.34.1",
+          "DependsOn": [
+            "packaging@26.3",
+            "pydantic@2.14.1",
+            "typeguard@4.6.0",
+            "typing-extensions@4.16.0",
+            "typing-inspect@0.9.0"
+          ]
+        },
+        {
+          "ID": "pillow@13.0.0",
+          "Name": "pillow",
+          "Identifier": {
+            "PURL": "pkg:pypi/pillow@13.0.0",
+            "UID": "43f0820a207cee48",
+            "BOMRef": "pkg:pypi/pillow@13.0.0"
+          },
+          "Version": "13.0.0"
+        },
+        {
+          "ID": "plyer@2.1.0",
+          "Name": "plyer",
+          "Identifier": {
+            "PURL": "pkg:pypi/plyer@2.1.0",
+            "UID": "67d689832f80b0f2",
+            "BOMRef": "pkg:pypi/plyer@2.1.0"
+          },
+          "Version": "2.1.0"
+        },
+        {
+          "ID": "prettytable@3.18.0",
+          "Name": "prettytable",
+          "Identifier": {
+            "PURL": "pkg:pypi/prettytable@3.18.0",
+            "UID": "22658c4c3237b743",
+            "BOMRef": "pkg:pypi/prettytable@3.18.0"
+          },
+          "Version": "3.18.0",
+          "DependsOn": [
+            "wcwidth@0.9.2"
+          ]
+        },
+        {
+          "ID": "propcache@0.5.4",
+          "Name": "propcache",
+          "Identifier": {
+            "PURL": "pkg:pypi/propcache@0.5.4",
+            "UID": "c0209357877cacfb",
+            "BOMRef": "pkg:pypi/propcache@0.5.4"
+          },
+          "Version": "0.5.4"
+        },
+        {
+          "ID": "protobuf@6.33.6",
+          "Name": "protobuf",
+          "Identifier": {
+            "PURL": "pkg:pypi/protobuf@6.33.6",
+            "UID": "b704904c6f1f0ecb",
+            "BOMRef": "pkg:pypi/protobuf@6.33.6"
+          },
+          "Version": "6.33.6"
+        },
+        {
+          "ID": "psutil@7.2.2",
+          "Name": "psutil",
+          "Identifier": {
+            "PURL": "pkg:pypi/psutil@7.2.2",
+            "UID": "1b75bbb42b9bb32",
+            "BOMRef": "pkg:pypi/psutil@7.2.2"
+          },
+          "Version": "7.2.2"
+        },
+        {
+          "ID": "pyarrow@25.0.1",
+          "Name": "pyarrow",
+          "Identifier": {
+            "PURL": "pkg:pypi/pyarrow@25.0.1",
+            "UID": "86507b6e5e2ea61f",
+            "BOMRef": "pkg:pypi/pyarrow@25.0.1"
+          },
+          "Version": "25.0.1"
+        },
+        {
+          "ID": "pyasn1@0.6.5",
+          "Name": "pyasn1",
+          "Identifier": {
+            "PURL": "pkg:pypi/pyasn1@0.6.5",
+            "UID": "51ed3e66bdbe0bd3",
+            "BOMRef": "pkg:pypi/pyasn1@0.6.5"
+          },
+          "Version": "0.6.5"
+        },
+        {
+          "ID": "pyasn1-modules@0.4.2",
+          "Name": "pyasn1-modules",
+          "Identifier": {
+            "PURL": "pkg:pypi/pyasn1-modules@0.4.2",
+            "UID": "955201fd54a150db",
+            "BOMRef": "pkg:pypi/pyasn1-modules@0.4.2"
+          },
+          "Version": "0.4.2",
+          "DependsOn": [
+            "pyasn1@0.6.5"
+          ]
+        },
+        {
+          "ID": "pycparser@3.11",
+          "Name": "pycparser",
+          "Identifier": {
+            "PURL": "pkg:pypi/pycparser@3.11",
+            "UID": "102fb757e909a15",
+            "BOMRef": "pkg:pypi/pycparser@3.11"
+          },
+          "Version": "3.11"
+        },
+        {
+          "ID": "pydantic@2.14.1",
+          "Name": "pydantic",
+          "Identifier": {
+            "PURL": "pkg:pypi/pydantic@2.14.1",
+            "UID": "164b7c71808eee3e",
+            "BOMRef": "pkg:pypi/pydantic@2.14.1"
+          },
+          "Version": "2.14.1",
+          "DependsOn": [
+            "annotated-types@0.8.0",
+            "pydantic-core@2.50.1",
+            "typing-extensions@4.16.0",
+            "typing-inspection@0.4.4"
+          ]
+        },
+        {
+          "ID": "pydantic-core@2.50.1",
+          "Name": "pydantic-core",
+          "Identifier": {
+            "PURL": "pkg:pypi/pydantic-core@2.50.1",
+            "UID": "de41fcb74a96c909",
+            "BOMRef": "pkg:pypi/pydantic-core@2.50.1"
+          },
+          "Version": "2.50.1",
+          "DependsOn": [
+            "typing-extensions@4.16.0"
+          ]
+        },
+        {
+          "ID": "pydantic-settings@2.15.0",
+          "Name": "pydantic-settings",
+          "Identifier": {
+            "PURL": "pkg:pypi/pydantic-settings@2.15.0",
+            "UID": "8a62676f8768baa1",
+            "BOMRef": "pkg:pypi/pydantic-settings@2.15.0"
+          },
+          "Version": "2.15.0",
+          "DependsOn": [
+            "pydantic@2.14.1",
+            "python-dotenv@1.2.4",
+            "typing-inspection@0.4.4"
+          ]
+        },
+        {
+          "ID": "pyparsing@3.3.3",
+          "Name": "pyparsing",
+          "Identifier": {
+            "PURL": "pkg:pypi/pyparsing@3.3.3",
+            "UID": "86ec07ccb7fe931d",
+            "BOMRef": "pkg:pypi/pyparsing@3.3.3"
+          },
+          "Version": "3.3.3"
+        },
+        {
+          "ID": "python-dateutil@2.9.0.post0",
+          "Name": "python-dateutil",
+          "Identifier": {
+            "PURL": "pkg:pypi/python-dateutil@2.9.0.post0",
+            "UID": "3a580b72ada49a0b",
+            "BOMRef": "pkg:pypi/python-dateutil@2.9.0.post0"
+          },
+          "Version": "2.9.0.post0",
+          "DependsOn": [
+            "six@1.17.0"
+          ]
+        },
+        {
+          "ID": "python-dotenv@1.2.4",
+          "Name": "python-dotenv",
+          "Identifier": {
+            "PURL": "pkg:pypi/python-dotenv@1.2.4",
+            "UID": "d29f32c756234747",
+            "BOMRef": "pkg:pypi/python-dotenv@1.2.4"
+          },
+          "Version": "1.2.4"
+        },
+        {
+          "ID": "python-multipart@0.0.34",
+          "Name": "python-multipart",
+          "Identifier": {
+            "PURL": "pkg:pypi/python-multipart@0.0.34",
+            "UID": "17199daa36a9439d",
+            "BOMRef": "pkg:pypi/python-multipart@0.0.34"
+          },
+          "Version": "0.0.34"
+        },
+        {
+          "ID": "pywin32@312",
+          "Name": "pywin32",
+          "Identifier": {
+            "PURL": "pkg:pypi/pywin32@312",
+            "UID": "2e7b134360be70de",
+            "BOMRef": "pkg:pypi/pywin32@312"
+          },
+          "Version": "312"
+        },
+        {
+          "ID": "pyyaml@6.0.3",
+          "Name": "pyyaml",
+          "Identifier": {
+            "PURL": "pkg:pypi/pyyaml@6.0.3",
+            "UID": "b576bb46ececc085",
+            "BOMRef": "pkg:pypi/pyyaml@6.0.3"
+          },
+          "Version": "6.0.3"
+        },
+        {
+          "ID": "requests@2.34.2",
+          "Name": "requests",
+          "Identifier": {
+            "PURL": "pkg:pypi/requests@2.34.2",
+            "UID": "e8860db270069c42",
+            "BOMRef": "pkg:pypi/requests@2.34.2"
+          },
+          "Version": "2.34.2",
+          "DependsOn": [
+            "certifi@2026.10.23",
+            "charset-normalizer@3.5.2",
+            "idna@3.20",
+            "urllib3@2.8.0"
+          ]
+        },
+        {
+          "ID": "scikit-learn@1.9.1",
+          "Name": "scikit-learn",
+          "Identifier": {
+            "PURL": "pkg:pypi/scikit-learn@1.9.1",
+            "UID": "683632d13c796de1",
+            "BOMRef": "pkg:pypi/scikit-learn@1.9.1"
+          },
+          "Version": "1.9.1",
+          "DependsOn": [
+            "joblib@1.6.0",
+            "narwhals@2.27.1",
+            "numpy@2.5.4",
+            "scipy@1.18.1",
+            "threadpoolctl@3.7.0"
+          ]
+        },
+        {
+          "ID": "scipy@1.18.1",
+          "Name": "scipy",
+          "Identifier": {
+            "PURL": "pkg:pypi/scipy@1.18.1",
+            "UID": "4287480682696e34",
+            "BOMRef": "pkg:pypi/scipy@1.18.1"
+          },
+          "Version": "1.18.1",
+          "DependsOn": [
+            "numpy@2.5.4"
+          ]
+        },
+        {
+          "ID": "setuptools@84.2.1",
+          "Name": "setuptools",
+          "Identifier": {
+            "PURL": "pkg:pypi/setuptools@84.2.1",
+            "UID": "436f33e710ea96bf",
+            "BOMRef": "pkg:pypi/setuptools@84.2.1"
+          },
+          "Version": "84.2.1"
+        },
+        {
+          "ID": "shap@0.53.0",
+          "Name": "shap",
+          "Identifier": {
+            "PURL": "pkg:pypi/shap@0.53.0",
+            "UID": "1f82ebc875fd9ddf",
+            "BOMRef": "pkg:pypi/shap@0.53.0"
+          },
+          "Version": "0.53.0",
+          "DependsOn": [
+            "cloudpickle@3.1.2",
+            "numpy@2.5.4",
+            "packaging@26.3",
+            "pandas@3.0.6",
+            "scikit-learn@1.9.1",
+            "scipy@1.18.1",
+            "slicer@0.0.8",
+            "tqdm@4.70.1"
+          ]
+        },
+        {
+          "ID": "six@1.17.0",
+          "Name": "six",
+          "Identifier": {
+            "PURL": "pkg:pypi/six@1.17.0",
+            "UID": "677e48791e25d21",
+            "BOMRef": "pkg:pypi/six@1.17.0"
+          },
+          "Version": "1.17.0"
+        },
+        {
+          "ID": "skops@0.16.0",
+          "Name": "skops",
+          "Identifier": {
+            "PURL": "pkg:pypi/skops@0.16.0",
+            "UID": "aba46fac9fd09470",
+            "BOMRef": "pkg:pypi/skops@0.16.0"
+          },
+          "Version": "0.16.0",
+          "DependsOn": [
+            "numpy@2.5.4",
+            "packaging@26.3",
+            "prettytable@3.18.0",
+            "scikit-learn@1.9.1",
+            "scipy@1.18.1"
+          ]
+        },
+        {
+          "ID": "slicer@0.0.8",
+          "Name": "slicer",
+          "Identifier": {
+            "PURL": "pkg:pypi/slicer@0.0.8",
+            "UID": "4a9daefad3586c4e",
+            "BOMRef": "pkg:pypi/slicer@0.0.8"
+          },
+          "Version": "0.0.8"
+        },
+        {
+          "ID": "smmap@5.0.3",
+          "Name": "smmap",
+          "Identifier": {
+            "PURL": "pkg:pypi/smmap@5.0.3",
+            "UID": "40faf5e24a59ce05",
+            "BOMRef": "pkg:pypi/smmap@5.0.3"
+          },
+          "Version": "5.0.3"
+        },
+        {
+          "ID": "sqlalchemy@2.1.4",
+          "Name": "sqlalchemy",
+          "Identifier": {
+            "PURL": "pkg:pypi/sqlalchemy@2.1.4",
+            "UID": "7b8b220ac92fe2cf",
+            "BOMRef": "pkg:pypi/sqlalchemy@2.1.4"
+          },
+          "Version": "2.1.4",
+          "DependsOn": [
+            "typing-extensions@4.16.0"
+          ]
+        },
+        {
+          "ID": "sqlparse@0.6.1",
+          "Name": "sqlparse",
+          "Identifier": {
+            "PURL": "pkg:pypi/sqlparse@0.6.1",
+            "UID": "457dddc5fcd267df",
+            "BOMRef": "pkg:pypi/sqlparse@0.6.1"
+          },
+          "Version": "0.6.1"
+        },
+        {
+          "ID": "starlette@1.7.0",
+          "Name": "starlette",
+          "Identifier": {
+            "PURL": "pkg:pypi/starlette@1.7.0",
+            "UID": "53299f9bd2f9fa5a",
+            "BOMRef": "pkg:pypi/starlette@1.7.0"
+          },
+          "Version": "1.7.0",
+          "DependsOn": [
+            "anyio@4.15.1"
+          ]
+        },
+        {
+          "ID": "threadpoolctl@3.7.0",
+          "Name": "threadpoolctl",
+          "Identifier": {
+            "PURL": "pkg:pypi/threadpoolctl@3.7.0",
+            "UID": "ff1ab2c2da1b1843",
+            "BOMRef": "pkg:pypi/threadpoolctl@3.7.0"
+          },
+          "Version": "3.7.0"
+        },
+        {
+          "ID": "tqdm@4.70.1",
+          "Name": "tqdm",
+          "Identifier": {
+            "PURL": "pkg:pypi/tqdm@4.70.1",
+            "UID": "dc3610324d6e3876",
+            "BOMRef": "pkg:pypi/tqdm@4.70.1"
+          },
+          "Version": "4.70.1",
+          "DependsOn": [
+            "colorama@0.4.6"
+          ]
+        },
+        {
+          "ID": "typeguard@4.6.0",
+          "Name": "typeguard",
+          "Identifier": {
+            "PURL": "pkg:pypi/typeguard@4.6.0",
+            "UID": "544790ffa663c035",
+            "BOMRef": "pkg:pypi/typeguard@4.6.0"
+          },
+          "Version": "4.6.0",
+          "DependsOn": [
+            "typing-extensions@4.16.0"
+          ]
+        },
+        {
+          "ID": "typing-extensions@4.16.0",
+          "Name": "typing-extensions",
+          "Identifier": {
+            "PURL": "pkg:pypi/typing-extensions@4.16.0",
+            "UID": "723395bea24ede41",
+            "BOMRef": "pkg:pypi/typing-extensions@4.16.0"
+          },
+          "Version": "4.16.0"
+        },
+        {
+          "ID": "typing-inspect@0.9.0",
+          "Name": "typing-inspect",
+          "Identifier": {
+            "PURL": "pkg:pypi/typing-inspect@0.9.0",
+            "UID": "99d60ecfefa51505",
+            "BOMRef": "pkg:pypi/typing-inspect@0.9.0"
+          },
+          "Version": "0.9.0",
+          "DependsOn": [
+            "mypy-extensions@1.1.0",
+            "typing-extensions@4.16.0"
+          ]
+        },
+        {
+          "ID": "typing-inspection@0.4.4",
+          "Name": "typing-inspection",
+          "Identifier": {
+            "PURL": "pkg:pypi/typing-inspection@0.4.4",
+            "UID": "96cf62fdf649b679",
+            "BOMRef": "pkg:pypi/typing-inspection@0.4.4"
+          },
+          "Version": "0.4.4",
+          "DependsOn": [
+            "typing-extensions@4.16.0"
+          ]
+        },
+        {
+          "ID": "tzdata@2026.5",
+          "Name": "tzdata",
+          "Identifier": {
+            "PURL": "pkg:pypi/tzdata@2026.5",
+            "UID": "6798643ec13c65e0",
+            "BOMRef": "pkg:pypi/tzdata@2026.5"
+          },
+          "Version": "2026.5"
+        },
+        {
+          "ID": "urllib3@2.8.0",
+          "Name": "urllib3",
+          "Identifier": {
+            "PURL": "pkg:pypi/urllib3@2.8.0",
+            "UID": "a6209252f3eecf35",
+            "BOMRef": "pkg:pypi/urllib3@2.8.0"
+          },
+          "Version": "2.8.0"
+        },
+        {
+          "ID": "uvicorn@0.54.0",
+          "Name": "uvicorn",
+          "Identifier": {
+            "PURL": "pkg:pypi/uvicorn@0.54.0",
+            "UID": "43bf906a905b6295",
+            "BOMRef": "pkg:pypi/uvicorn@0.54.0"
+          },
+          "Version": "0.54.0",
+          "DependsOn": [
+            "click@8.5.0",
+            "h11@0.16.0"
+          ]
+        },
+        {
+          "ID": "waitress@3.0.2",
+          "Name": "waitress",
+          "Identifier": {
+            "PURL": "pkg:pypi/waitress@3.0.2",
+            "UID": "8ccb49ec242907c1",
+            "BOMRef": "pkg:pypi/waitress@3.0.2"
+          },
+          "Version": "3.0.2"
+        },
+        {
+          "ID": "wcwidth@0.9.2",
+          "Name": "wcwidth",
+          "Identifier": {
+            "PURL": "pkg:pypi/wcwidth@0.9.2",
+            "UID": "f65a73d50fc37d9c",
+            "BOMRef": "pkg:pypi/wcwidth@0.9.2"
+          },
+          "Version": "0.9.2"
+        },
+        {
+          "ID": "werkzeug@3.1.9",
+          "Name": "werkzeug",
+          "Identifier": {
+            "PURL": "pkg:pypi/werkzeug@3.1.9",
+            "UID": "3f76b422b313bd12",
+            "BOMRef": "pkg:pypi/werkzeug@3.1.9"
+          },
+          "Version": "3.1.9",
+          "DependsOn": [
+            "markupsafe@3.0.4"
+          ]
+        },
+        {
+          "ID": "win32-setctime@1.2.0",
+          "Name": "win32-setctime",
+          "Identifier": {
+            "PURL": "pkg:pypi/win32-setctime@1.2.0",
+            "UID": "1a6714e72f628d81",
+            "BOMRef": "pkg:pypi/win32-setctime@1.2.0"
+          },
+          "Version": "1.2.0"
+        },
+        {
+          "ID": "yarl@1.25.1",
+          "Name": "yarl",
+          "Identifier": {
+            "PURL": "pkg:pypi/yarl@1.25.1",
+            "UID": "cfe09c1b044d1ae9",
+            "BOMRef": "pkg:pypi/yarl@1.25.1"
+          },
+          "Version": "1.25.1",
+          "DependsOn": [
+            "idna@3.20",
+            "multidict@7.1.0",
+            "propcache@0.5.4"
+          ]
+        },
+        {
+          "ID": "zipp@4.1.1",
+          "Name": "zipp",
+          "Identifier": {
+            "PURL": "pkg:pypi/zipp@4.1.1",
+            "UID": "8aa7489812957cea",
+            "BOMRef": "pkg:pypi/zipp@4.1.1"
+          },
+          "Version": "4.1.1"
+        }
+      ],
+      "Vulnerabilities": [
+        {
+          "VulnerabilityID": "CVE-2026-137940",
+          "VendorIDs": [
+            "GHSA-rr9w-vmjp-9cg9"
+          ],
+          "PkgID": "pillow@13.0.0",
+          "PkgName": "pillow",
+          "PkgIdentifier": {
+            "PURL": "pkg:pypi/pillow@13.0.0",
+            "UID": "43f0820a207cee48",
+            "BOMRef": "pkg:pypi/pillow@13.0.0"
+          },
+          "InstalledVersion": "13.0.0",
+          "Status": "affected",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-137940",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory pip",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip"
+          },
+          "Fingerprint": "sha256:52ba621c1c6e999233acc3f4a364a75114772d7b603b665af5dcd4fd47b80903",
+          "Title": "pillow: pillow: Denial of Service via integer overflow in ImageMath division",
+          "Description": "Pillow before 13.1.0 contains an integer overflow in the ImageMath integer divide and modulo operators (DIV_I and MOD_I in src/_imagingmath.c), which guard only against a zero divisor, so dividing INT32_MIN by -1 raises a hardware divide exception. Attackers can supply a crafted TIFF that decodes to a mode I image containing INT32_MIN, crashing applications that run an ImageMath divide or modulo with a -1 operand on it.",
+          "Severity": "MEDIUM",
+          "CweIDs": [
+            "CWE-190"
+          ],
+          "VendorSeverity": {
+            "ghsa": 2,
+            "redhat": 2
+          },
+          "CVSS": {
+            "ghsa": {
+              "V40Vector": "CVSS:4.0/AV:L/AC:H/AT:P/PR:N/UI:P/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+              "V40Score": 5.7
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:N/I:N/A:H",
+              "V3Score": 4.7
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2026-137940",
+            "https://advisory.echohq.com/cve/CVE-2026-137940",
+            "https://github.com/python-pillow/Pillow",
+            "https://github.com/python-pillow/Pillow/commit/f1d7ae17507a9131ee5f7599dd045a6ef4d40e08",
+            "https://github.com/python-pillow/Pillow/pull/10641",
+            "https://github.com/python-pillow/Pillow/security/advisories/GHSA-rr9w-vmjp-9cg9",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-137940",
+            "https://www.cve.org/CVERecord?id=CVE-2026-137940"
+          ],
+          "PublishedDate": "2026-11-27T14:17:05.01Z",
+          "LastModifiedDate": "2026-12-01T20:18:55.787Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-111497",
+          "VendorIDs": [
+            "GHSA-9v8h-qqgm-4m35"
+          ],
+          "PkgID": "pyarrow@25.0.1",
+          "PkgName": "pyarrow",
+          "PkgIdentifier": {
+            "PURL": "pkg:pypi/pyarrow@25.0.1",
+            "UID": "86507b6e5e2ea61f",
+            "BOMRef": "pkg:pypi/pyarrow@25.0.1"
+          },
+          "InstalledVersion": "25.0.1",
+          "FixedVersion": "26.0.1",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-111497",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory pip",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip"
+          },
+          "Fingerprint": "sha256:67a36af70174cc92381ad7330ec48f85c1dd43f934ebe40221aa85610e9f35a0",
+          "Title": "brotli: Out-of-Bounds Write in Google Brotli Decoder",
+          "Description": "A buffer overflow vulnerability in the Brotli decoder (c/dec/decode.c) in Google Brotli versions 1.0.3 through 1.2.0 on all platforms allows a remote unauthenticated attacker to corrupt adjacent decoder state memory, disclose sensitive memory contents, cause a denial of service, or potentially execute arbitrary code using a crafted Brotli-compressed stream.\n\n\n\n\n\nUsers need to update any Brotli libraries or binaries between 1.0.3 through 1.2.0 to the latest available version: 1.0.10 or 1.1.1 or 1.2.1.",
+          "Severity": "CRITICAL",
+          "CweIDs": [
+            "CWE-252",
+            "CWE-787"
+          ],
+          "VendorSeverity": {
+            "alma": 3,
+            "amazon": 3,
+            "azure": 4,
+            "bitnami": 4,
+            "ghsa": 4,
+            "julia": 4,
+            "nvd": 4,
+            "oracle-oval": 3,
+            "photon": 4,
+            "redhat": 3,
+            "rocky": 3,
+            "ubuntu": 3
+          },
+          "CVSS": {
+            "bitnami": {
+              "V40Vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+              "V40Score": 9.2
+            },
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+              "V40Vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+              "V3Score": 9.8,
+              "V40Score": 9.2
+            },
+            "julia": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+              "V40Vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+              "V3Score": 9.8,
+              "V40Score": 9.2
+            },
+            "nvd": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+              "V3Score": 9.8
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+              "V3Score": 8.1
+            }
+          },
+          "References": [
+            "http://www.openwall.com/lists/oss-security/2026/10/23/25",
+            "http://www.openwall.com/lists/oss-security/2026/10/24/6",
+            "http://www.openwall.com/lists/oss-security/2026/10/26/12",
+            "http://www.openwall.com/lists/oss-security/2026/10/26/13",
+            "http://www.openwall.com/lists/oss-security/2026/10/26/16",
+            "http://www.openwall.com/lists/oss-security/2026/11/03/2",
+            "https://access.redhat.com/errata/RHSA-2026:90495",
+            "https://access.redhat.com/errata/RHSA-2026:92428",
+            "https://access.redhat.com/security/cve/CVE-2026-111497",
+            "https://advisory.echohq.com/cve/CVE-2026-111497",
+            "https://arrow.apache.org/blog/2026/11/03/26.0.1-release",
+            "https://broccoli2shell.com",
+            "https://bugzilla.redhat.com/2558973",
+            "https://bugzilla.redhat.com/2562054",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2558973",
+            "https://cert-portal.siemens.com/productcert/html/ssa-045512.html",
+            "https://cert-portal.siemens.com/productcert/html/ssa-242944.html",
+            "https://cert-portal.siemens.com/productcert/html/ssa-443410.html",
+            "https://cert-portal.siemens.com/productcert/html/ssa-678870.html",
+            "https://cert-portal.siemens.com/productcert/html/ssa-898633.html",
+            "https://creativecommons.org/licenses/by/4.0/",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-111497",
+            "https://devblogs.microsoft.com/dotnet/dotnet-october-2026-oob-security-updates",
+            "https://ellio.tech/en/blog/node2shell-cve-2026-111497-rce-on-stock-nodejs-builds",
+            "https://ellio.tech/en/blog/node2shell-cve-2026-111497-rce-on-stock-nodejs-builds/",
+            "https://errata.almalinux.org/10/ALSA-2026-92428.html",
+            "https://errata.rockylinux.org/RLSA-2026:90495",
+            "https://github.com/advisories/GHSA-9v8h-qqgm-4m35",
+            "https://github.com/andybalholm/brotli/releases/tag/v1.2.7",
+            "https://github.com/andybalholm/brotli/security/advisories/GHSA-c9gr-gmg4-2vqv",
+            "https://github.com/apache/arrow/issues/55165",
+            "https://github.com/coder/blink/security/advisories/GHSA-fqv4-87wh-p5jg",
+            "https://github.com/coder/code-server/security/advisories/GHSA-gcvg-jpfh-4xm8",
+            "https://github.com/coder/xum/security/advisories/GHSA-jc59-wq3q-r794",
+            "https://github.com/crane-casa/crane/security/advisories/GHSA-9j2w-jp4r-rpc7",
+            "https://github.com/dotnet/announcements/issues/494",
+            "https://github.com/dotnet/runtime/security/advisories/GHSA-p3jp-9v83-76w9",
+            "https://github.com/exoplatform/exo-community/security/advisories/GHSA-q8v5-r6xj-qqwq",
+            "https://github.com/google/brotli",
+            "https://github.com/google/brotli/commit/0ed4268a4401abcb4472096340477cf4af7d1a2b",
+            "https://github.com/google/brotli/commit/50a9b70a4d5e1443fc40927952276b68fffa83a0",
+            "https://github.com/google/brotli/commit/b418fa81c48262a86a95332b0bc6d62c30aa78b6",
+            "https://github.com/google/brotli/commit/da9806362874b9bd4b552a3af360b5d6347beb12",
+            "https://github.com/google/brotli/releases/tag/v1.0.10",
+            "https://github.com/google/brotli/releases/tag/v1.1.1",
+            "https://github.com/google/brotli/releases/tag/v1.2.1",
+            "https://github.com/hyperxpro/Brotli4j/security/advisories/GHSA-x524-jrqf-vwq6",
+            "https://github.com/miyucy/brotli/issues/64",
+            "https://github.com/miyucy/brotli/pull/65",
+            "https://github.com/oven-sh/bun/security/advisories/GHSA-663w-cv8g-jj2p",
+            "https://github.com/pypa/advisory-database/tree/main/vulns/brotli/PYSEC-2026-4322.yaml",
+            "https://github.com/pypa/advisory-database/tree/main/vulns/brotlicffi/PYSEC-2026-4323.yaml",
+            "https://github.com/qltysh/qlty/security/advisories/GHSA-63mr-23r7-97hq",
+            "https://github.com/stefan-zander/brotlic/security/advisories/GHSA-764j-84wf-2r33",
+            "https://linux.oracle.com/cve/CVE-2026-111497.html",
+            "https://linux.oracle.com/errata/ELSA-2026-98522.html",
+            "https://lists.debian.org/debian-lts-announce/2026/10/msg00049.html",
+            "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-114148",
+            "https://nodejs.org/en/blog/vulnerability/october-2026-security-releases",
+            "https://nodejs.org/en/blog/vulnerability/october-2026-security-releases#nodejs-brotli-decoder-out-of-bounds-write-permits-remote-code-execution-cve-2026-111497---high",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-111497",
+            "https://opensourcemalware.com/blog/node2shell-affects-python",
+            "https://patchtheplanet.org/brotli",
+            "https://pkg.go.dev/vuln/GO-2026-6888",
+            "https://ubuntu.com/security/notices/USN-8956-1",
+            "https://ubuntu.com/security/notices/USN-8956-2",
+            "https://ubuntu.com/security/notices/USN-8958-1",
+            "https://www.aikido.dev/blog/node2shell-nodejs-brotli-rce-cve-2026-111497",
+            "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+            "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-111497",
+            "https://www.cve.org/CVERecord?id=CVE-2026-111497"
+          ],
+          "PublishedDate": "2026-10-22T14:17:37.19Z",
+          "LastModifiedDate": "2026-12-09T15:03:42.08Z"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3623 @@
+{
+  "SchemaVersion": 2,
+  "Trivy": {
+    "Version": "0.77.0"
+  },
+  "ReportID": "01a2c7d4-40a5-783b-b5fd-45088d76eaac",
+  "CreatedAt": "2026-12-30T16:41:45.893552418Z",
+  "ArtifactName": "/workspace/data/phase2_sboms/sboms/unshackle-dl__unshackle.cdx.json",
+  "ArtifactType": "cyclonedx",
+  "Results": [
+    {
+      "Target": "uv.lock",
+      "Class": "lang-pkgs",
+      "Type": "uv",
+      "Packages": [
+        {
+          "ID": "aiohappyeyeballs@2.6.1",
+          "Name": "aiohappyeyeballs",
+          "Identifier": {
+            "PURL": "pkg:pypi/aiohappyeyeballs@2.6.1",
+            "UID": "fe019eccda13161c",
+            "BOMRef": "pkg:pypi/aiohappyeyeballs@2.6.1"
+          },
+          "Version": "2.6.1"
+        },
+        {
+          "ID": "aiohttp@3.14.5",
+          "Name": "aiohttp",
+          "Identifier": {
+            "PURL": "pkg:pypi/aiohttp@3.14.5",
+            "UID": "8523660a02249484",
+            "BOMRef": "pkg:pypi/aiohttp@3.14.5"
+          },
+          "Version": "3.14.5",
+          "DependsOn": [
+            "aiohappyeyeballs@2.6.1",
+            "aiosignal@1.4.0",
+            "attrs@26.1.0",
+            "frozenlist@1.8.0",
+            "multidict@7.2.1",
+            "propcache@0.4.1",
+            "typing-extensions@4.15.0",
+            "yarl@1.25.1"
+          ]
+        },
+        {
+          "ID": "aiohttp-swagger3@0.10.0",
+          "Name": "aiohttp-swagger3",
+          "Identifier": {
+            "PURL": "pkg:pypi/aiohttp-swagger3@0.10.0",
+            "UID": "7245806c6b43e649",
+            "BOMRef": "pkg:pypi/aiohttp-swagger3@0.10.0"
+          },
+          "Version": "0.10.0",
+          "DependsOn": [
+            "aiohttp@3.14.5",
+            "attrs@26.1.0",
+            "fastjsonschema@2.19.1",
+            "pyyaml@6.0.3",
+            "rfc3339-validator@0.1.4"
+          ]
+        },
+        {
+          "ID": "aiosignal@1.4.0",
+          "Name": "aiosignal",
+          "Identifier": {
+            "PURL": "pkg:pypi/aiosignal@1.4.0",
+            "UID": "818c95f5db6453a7",
+            "BOMRef": "pkg:pypi/aiosignal@1.4.0"
+          },
+          "Version": "1.4.0",
+          "DependsOn": [
+            "frozenlist@1.8.0",
+            "typing-extensions@4.15.0"
+          ]
+        },
+        {
+          "ID": "appdirs@1.4.4",
+          "Name": "appdirs",
+          "Identifier": {
+            "PURL": "pkg:pypi/appdirs@1.4.4",
+            "UID": "c844af4de5615f13",
+            "BOMRef": "pkg:pypi/appdirs@1.4.4"
+          },
+          "Version": "1.4.4"
+        },
+        {
+          "ID": "attrs@26.1.0",
+          "Name": "attrs",
+          "Identifier": {
+            "PURL": "pkg:pypi/attrs@26.1.0",
+            "UID": "39d10c90cbb8e4bb",
+            "BOMRef": "pkg:pypi/attrs@26.1.0"
+          },
+          "Version": "26.1.0"
+        },
+        {
+          "ID": "beautifulsoup4@4.14.3",
+          "Name": "beautifulsoup4",
+          "Identifier": {
+            "PURL": "pkg:pypi/beautifulsoup4@4.14.3",
+            "UID": "8df308e0fa55ea3c",
+            "BOMRef": "pkg:pypi/beautifulsoup4@4.14.3"
+          },
+          "Version": "4.14.3",
+          "DependsOn": [
+            "soupsieve@4.1.5",
+            "typing-extensions@4.15.0"
+          ]
+        },
+        {
+          "ID": "brotli@1.2.1",
+          "Name": "brotli",
+          "Identifier": {
+            "PURL": "pkg:pypi/brotli@1.2.1",
+            "UID": "88fb3e49f18b322b",
+            "BOMRef": "pkg:pypi/brotli@1.2.1"
+          },
+          "Version": "1.2.1"
+        },
+        {
+          "ID": "certifi@2026.11.20",
+          "Name": "certifi",
+          "Identifier": {
+            "PURL": "pkg:pypi/certifi@2026.11.20",
+            "UID": "bece0d2c53d7ef98",
+            "BOMRef": "pkg:pypi/certifi@2026.11.20"
+          },
+          "Version": "2026.11.20"
+        },
+        {
+          "ID": "cffi@2.0.0",
+          "Name": "cffi",
+          "Identifier": {
+            "PURL": "pkg:pypi/cffi@2.0.0",
+            "UID": "cc21761f7610ece8",
+            "BOMRef": "pkg:pypi/cffi@2.0.0"
+          },
+          "Version": "2.0.0",
+          "DependsOn": [
+            "pycparser@3.0"
+          ]
+        },
+        {
+          "ID": "charset-normalizer@3.4.6",
+          "Name": "charset-normalizer",
+          "Identifier": {
+            "PURL": "pkg:pypi/charset-normalizer@3.4.6",
+            "UID": "34e910538132999f",
+            "BOMRef": "pkg:pypi/charset-normalizer@3.4.6"
+          },
+          "Version": "3.4.6"
+        },
+        {
+          "ID": "click@8.3.1",
+          "Name": "click",
+          "Identifier": {
+            "PURL": "pkg:pypi/click@8.3.1",
+            "UID": "e9876524779f7d0d",
+            "BOMRef": "pkg:pypi/click@8.3.1"
+          },
+          "Version": "8.3.1",
+          "DependsOn": [
+            "colorama@0.4.6"
+          ]
+        },
+        {
+          "ID": "colorama@0.4.6",
+          "Name": "colorama",
+          "Identifier": {
+            "PURL": "pkg:pypi/colorama@0.4.6",
+            "UID": "a2a056caa2e6e942",
+            "BOMRef": "pkg:pypi/colorama@0.4.6"
+          },
+          "Version": "0.4.6"
+        },
+        {
+          "ID": "construct@2.8.8",
+          "Name": "construct",
+          "Identifier": {
+            "PURL": "pkg:pypi/construct@2.8.8",
+            "UID": "24640ed3c140c731",
+            "BOMRef": "pkg:pypi/construct@2.8.8"
+          },
+          "Version": "2.8.8"
+        },
+        {
+          "ID": "cryptography@45.0.7",
+          "Name": "cryptography",
+          "Identifier": {
+            "PURL": "pkg:pypi/cryptography@45.0.7",
+            "UID": "7c130630c7056fda",
+            "BOMRef": "pkg:pypi/cryptography@45.0.7"
+          },
+          "Version": "45.0.7",
+          "DependsOn": [
+            "cffi@2.0.0"
+          ]
+        },
+        {
+          "ID": "cssutils@2.11.1",
+          "Name": "cssutils",
+          "Identifier": {
+            "PURL": "pkg:pypi/cssutils@2.11.1",
+            "UID": "7f49fc391aac9f06",
+            "BOMRef": "pkg:pypi/cssutils@2.11.1"
+          },
+          "Version": "2.11.1",
+          "DependsOn": [
+            "more-itertools@10.8.0"
+          ]
+        },
+        {
+          "ID": "ecpy@1.2.5",
+          "Name": "ecpy",
+          "Identifier": {
+            "PURL": "pkg:pypi/ecpy@1.2.5",
+            "UID": "2df94a41a3a6df90",
+            "BOMRef": "pkg:pypi/ecpy@1.2.5"
+          },
+          "Version": "1.2.5"
+        },
+        {
+          "ID": "fastjsonschema@2.19.1",
+          "Name": "fastjsonschema",
+          "Identifier": {
+            "PURL": "pkg:pypi/fastjsonschema@2.19.1",
+            "UID": "310d32c79e6fd21",
+            "BOMRef": "pkg:pypi/fastjsonschema@2.19.1"
+          },
+          "Version": "2.19.1"
+        },
+        {
+          "ID": "filelock@3.25.2",
+          "Name": "filelock",
+          "Identifier": {
+            "PURL": "pkg:pypi/filelock@3.25.2",
+            "UID": "fffa58c632fd3718",
+            "BOMRef": "pkg:pypi/filelock@3.25.2"
+          },
+          "Version": "3.25.2"
+        },
+        {
+          "ID": "fonttools@4.62.1",
+          "Name": "fonttools",
+          "Identifier": {
+            "PURL": "pkg:pypi/fonttools@4.62.1",
+            "UID": "a3eb056d176caf32",
+            "BOMRef": "pkg:pypi/fonttools@4.62.1"
+          },
+          "Version": "4.62.1"
+        },
+        {
+          "ID": "frozenlist@1.8.0",
+          "Name": "frozenlist",
+          "Identifier": {
+            "PURL": "pkg:pypi/frozenlist@1.8.0",
+            "UID": "e18793b616ac95b5",
+            "BOMRef": "pkg:pypi/frozenlist@1.8.0"
+          },
+          "Version": "1.8.0"
+        },
+        {
+          "ID": "ftfy@6.3.1",
+          "Name": "ftfy",
+          "Identifier": {
+            "PURL": "pkg:pypi/ftfy@6.3.1",
+            "UID": "80284a89ad067181",
+            "BOMRef": "pkg:pypi/ftfy@6.3.1"
+          },
+          "Version": "6.3.1",
+          "DependsOn": [
+            "wcwidth@0.6.0"
+          ]
+        },
+        {
+          "ID": "idna@3.22",
+          "Name": "idna",
+          "Identifier": {
+            "PURL": "pkg:pypi/idna@3.22",
+            "UID": "b72ba2842cf616d8",
+            "BOMRef": "pkg:pypi/idna@3.22"
+          },
+          "Version": "3.22"
+        },
+        {
+          "ID": "iso8601@2.1.0",
+          "Name": "iso8601",
+          "Identifier": {
+            "PURL": "pkg:pypi/iso8601@2.1.0",
+            "UID": "e65d4a58a9445974",
+            "BOMRef": "pkg:pypi/iso8601@2.1.0"
+          },
+          "Version": "2.1.0"
+        },
+        {
+          "ID": "jsonpickle@4.1.1",
+          "Name": "jsonpickle",
+          "Identifier": {
+            "PURL": "pkg:pypi/jsonpickle@4.1.1",
+            "UID": "31056ccdbda5d5b9",
+            "BOMRef": "pkg:pypi/jsonpickle@4.1.1"
+          },
+          "Version": "4.1.1"
+        },
+        {
+          "ID": "langcodes@3.5.1",
+          "Name": "langcodes",
+          "Identifier": {
+            "PURL": "pkg:pypi/langcodes@3.5.1",
+            "UID": "c151bc618a1c76ff",
+            "BOMRef": "pkg:pypi/langcodes@3.5.1"
+          },
+          "Version": "3.5.1"
+        },
+        {
+          "ID": "language-data@1.4.0",
+          "Name": "language-data",
+          "Identifier": {
+            "PURL": "pkg:pypi/language-data@1.4.0",
+            "UID": "2624e81ca899afce",
+            "BOMRef": "pkg:pypi/language-data@1.4.0"
+          },
+          "Version": "1.4.0",
+          "DependsOn": [
+            "marisa-trie@1.4.0"
+          ]
+        },
+        {
+          "ID": "lxml@6.2.1",
+          "Name": "lxml",
+          "Identifier": {
+            "PURL": "pkg:pypi/lxml@6.2.1",
+            "UID": "3c8b349e04bebeea",
+            "BOMRef": "pkg:pypi/lxml@6.2.1"
+          },
+          "Version": "6.2.1"
+        },
+        {
+          "ID": "marisa-trie@1.4.0",
+          "Name": "marisa-trie",
+          "Identifier": {
+            "PURL": "pkg:pypi/marisa-trie@1.4.0",
+            "UID": "26a50c538d177ad9",
+            "BOMRef": "pkg:pypi/marisa-trie@1.4.0"
+          },
+          "Version": "1.4.0"
+        },
+        {
+          "ID": "markdown-it-py@4.0.0",
+          "Name": "markdown-it-py",
+          "Identifier": {
+            "PURL": "pkg:pypi/markdown-it-py@4.0.0",
+            "UID": "d64dc273c2c57d89",
+            "BOMRef": "pkg:pypi/markdown-it-py@4.0.0"
+          },
+          "Version": "4.0.0",
+          "DependsOn": [
+            "mdurl@0.1.2"
+          ]
+        },
+        {
+          "ID": "mdurl@0.1.2",
+          "Name": "mdurl",
+          "Identifier": {
+            "PURL": "pkg:pypi/mdurl@0.1.2",
+            "UID": "62ae884fbf1b06d8",
+            "BOMRef": "pkg:pypi/mdurl@0.1.2"
+          },
+          "Version": "0.1.2"
+        },
+        {
+          "ID": "mediaexport@0.1.0",
+          "Name": "mediaexport",
+          "Identifier": {
+            "PURL": "pkg:pypi/mediaexport@0.1.0",
+            "UID": "e42a5a09137b0028",
+            "BOMRef": "pkg:pypi/mediaexport@0.1.0"
+          },
+          "Version": "0.1.0"
+        },
+        {
+          "ID": "more-itertools@10.8.0",
+          "Name": "more-itertools",
+          "Identifier": {
+            "PURL": "pkg:pypi/more-itertools@10.8.0",
+            "UID": "a506f4c0d34826be",
+            "BOMRef": "pkg:pypi/more-itertools@10.8.0"
+          },
+          "Version": "10.8.0"
+        },
+        {
+          "ID": "multidict@7.2.1",
+          "Name": "multidict",
+          "Identifier": {
+            "PURL": "pkg:pypi/multidict@7.2.1",
+            "UID": "a94438caa58d195d",
+            "BOMRef": "pkg:pypi/multidict@7.2.1"
+          },
+          "Version": "7.2.1"
+        },
+        {
+          "ID": "mutagen@1.47.0",
+          "Name": "mutagen",
+          "Identifier": {
+            "PURL": "pkg:pypi/mutagen@1.47.0",
+            "UID": "8b6f60ecea2a06bd",
+            "BOMRef": "pkg:pypi/mutagen@1.47.0"
+          },
+          "Version": "1.47.0"
+        },
+        {
+          "ID": "platformdirs@4.9.4",
+          "Name": "platformdirs",
+          "Identifier": {
+            "PURL": "pkg:pypi/platformdirs@4.9.4",
+            "UID": "8db0f7e94eac3b2f",
+            "BOMRef": "pkg:pypi/platformdirs@4.9.4"
+          },
+          "Version": "4.9.4"
+        },
+        {
+          "ID": "propcache@0.4.1",
+          "Name": "propcache",
+          "Identifier": {
+            "PURL": "pkg:pypi/propcache@0.4.1",
+            "UID": "49be5d2d4a857776",
+            "BOMRef": "pkg:pypi/propcache@0.4.1"
+          },
+          "Version": "0.4.1"
+        },
+        {
+          "ID": "protobuf@6.33.6",
+          "Name": "protobuf",
+          "Identifier": {
+            "PURL": "pkg:pypi/protobuf@6.33.6",
+            "UID": "b704904c6f1f0ecb",
+            "BOMRef": "pkg:pypi/protobuf@6.33.6"
+          },
+          "Version": "6.33.6"
+        },
+        {
+          "ID": "pycaption@2.2.26",
+          "Name": "pycaption",
+          "Identifier": {
+            "PURL": "pkg:pypi/pycaption@2.2.26",
+            "UID": "c22938d6b30da714",
+            "BOMRef": "pkg:pypi/pycaption@2.2.26"
+          },
+          "Version": "2.2.26",
+          "DependsOn": [
+            "beautifulsoup4@4.14.3",
+            "cssutils@2.11.1",
+            "lxml@6.2.1"
+          ]
+        },
+        {
+          "ID": "pycountry@26.2.16",
+          "Name": "pycountry",
+          "Identifier": {
+            "PURL": "pkg:pypi/pycountry@26.2.16",
+            "UID": "d231448f772f3f36",
+            "BOMRef": "pkg:pypi/pycountry@26.2.16"
+          },
+          "Version": "26.2.16"
+        },
+        {
+          "ID": "pycparser@3.0",
+          "Name": "pycparser",
+          "Identifier": {
+            "PURL": "pkg:pypi/pycparser@3.0",
+            "UID": "77208220bb7fc347",
+            "BOMRef": "pkg:pypi/pycparser@3.0"
+          },
+          "Version": "3.0"
+        },
+        {
+          "ID": "pycryptodome@3.23.0",
+          "Name": "pycryptodome",
+          "Identifier": {
+            "PURL": "pkg:pypi/pycryptodome@3.23.0",
+            "UID": "4ec1b9ecec5db07c",
+            "BOMRef": "pkg:pypi/pycryptodome@3.23.0"
+          },
+          "Version": "3.23.0"
+        },
+        {
+          "ID": "pycryptodomex@3.23.0",
+          "Name": "pycryptodomex",
+          "Identifier": {
+            "PURL": "pkg:pypi/pycryptodomex@3.23.0",
+            "UID": "ec9b275070e65c95",
+            "BOMRef": "pkg:pypi/pycryptodomex@3.23.0"
+          },
+          "Version": "3.23.0"
+        },
+        {
+          "ID": "pygments@2.20.0",
+          "Name": "pygments",
+          "Identifier": {
+            "PURL": "pkg:pypi/pygments@2.20.0",
+            "UID": "88598eba1bf42292",
+            "BOMRef": "pkg:pypi/pygments@2.20.0"
+          },
+          "Version": "2.20.0"
+        },
+        {
+          "ID": "pyjwt@2.15.1",
+          "Name": "pyjwt",
+          "Identifier": {
+            "PURL": "pkg:pypi/pyjwt@2.15.1",
+            "UID": "ad931dc3b8032c7c",
+            "BOMRef": "pkg:pypi/pyjwt@2.15.1"
+          },
+          "Version": "2.15.1"
+        },
+        {
+          "ID": "pymediainfo@7.0.1",
+          "Name": "pymediainfo",
+          "Identifier": {
+            "PURL": "pkg:pypi/pymediainfo@7.0.1",
+            "UID": "85730467d3805c02",
+            "BOMRef": "pkg:pypi/pymediainfo@7.0.1"
+          },
+          "Version": "7.0.1"
+        },
+        {
+          "ID": "pymp4@1.4.0",
+          "Name": "pymp4",
+          "Identifier": {
+            "PURL": "pkg:pypi/pymp4@1.4.0",
+            "UID": "50fd7a4f8f128039",
+            "BOMRef": "pkg:pypi/pymp4@1.4.0"
+          },
+          "Version": "1.4.0",
+          "DependsOn": [
+            "construct@2.8.8"
+          ]
+        },
+        {
+          "ID": "pymysql@1.1.2",
+          "Name": "pymysql",
+          "Identifier": {
+            "PURL": "pkg:pypi/pymysql@1.1.2",
+            "UID": "945daa507ea7fbd2",
+            "BOMRef": "pkg:pypi/pymysql@1.1.2"
+          },
+          "Version": "1.1.2"
+        },
+        {
+          "ID": "pyplayready@0.8.4",
+          "Name": "pyplayready",
+          "Identifier": {
+            "PURL": "pkg:pypi/pyplayready@0.8.4",
+            "UID": "d9a95ebbebc28d43",
+            "BOMRef": "pkg:pypi/pyplayready@0.8.4"
+          },
+          "Version": "0.8.4",
+          "DependsOn": [
+            "aiohttp@3.14.5",
+            "click@8.3.1",
+            "construct@2.8.8",
+            "cryptography@45.0.7",
+            "ecpy@1.2.5",
+            "platformdirs@4.9.4",
+            "pycryptodome@3.23.0",
+            "pyyaml@6.0.3",
+            "requests@2.34.2"
+          ]
+        },
+        {
+          "ID": "pysocks@1.7.1",
+          "Name": "pysocks",
+          "Identifier": {
+            "PURL": "pkg:pypi/pysocks@1.7.1",
+            "UID": "3637c75dd9c1ef6c",
+            "BOMRef": "pkg:pypi/pysocks@1.7.1"
+          },
+          "Version": "1.7.1"
+        },
+        {
+          "ID": "pysubs2@1.8.1",
+          "Name": "pysubs2",
+          "Identifier": {
+            "PURL": "pkg:pypi/pysubs2@1.8.1",
+            "UID": "ce570b35d4d67bc6",
+            "BOMRef": "pkg:pypi/pysubs2@1.8.1"
+          },
+          "Version": "1.8.1"
+        },
+        {
+          "ID": "pywidevine@1.9.0",
+          "Name": "pywidevine",
+          "Identifier": {
+            "PURL": "pkg:pypi/pywidevine@1.9.0",
+            "UID": "b99488a5186e9955",
+            "BOMRef": "pkg:pypi/pywidevine@1.9.0"
+          },
+          "Version": "1.9.0",
+          "DependsOn": [
+            "aiohttp@3.14.5",
+            "click@8.3.1",
+            "protobuf@6.33.6",
+            "pycryptodome@3.23.0",
+            "pymp4@1.4.0",
+            "pyyaml@6.0.3",
+            "requests@2.34.2",
+            "unidecode@1.4.0"
+          ]
+        },
+        {
+          "ID": "pyyaml@6.0.3",
+          "Name": "pyyaml",
+          "Identifier": {
+            "PURL": "pkg:pypi/pyyaml@6.0.3",
+            "UID": "b576bb46ececc085",
+            "BOMRef": "pkg:pypi/pyyaml@6.0.3"
+          },
+          "Version": "6.0.3"
+        },
+        {
+          "ID": "requests@2.34.2",
+          "Name": "requests",
+          "Identifier": {
+            "PURL": "pkg:pypi/requests@2.34.2",
+            "UID": "15c38f3f463fec56",
+            "BOMRef": "pkg:pypi/requests@2.34.2"
+          },
+          "Version": "2.34.2",
+          "DependsOn": [
+            "certifi@2026.11.20",
+            "charset-normalizer@3.4.6",
+            "idna@3.22",
+            "pysocks@1.7.1",
+            "urllib3@2.8.1"
+          ]
+        },
+        {
+          "ID": "rfc3339-validator@0.1.4",
+          "Name": "rfc3339-validator",
+          "Identifier": {
+            "PURL": "pkg:pypi/rfc3339-validator@0.1.4",
+            "UID": "a69548da3398b64b",
+            "BOMRef": "pkg:pypi/rfc3339-validator@0.1.4"
+          },
+          "Version": "0.1.4",
+          "DependsOn": [
+            "six@1.17.0"
+          ]
+        },
+        {
+          "ID": "rich@14.3.3",
+          "Name": "rich",
+          "Identifier": {
+            "PURL": "pkg:pypi/rich@14.3.3",
+            "UID": "19d2da140d299b58",
+            "BOMRef": "pkg:pypi/rich@14.3.3"
+          },
+          "Version": "14.3.3",
+          "DependsOn": [
+            "markdown-it-py@4.0.0",
+            "pygments@2.20.0"
+          ]
+        },
+        {
+          "ID": "rich-click@1.9.8",
+          "Name": "rich-click",
+          "Identifier": {
+            "PURL": "pkg:pypi/rich-click@1.9.8",
+            "UID": "b6bf928c9dd2ec90",
+            "BOMRef": "pkg:pypi/rich-click@1.9.8"
+          },
+          "Version": "1.9.8",
+          "DependsOn": [
+            "click@8.3.1",
+            "colorama@0.4.6",
+            "rich@14.3.3"
+          ]
+        },
+        {
+          "ID": "rlaphoenix-m3u8@3.4.0",
+          "Name": "rlaphoenix-m3u8",
+          "Identifier": {
+            "PURL": "pkg:pypi/rlaphoenix-m3u8@3.4.0",
+            "UID": "15049a16ed650efd",
+            "BOMRef": "pkg:pypi/rlaphoenix-m3u8@3.4.0"
+          },
+          "Version": "3.4.0",
+          "DependsOn": [
+            "iso8601@2.1.0"
+          ]
+        },
+        {
+          "ID": "rnet@2.4.2",
+          "Name": "rnet",
+          "Identifier": {
+            "PURL": "pkg:pypi/rnet@2.4.2",
+            "UID": "a127703336933387",
+            "BOMRef": "pkg:pypi/rnet@2.4.2"
+          },
+          "Version": "2.4.2"
+        },
+        {
+          "ID": "ruamel-yaml@0.18.17",
+          "Name": "ruamel-yaml",
+          "Identifier": {
+            "PURL": "pkg:pypi/ruamel-yaml@0.18.17",
+            "UID": "5833ccdd70dd18ea",
+            "BOMRef": "pkg:pypi/ruamel-yaml@0.18.17"
+          },
+          "Version": "0.18.17",
+          "DependsOn": [
+            "ruamel-yaml-clib@0.2.15"
+          ]
+        },
+        {
+          "ID": "ruamel-yaml-clib@0.2.15",
+          "Name": "ruamel-yaml-clib",
+          "Identifier": {
+            "PURL": "pkg:pypi/ruamel-yaml-clib@0.2.15",
+            "UID": "3677a98310ba01e9",
+            "BOMRef": "pkg:pypi/ruamel-yaml-clib@0.2.15"
+          },
+          "Version": "0.2.15"
+        },
+        {
+          "ID": "segno@1.6.6",
+          "Name": "segno",
+          "Identifier": {
+            "PURL": "pkg:pypi/segno@1.6.6",
+            "UID": "3c90fb8a9e82e2d6",
+            "BOMRef": "pkg:pypi/segno@1.6.6"
+          },
+          "Version": "1.6.6"
+        },
+        {
+          "ID": "six@1.17.0",
+          "Name": "six",
+          "Identifier": {
+            "PURL": "pkg:pypi/six@1.17.0",
+            "UID": "677e48791e25d21",
+            "BOMRef": "pkg:pypi/six@1.17.0"
+          },
+          "Version": "1.17.0"
+        },
+        {
+          "ID": "sortedcontainers@2.4.0",
+          "Name": "sortedcontainers",
+          "Identifier": {
+            "PURL": "pkg:pypi/sortedcontainers@2.4.0",
+            "UID": "e793c61e546e23ef",
+            "BOMRef": "pkg:pypi/sortedcontainers@2.4.0"
+          },
+          "Version": "2.4.0"
+        },
+        {
+          "ID": "soupsieve@2.10",
+          "Name": "soupsieve",
+          "Identifier": {
+            "PURL": "pkg:pypi/soupsieve@2.10",
+            "UID": "1d98dec6fa75f614",
+            "BOMRef": "pkg:pypi/soupsieve@2.10"
+          },
+          "Version": "2.10"
+        },
+        {
+          "ID": "soupsieve@4.1.5",
+          "Name": "soupsieve",
+          "Identifier": {
+            "PURL": "pkg:pypi/soupsieve@4.1.5",
+            "UID": "32f070647ae782c1",
+            "BOMRef": "pkg:pypi/soupsieve@4.1.5"
+          },
+          "Version": "4.1.5"
+        },
+        {
+          "ID": "srt@3.5.3",
+          "Name": "srt",
+          "Identifier": {
+            "PURL": "pkg:pypi/srt@3.5.3",
+            "UID": "ef991f6334b6c4e3",
+            "BOMRef": "pkg:pypi/srt@3.5.3"
+          },
+          "Version": "3.5.3"
+        },
+        {
+          "ID": "subby@0.3.30",
+          "Name": "subby",
+          "Identifier": {
+            "PURL": "pkg:pypi/subby@0.3.30",
+            "UID": "ce7156ab832662d",
+            "BOMRef": "pkg:pypi/subby@0.3.30"
+          },
+          "Version": "0.3.30",
+          "DependsOn": [
+            "beautifulsoup4@4.14.3",
+            "click@8.3.1",
+            "ftfy@6.3.1",
+            "langcodes@3.5.1",
+            "lxml@6.2.1",
+            "pymp4@1.4.0",
+            "srt@3.5.3",
+            "tinycss@0.4"
+          ]
+        },
+        {
+          "ID": "subtitle-filter@1.5.0",
+          "Name": "subtitle-filter",
+          "Identifier": {
+            "PURL": "pkg:pypi/subtitle-filter@1.5.0",
+            "UID": "ddc56a11aaa08b3e",
+            "BOMRef": "pkg:pypi/subtitle-filter@1.5.0"
+          },
+          "Version": "1.5.0"
+        },
+        {
+          "ID": "tinycss@0.4",
+          "Name": "tinycss",
+          "Identifier": {
+            "PURL": "pkg:pypi/tinycss@0.4",
+            "UID": "f7231cf4ec99c955",
+            "BOMRef": "pkg:pypi/tinycss@0.4"
+          },
+          "Version": "0.4"
+        },
+        {
+          "ID": "typing-extensions@4.15.0",
+          "Name": "typing-extensions",
+          "Identifier": {
+            "PURL": "pkg:pypi/typing-extensions@4.15.0",
+            "UID": "e00f4f843053d1ae",
+            "BOMRef": "pkg:pypi/typing-extensions@4.15.0"
+          },
+          "Version": "4.15.0"
+        },
+        {
+          "ID": "unidecode@1.4.0",
+          "Name": "unidecode",
+          "Identifier": {
+            "PURL": "pkg:pypi/unidecode@1.4.0",
+            "UID": "7036d450944a1bf5",
+            "BOMRef": "pkg:pypi/unidecode@1.4.0"
+          },
+          "Version": "1.4.0"
+        },
+        {
+          "ID": "unshackle@7.2.0",
+          "Name": "unshackle",
+          "Identifier": {
+            "PURL": "pkg:pypi/unshackle@7.2.0",
+            "UID": "8bc3dc33f11bdd4e",
+            "BOMRef": "pkg:pypi/unshackle@7.2.0"
+          },
+          "Version": "7.2.0",
+          "DependsOn": [
+            "aiohttp-swagger3@0.10.0",
+            "aiohttp@3.14.5",
+            "appdirs@1.4.4",
+            "brotli@1.2.1",
+            "click@8.3.1",
+            "construct@2.8.8",
+            "cryptography@45.0.7",
+            "filelock@3.25.2",
+            "fonttools@4.62.1",
+            "jsonpickle@4.1.1",
+            "langcodes@3.5.1",
+            "language-data@1.4.0",
+            "lxml@6.2.1",
+            "mediaexport@0.1.0",
+            "mutagen@1.47.0",
+            "protobuf@6.33.6",
+            "pycaption@2.2.26",
+            "pycountry@26.2.16",
+            "pycryptodomex@3.23.0",
+            "pyjwt@2.15.1",
+            "pymediainfo@7.0.1",
+            "pymp4@1.4.0",
+            "pymysql@1.1.2",
+            "pyplayready@0.8.4",
+            "pysubs2@1.8.1",
+            "pywidevine@1.9.0",
+            "pyyaml@6.0.3",
+            "requests@2.34.2",
+            "rich-click@1.9.8",
+            "rich@14.3.3",
+            "rlaphoenix-m3u8@3.4.0",
+            "rnet@2.4.2",
+            "ruamel-yaml@0.18.17",
+            "segno@1.6.6",
+            "sortedcontainers@2.4.0",
+            "subby@0.3.30",
+            "subtitle-filter@1.5.0",
+            "unidecode@1.4.0",
+            "urllib3@2.8.1"
+          ]
+        },
+        {
+          "ID": "urllib3@2.8.1",
+          "Name": "urllib3",
+          "Identifier": {
+            "PURL": "pkg:pypi/urllib3@2.8.1",
+            "UID": "2ececcece3ddcd9b",
+            "BOMRef": "pkg:pypi/urllib3@2.8.1"
+          },
+          "Version": "2.8.1"
+        },
+        {
+          "ID": "wcwidth@0.6.0",
+          "Name": "wcwidth",
+          "Identifier": {
+            "PURL": "pkg:pypi/wcwidth@0.6.0",
+            "UID": "c7dadc962fde5e76",
+            "BOMRef": "pkg:pypi/wcwidth@0.6.0"
+          },
+          "Version": "0.6.0"
+        },
+        {
+          "ID": "yarl@1.25.1",
+          "Name": "yarl",
+          "Identifier": {
+            "PURL": "pkg:pypi/yarl@1.25.1",
+            "UID": "8857b111394ac890",
+            "BOMRef": "pkg:pypi/yarl@1.25.1"
+          },
+          "Version": "1.25.1",
+          "DependsOn": [
+            "idna@3.22",
+            "multidict@7.2.1",
+            "propcache@0.4.1"
+          ]
+        }
+      ],
+      "Vulnerabilities": [
+        {
+          "VulnerabilityID": "CVE-2026-26007",
+          "VendorIDs": [
+            "GHSA-r6ph-v2qm-q3c2"
+          ],
+          "PkgID": "cryptography@45.0.7",
+          "PkgName": "cryptography",
+          "PkgIdentifier": {
+            "PURL": "pkg:pypi/cryptography@45.0.7",
+            "UID": "7c130630c7056fda",
+            "BOMRef": "pkg:pypi/cryptography@45.0.7"
+          },
+          "InstalledVersion": "45.0.7",
+          "FixedVersion": "46.0.5",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-26007",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory pip",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip"
+          },
+          "Fingerprint": "sha256:c05ebbbf4246ffa054108a7cbdc4ff293f9d12626b6c57168c7753f9272e313a",
+          "Title": "cryptography: cryptography Subgroup Attack Due to Missing Subgroup Validation for SECT Curves",
+          "Description": "cryptography is a package designed to expose cryptographic primitives and recipes to Python developers. Prior to 46.0.5, the public_key_from_numbers (or EllipticCurvePublicNumbers.public_key()), EllipticCurvePublicNumbers.public_key(), load_der_public_key() and load_pem_public_key() functions do not verify that the point belongs to the expected prime-order subgroup of the curve. This missing validation allows an attacker to provide a public key point P from a small-order subgroup. This can lead to security issues in various situations, such as the most commonly used signature verification (ECDSA) and shared key negotiation (ECDH). When the victim computes the shared secret as S = [victim_private_key]P via ECDH, this leaks information about victim_private_key mod (small_subgroup_order). For curves with cofactor \u003e 1, this reveals the least significant bits of the private key. When these weak public keys are used in ECDSA , it's easy to forge signatures on the small subgroup. Only SECT curves are impacted by this. This vulnerability is fixed in 46.0.5.",
+          "Severity": "HIGH",
+          "CweIDs": [
+            "CWE-345",
+            "CWE-354"
+          ],
+          "VendorSeverity": {
+            "alma": 3,
+            "azure": 3,
+            "ghsa": 3,
+            "nvd": 2,
+            "oracle-oval": 3,
+            "photon": 2,
+            "redhat": 3,
+            "rocky": 3,
+            "ubuntu": 2
+          },
+          "CVSS": {
+            "ghsa": {
+              "V40Vector": "CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
+              "V40Score": 8.2
+            },
+            "nvd": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N",
+              "V3Score": 6.5
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
+              "V3Score": 7.4
+            }
+          },
+          "References": [
+            "http://www.openwall.com/lists/oss-security/2026/02/10/4",
+            "https://access.redhat.com/errata/RHSA-2026:10184",
+            "https://access.redhat.com/errata/RHSA-2026:12176",
+            "https://access.redhat.com/errata/RHSA-2026:13512",
+            "https://access.redhat.com/errata/RHSA-2026:13545",
+            "https://access.redhat.com/errata/RHSA-2026:13553",
+            "https://access.redhat.com/errata/RHSA-2026:13672",
+            "https://access.redhat.com/errata/RHSA-2026:19355",
+            "https://access.redhat.com/errata/RHSA-2026:21431",
+            "https://access.redhat.com/errata/RHSA-2026:21517",
+            "https://access.redhat.com/errata/RHSA-2026:22330",
+            "https://access.redhat.com/errata/RHSA-2026:22993",
+            "https://access.redhat.com/errata/RHSA-2026:2694",
+            "https://access.redhat.com/errata/RHSA-2026:5168",
+            "https://access.redhat.com/errata/RHSA-2026:5665",
+            "https://access.redhat.com/errata/RHSA-2026:6308",
+            "https://access.redhat.com/errata/RHSA-2026:6309",
+            "https://access.redhat.com/errata/RHSA-2026:6497",
+            "https://access.redhat.com/errata/RHSA-2026:6567",
+            "https://access.redhat.com/errata/RHSA-2026:6568",
+            "https://access.redhat.com/errata/RHSA-2026:7295",
+            "https://access.redhat.com/security/cve/CVE-2026-26007",
+            "https://advisory.echohq.com/cve/CVE-2026-26007",
+            "https://bugzilla.redhat.com/2438762",
+            "https://bugzilla.redhat.com/2447194",
+            "https://bugzilla.redhat.com/2448553",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2438762",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2447194",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2448553",
+            "https://creativecommons.org/licenses/by/4.0/",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-26007",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-30922",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-32597",
+            "https://errata.almalinux.org/8/ALSA-2026-12176.html",
+            "https://errata.rockylinux.org/RLSA-2026:19355",
+            "https://github.com/pyca/cryptography",
+            "https://github.com/pyca/cryptography/commit/0eebb9dbb6343d9bc1d91e5a2482ed4e054a6d8c",
+            "https://github.com/pyca/cryptography/releases/tag/46.0.5",
+            "https://github.com/pyca/cryptography/security/advisories/GHSA-r6ph-v2qm-q3c2",
+            "https://linux.oracle.com/cve/CVE-2026-26007.html",
+            "https://linux.oracle.com/errata/ELSA-2026-19355.html",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-26007",
+            "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-26007.json",
+            "https://ubuntu.com/security/notices/USN-8087-1",
+            "https://ubuntu.com/security/notices/USN-8087-3",
+            "https://www.cve.org/CVERecord?id=CVE-2026-26007"
+          ],
+          "PublishedDate": "2026-02-10T22:17:00.307Z",
+          "LastModifiedDate": "2026-09-10T13:17:55.693Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-69247",
+          "VendorIDs": [
+            "GHSA-g6cj-pr64-35w5"
+          ],
+          "PkgID": "cryptography@45.0.7",
+          "PkgName": "cryptography",
+          "PkgIdentifier": {
+            "PURL": "pkg:pypi/cryptography@45.0.7",
+            "UID": "7c130630c7056fda",
+            "BOMRef": "pkg:pypi/cryptography@45.0.7"
+          },
+          "InstalledVersion": "45.0.7",
+          "FixedVersion": "50.0.0",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-69247",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory pip",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip"
+          },
+          "Fingerprint": "sha256:988354286837ebf8ab0cdc3ce2179de604b9b6c6da726bbfda75a0496592fe13",
+          "Title": "python-cryptography: python-cryptography: PKCS#7 EnvelopedData decryption exposes a Bleichenbacher oracle through distinguishable errors and timing",
+          "Description": "cryptography is a package designed to expose cryptographic primitives and recipes to Python developers. From 44.0.0 until 50.0.0, pkcs7_decrypt_der, pkcs7_decrypt_pem, and pkcs7_decrypt_smime reported the outcome of decrypting a RecipientInfo's encryptedKey in several distinguishable ways, one of which disclosed the exact length recovered from the RSA operation. The same distinction was also observable by timing. An application that decrypts attacker-supplied EnvelopedData and reflects the outcome gives the attacker a Bleichenbacher oracle against the content-encryption key. Decryption ran as RSA PKCS#1 v1.5 decrypt of encryptedKey, build an AES cipher from the result, then AES-CBC decrypt and PKCS#7 unpad. Invalid RSA padding, a valid padding with a bad key length, a correct length with a wrong key, and the real key each failed or succeeded differently. Case 1 is reachable only where the linked library lacks implicit rejection: OpenSSL 3.0 and 3.1, LibreSSL, and BoringSSL. Exploitation requires a service that auto-decrypts untrusted EnvelopedData matching the victim certificate and answers adaptively at high volume, such as an S/MIME gateway or mail filter. This issue is fixed in 50.0.0.",
+          "Severity": "HIGH",
+          "CweIDs": [
+            "CWE-208",
+            "CWE-209"
+          ],
+          "VendorSeverity": {
+            "amazon": 2,
+            "ghsa": 3,
+            "photon": 2,
+            "redhat": 2,
+            "ubuntu": 2
+          },
+          "CVSS": {
+            "ghsa": {
+              "V40Vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
+              "V40Score": 8.2
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N",
+              "V3Score": 5.9
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2026-69247",
+            "https://advisory.echohq.com/cve/CVE-2026-69247",
+            "https://github.com/pyca/cryptography",
+            "https://github.com/pyca/cryptography/commit/53fccd93413a8d7f07d6d8999681f27b75cffa3f",
+            "https://github.com/pyca/cryptography/pull/15369",
+            "https://github.com/pyca/cryptography/security/advisories/GHSA-g6cj-pr64-35w5",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-69247",
+            "https://ubuntu.com/security/notices/USN-8776-1",
+            "https://www.cve.org/CVERecord?id=CVE-2026-69247"
+          ],
+          "PublishedDate": "2026-08-03T22:16:52.38Z",
+          "LastModifiedDate": "2026-10-23T21:10:00.157Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-69249",
+          "VendorIDs": [
+            "GHSA-jwv3-5hgf-82ww"
+          ],
+          "PkgID": "cryptography@45.0.7",
+          "PkgName": "cryptography",
+          "PkgIdentifier": {
+            "PURL": "pkg:pypi/cryptography@45.0.7",
+            "UID": "7c130630c7056fda",
+            "BOMRef": "pkg:pypi/cryptography@45.0.7"
+          },
+          "InstalledVersion": "45.0.7",
+          "FixedVersion": "49.0.0",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-69249",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory pip",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip"
+          },
+          "Fingerprint": "sha256:d35d1a5299b342107f1f3bae004675e31a84cbe247c0e219bd553aa19bae9870",
+          "Title": "python-cryptography: python-cryptography: Duplicate self-signed intermediates can cause exponential path-building",
+          "Description": "python-cryptography is a package designed to expose cryptographic primitives and recipes to Python developers. In versions 42.0.0 through 48.0.0, when resolving invalid certificate chains that include duplicate copies of self-signed certificates, the processing recursively invokes the same candidate, leading to an exponential blowup. Although the limitation that the chain depth cannot exceed a specified maximum depth prevents unbounded recursion and guarantees termination, an attacker-controlled certificate chain can lead the processing to easily take more than 5s to reject in testing. This amplification could form the basis for a resource exhaustion denial of service attack. The core issue arises in the recursive nature of build_chain_inner, which does not de-duplicate against previously analyzed candidates. As the correctness of validation is not affected, the integrity of a system cannot be compromised through this vector, only its availability. This issue is fixed in 49.0.0.",
+          "Severity": "HIGH",
+          "CweIDs": [
+            "CWE-400"
+          ],
+          "VendorSeverity": {
+            "alma": 3,
+            "azure": 3,
+            "ghsa": 3,
+            "oracle-oval": 3,
+            "photon": 3,
+            "redhat": 3,
+            "rocky": 3,
+            "ubuntu": 2
+          },
+          "CVSS": {
+            "ghsa": {
+              "V40Vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+              "V40Score": 8.7
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 7.5
+            }
+          },
+          "References": [
+            "https://access.redhat.com/errata/RHSA-2026:64774",
+            "https://access.redhat.com/errata/RHSA-2026:71658",
+            "https://access.redhat.com/security/cve/CVE-2026-69249",
+            "https://advisory.echohq.com/cve/CVE-2026-69249",
+            "https://bugzilla.redhat.com/2510815",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2510815",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2510830",
+            "https://creativecommons.org/licenses/by/4.0/",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-69248",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-69249",
+            "https://errata.almalinux.org/10/ALSA-2026-71658.html",
+            "https://errata.rockylinux.org/RLSA-2026:64774",
+            "https://github.com/pyca/cryptography",
+            "https://github.com/pyca/cryptography/commit/3763aa79b",
+            "https://github.com/pyca/cryptography/commit/4a12cf49675a184e47f912b00b04f3a629283582",
+            "https://github.com/pyca/cryptography/pull/14960",
+            "https://github.com/pyca/cryptography/security/advisories/GHSA-jwv3-5hgf-82ww",
+            "https://github.com/pypa/advisory-database/tree/main/vulns/cryptography/PYSEC-2026-3553.yaml",
+            "https://linux.oracle.com/cve/CVE-2026-69249.html",
+            "https://linux.oracle.com/errata/ELSA-2026-71658.html",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-69249",
+            "https://ubuntu.com/security/notices/USN-8776-1",
+            "https://www.cve.org/CVERecord?id=CVE-2026-69249"
+          ],
+          "PublishedDate": "2026-08-03T22:16:52.72Z",
+          "LastModifiedDate": "2026-10-23T21:10:00.157Z"
+        },
+        {
+          "VulnerabilityID": "GHSA-537c-gmf6-5ccf",
+          "PkgID": "cryptography@45.0.7",
+          "PkgName": "cryptography",
+          "PkgIdentifier": {
+            "PURL": "pkg:pypi/cryptography@45.0.7",
+            "UID": "7c130630c7056fda",
+            "BOMRef": "pkg:pypi/cryptography@45.0.7"
+          },
+          "InstalledVersion": "45.0.7",
+          "FixedVersion": "48.0.1",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://github.com/advisories/GHSA-537c-gmf6-5ccf",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory pip",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip"
+          },
+          "Fingerprint": "sha256:19b2fd24a42b36147b25eed11aeed691b90438aa946ee22ac679b1a9853b604a",
+          "Title": "Vulnerable OpenSSL included in cryptography wheels",
+          "Description": "pyca/cryptography's wheels include a statically linked copy of OpenSSL. The versions of OpenSSL included in wheels prior to cryptograph 48.01 are vulnerable to a security issue. More details about the vulnerability itself can be found in https://openssl-library.org/news/secadv/20260609.txt.\n\nIf you are building cryptography source (\"sdist\") then you are responsible for upgrading your copy of OpenSSL. Only users installing from wheels built by the cryptography project (i.e., those distributed on PyPI) need to update their cryptography versions.",
+          "Severity": "HIGH",
+          "VendorSeverity": {
+            "ghsa": 3
+          },
+          "CVSS": {
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 7.5
+            }
+          },
+          "References": [
+            "https://advisory.echohq.com/cve/GHSA-537c-gmf6-5ccf",
+            "https://github.com/advisories/GHSA-537c-gmf6-5ccf",
+            "https://github.com/pyca/cryptography",
+            "https://github.com/pyca/cryptography/security/advisories/GHSA-537c-gmf6-5ccf",
+            "https://openssl-library.org/news/secadv/20260609.txt"
+          ],
+          "PublishedDate": "2026-06-15T20:12:27Z",
+          "LastModifiedDate": "2026-06-15T20:12:27Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-39892",
+          "VendorIDs": [
+            "GHSA-p423-j2cm-9vmq"
+          ],
+          "PkgID": "cryptography@45.0.7",
+          "PkgName": "cryptography",
+          "PkgIdentifier": {
+            "PURL": "pkg:pypi/cryptography@45.0.7",
+            "UID": "7c130630c7056fda",
+            "BOMRef": "pkg:pypi/cryptography@45.0.7"
+          },
+          "InstalledVersion": "45.0.7",
+          "FixedVersion": "46.0.7",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-39892",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory pip",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip"
+          },
+          "Fingerprint": "sha256:96e4df633135f92dd7c0dc3c9835bde859c8a49131fd607cd6cd0d6e8162ac97",
+          "Title": "cryptography: Cryptography: Buffer overflow via non-contiguous buffer in API",
+          "Description": "cryptography is a package designed to expose cryptographic primitives and recipes to Python developers. From 45.0.0 to before 46.0.7, if a non-contiguous buffer was passed to APIs which accepted Python buffers (e.g. Hash.update()), this could lead to buffer overflows. This vulnerability is fixed in 46.0.7.",
+          "Severity": "MEDIUM",
+          "CweIDs": [
+            "CWE-119",
+            "CWE-131"
+          ],
+          "VendorSeverity": {
+            "ghsa": 2,
+            "nvd": 4,
+            "redhat": 3
+          },
+          "CVSS": {
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+              "V40Vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N",
+              "V3Score": 9.8,
+              "V40Score": 6.9
+            },
+            "nvd": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+              "V3Score": 9.8
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L",
+              "V3Score": 7.3
+            }
+          },
+          "References": [
+            "http://www.openwall.com/lists/oss-security/2026/04/08/12",
+            "https://access.redhat.com/errata/RHSA-2026:19375",
+            "https://access.redhat.com/errata/RHSA-2026:20338",
+            "https://access.redhat.com/errata/RHSA-2026:21017",
+            "https://access.redhat.com/errata/RHSA-2026:22465",
+            "https://access.redhat.com/errata/RHSA-2026:22629",
+            "https://access.redhat.com/errata/RHSA-2026:22840",
+            "https://access.redhat.com/errata/RHSA-2026:23361",
+            "https://access.redhat.com/errata/RHSA-2026:24483",
+            "https://access.redhat.com/errata/RHSA-2026:24761",
+            "https://access.redhat.com/errata/RHSA-2026:24762",
+            "https://access.redhat.com/errata/RHSA-2026:24853",
+            "https://access.redhat.com/errata/RHSA-2026:24866",
+            "https://access.redhat.com/errata/RHSA-2026:24977",
+            "https://access.redhat.com/errata/RHSA-2026:30088",
+            "https://access.redhat.com/errata/RHSA-2026:30089",
+            "https://access.redhat.com/errata/RHSA-2026:37275",
+            "https://access.redhat.com/errata/RHSA-2026:42644",
+            "https://access.redhat.com/errata/RHSA-2026:43651",
+            "https://access.redhat.com/errata/RHSA-2026:43670",
+            "https://access.redhat.com/errata/RHSA-2026:43851",
+            "https://access.redhat.com/errata/RHSA-2026:43853",
+            "https://access.redhat.com/errata/RHSA-2026:43854",
+            "https://access.redhat.com/errata/RHSA-2026:43855",
+            "https://access.redhat.com/errata/RHSA-2026:46956",
+            "https://access.redhat.com/errata/RHSA-2026:7295",
+            "https://access.redhat.com/security/cve/CVE-2026-39892",
+            "https://advisory.echohq.com/cve/CVE-2026-39892",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2456735",
+            "https://github.com/pyca/cryptography",
+            "https://github.com/pyca/cryptography/commit/622d672e429a7cff836a23c5903683dbec1901f5",
+            "https://github.com/pyca/cryptography/commit/c09d38ae52de7d95fe683b7a7c496f5751616f27",
+            "https://github.com/pyca/cryptography/security/advisories/GHSA-p423-j2cm-9vmq",
+            "https://github.com/pypa/advisory-database/tree/main/vulns/cryptography/PYSEC-2026-36.yaml",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-39892",
+            "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-39892.json",
+            "https://www.cve.org/CVERecord?id=CVE-2026-39892"
+          ],
+          "PublishedDate": "2026-04-08T21:17:01.547Z",
+          "LastModifiedDate": "2026-11-04T04:17:35.227Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-69248",
+          "VendorIDs": [
+            "GHSA-m2h6-j472-rp4c"
+          ],
+          "PkgID": "cryptography@45.0.7",
+          "PkgName": "cryptography",
+          "PkgIdentifier": {
+            "PURL": "pkg:pypi/cryptography@45.0.7",
+            "UID": "7c130630c7056fda",
+            "BOMRef": "pkg:pypi/cryptography@45.0.7"
+          },
+          "InstalledVersion": "45.0.7",
+          "FixedVersion": "49.0.0",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-69248",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory pip",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip"
+          },
+          "Fingerprint": "sha256:2855b5bb8cf6149a9ecb30e1dc1e71a31ca82cb54c63ca84fe53e504154b237a",
+          "Title": "python-cryptography: python-cryptography: python-cryptography verifier accepts wildcard DNS names allowing escape from permittedSubtrees",
+          "Description": "cryptography is a package designed to expose cryptographic primitives and recipes to Python developers. In versions 45.0.0 through 48.0.0, if an intermediate constrained CA permits the DNS name foo.example.com, and the leaf certificate has a wildcard in its DNS SAN of *.example.com, python-cryptography's verifier accepts which allows escaping outside of the permitted names. The core issue is in DNSConstraint::matches, where a wildcard pattern was treated as matching a more-specific permitted constraint even though *.example.com can expand to sibling names such as bar.example.com outside foo.example.com. This allows acceptance of an invalid certificate chain. This issue is fixed in 49.0.0.",
+          "Severity": "MEDIUM",
+          "CweIDs": [
+            "CWE-295"
+          ],
+          "VendorSeverity": {
+            "alma": 3,
+            "ghsa": 2,
+            "oracle-oval": 3,
+            "photon": 2,
+            "redhat": 2,
+            "rocky": 3,
+            "ubuntu": 2
+          },
+          "CVSS": {
+            "ghsa": {
+              "V40Vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:L/VI:H/VA:N/SC:N/SI:N/SA:N/E:P",
+              "V40Score": 6.9
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
+              "V3Score": 7.4
+            }
+          },
+          "References": [
+            "https://access.redhat.com/errata/RHSA-2026:64774",
+            "https://access.redhat.com/errata/RHSA-2026:64795",
+            "https://access.redhat.com/security/cve/CVE-2026-69248",
+            "https://advisory.echohq.com/cve/CVE-2026-69248",
+            "https://bugzilla.redhat.com/2510815",
+            "https://bugzilla.redhat.com/2510830",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2510815",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2510830",
+            "https://creativecommons.org/licenses/by/4.0/",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-69248",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-69249",
+            "https://errata.almalinux.org/10/ALSA-2026-64795.html",
+            "https://errata.rockylinux.org/RLSA-2026:64774",
+            "https://github.com/pyca/cryptography",
+            "https://github.com/pyca/cryptography/commit/286c89128",
+            "https://github.com/pyca/cryptography/commit/4d035a4225965edeffd312079a510ef25fcfdcb2",
+            "https://github.com/pyca/cryptography/pull/14888",
+            "https://github.com/pyca/cryptography/security/advisories/GHSA-m2h6-j472-rp4c",
+            "https://github.com/pypa/advisory-database/tree/main/vulns/cryptography/PYSEC-2026-3554.yaml",
+            "https://linux.oracle.com/cve/CVE-2026-69248.html",
+            "https://linux.oracle.com/errata/ELSA-2026-64795-0.html",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-69248",
+            "https://ubuntu.com/security/notices/USN-8776-1",
+            "https://www.cve.org/CVERecord?id=CVE-2026-69248"
+          ],
+          "PublishedDate": "2026-08-03T22:16:52.55Z",
+          "LastModifiedDate": "2026-10-23T21:10:00.157Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-34073",
+          "VendorIDs": [
+            "GHSA-m959-cc7f-wv43"
+          ],
+          "PkgID": "cryptography@45.0.7",
+          "PkgName": "cryptography",
+          "PkgIdentifier": {
+            "PURL": "pkg:pypi/cryptography@45.0.7",
+            "UID": "7c130630c7056fda",
+            "BOMRef": "pkg:pypi/cryptography@45.0.7"
+          },
+          "InstalledVersion": "45.0.7",
+          "FixedVersion": "46.0.6",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-34073",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory pip",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip"
+          },
+          "Fingerprint": "sha256:7032420bfb9a99047fe9403b03c36d61dd863a437a07173aee6f48a8451be947",
+          "Title": "python-cryptography: Cryptography: Security bypass due to improper DNS name constraint validation",
+          "Description": "cryptography is a package designed to expose cryptographic primitives and recipes to Python developers. Prior to version 46.0.6, DNS name constraints were only validated against SANs within child certificates, and not the \"peer name\" presented during each validation. Consequently, cryptography would allow a peer named bar.example.com to validate against a wildcard leaf certificate for *.example.com, even if the leaf's parent certificate (or upwards) contained an excluded subtree constraint for bar.example.com. This issue has been patched in version 46.0.6.",
+          "Severity": "LOW",
+          "CweIDs": [
+            "CWE-295"
+          ],
+          "VendorSeverity": {
+            "ghsa": 1,
+            "nvd": 2,
+            "photon": 2,
+            "redhat": 1
+          },
+          "CVSS": {
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N",
+              "V40Vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:U",
+              "V3Score": 5.3,
+              "V40Score": 1.7
+            },
+            "nvd": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N",
+              "V3Score": 5.3
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:N",
+              "V3Score": 3.7
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2026-34073",
+            "https://advisory.echohq.com/cve/CVE-2026-34073",
+            "https://github.com/pyca/cryptography",
+            "https://github.com/pyca/cryptography/security/advisories/GHSA-m959-cc7f-wv43",
+            "https://github.com/pypa/advisory-database/tree/main/vulns/cryptography/PYSEC-2026-35.yaml",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-34073",
+            "https://www.cve.org/CVERecord?id=CVE-2026-34073",
+            "https://www.kb.cert.org/vuls/id/948176"
+          ],
+          "PublishedDate": "2026-03-31T03:15:59.123Z",
+          "LastModifiedDate": "2026-11-19T19:45:00.913Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-112940",
+          "VendorIDs": [
+            "GHSA-v4x8-3wr5-3wq8"
+          ],
+          "PkgID": "filelock@3.25.2",
+          "PkgName": "filelock",
+          "PkgIdentifier": {
+            "PURL": "pkg:pypi/filelock@3.25.2",
+            "UID": "fffa58c632fd3718",
+            "BOMRef": "pkg:pypi/filelock@3.25.2"
+          },
+          "InstalledVersion": "3.25.2",
+          "FixedVersion": "4.2.1",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-112940",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory pip",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip"
+          },
+          "Fingerprint": "sha256:7d38c742b3af8d7bd2aa2f1397fd898c2118c3ee3dd0cb6ef9308e12dda951cd",
+          "Title": "filelock: filelock: Arbitrary file overwrite via insecure database file reopening",
+          "Description": "filelock is a platform-independent file lock for Python. From 3.20.4 until 4.2.1, ReadWriteLock let SQLite reopen the database and side files by name; on POSIX systems an attacker with rename access in a non-sticky parent can swap those names to cause overwrite or unlink operations, while a writable adjacent hot journal is additionally required for attacker-chosen content overwrites. This issue is fixed in version 4.2.1.",
+          "Severity": "HIGH",
+          "CweIDs": [
+            "CWE-363",
+            "CWE-59"
+          ],
+          "VendorSeverity": {
+            "ghsa": 3,
+            "photon": 3,
+            "redhat": 2
+          },
+          "CVSS": {
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:H",
+              "V3Score": 7.1
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:H/A:H",
+              "V3Score": 6.3
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2026-112940",
+            "https://advisory.echohq.com/cve/CVE-2026-112940",
+            "https://github.com/tox-dev/filelock",
+            "https://github.com/tox-dev/filelock/commit/5e3f2ec0c5fb17cb2635b60b2b68bc63ab81ca2d",
+            "https://github.com/tox-dev/filelock/pull/834",
+            "https://github.com/tox-dev/filelock/releases/tag/4.2.1",
+            "https://github.com/tox-dev/filelock/security/advisories/GHSA-v4x8-3wr5-3wq8",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-112940",
+            "https://www.cve.org/CVERecord?id=CVE-2026-112940"
+          ],
+          "PublishedDate": "2026-10-20T15:17:16.827Z",
+          "LastModifiedDate": "2026-10-22T22:18:02.827Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-112909",
+          "VendorIDs": [
+            "GHSA-69hj-f68j-2879"
+          ],
+          "PkgID": "filelock@3.25.2",
+          "PkgName": "filelock",
+          "PkgIdentifier": {
+            "PURL": "pkg:pypi/filelock@3.25.2",
+            "UID": "fffa58c632fd3718",
+            "BOMRef": "pkg:pypi/filelock@3.25.2"
+          },
+          "InstalledVersion": "3.25.2",
+          "FixedVersion": "4.2.1",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-112909",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory pip",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip"
+          },
+          "Fingerprint": "sha256:ca789e09e4256aad87adc559ec9656d0b0cf5019dc2819426cf925ceaccd8189",
+          "Title": "filelock: filelock: arbitrary file truncation via lock path replacement",
+          "Description": "filelock is a platform-independent file lock for Python. Prior to 4.2.1, UnixFileLock can truncate a regular file renamed onto the lock path when another local user has actual rename permission, or hard-linked there under a permissive hard-link policy; when an explicit mode is requested, affected versions from 3.10.2 can also change that file's mode. This issue is fixed in version 4.2.1.",
+          "Severity": "MEDIUM",
+          "CweIDs": [
+            "CWE-706"
+          ],
+          "VendorSeverity": {
+            "azure": 2,
+            "ghsa": 2,
+            "redhat": 2,
+            "ubuntu": 2
+          },
+          "CVSS": {
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:L/I:H/A:N",
+              "V3Score": 6.1
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:L/I:H/A:N",
+              "V3Score": 6.1
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2026-112909",
+            "https://advisory.echohq.com/cve/CVE-2026-112909",
+            "https://getsafety.com/v/SFTY-20261020-81101/52d",
+            "https://github.com/tox-dev/filelock",
+            "https://github.com/tox-dev/filelock/commit/e1e825b1992f69fb6b346dc395d5ae4893536c0a",
+            "https://github.com/tox-dev/filelock/pull/835",
+            "https://github.com/tox-dev/filelock/releases/tag/4.2.1",
+            "https://github.com/tox-dev/filelock/security/advisories/GHSA-69hj-f68j-2879",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-112909",
+            "https://www.cve.org/CVERecord?id=CVE-2026-112909"
+          ],
+          "PublishedDate": "2026-10-20T15:17:15.313Z",
+          "LastModifiedDate": "2026-10-27T21:04:56.09Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-112910",
+          "VendorIDs": [
+            "GHSA-8mx5-7m5m-r77g"
+          ],
+          "PkgID": "filelock@3.25.2",
+          "PkgName": "filelock",
+          "PkgIdentifier": {
+            "PURL": "pkg:pypi/filelock@3.25.2",
+            "UID": "fffa58c632fd3718",
+            "BOMRef": "pkg:pypi/filelock@3.25.2"
+          },
+          "InstalledVersion": "3.25.2",
+          "FixedVersion": "4.2.1",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-112910",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory pip",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip"
+          },
+          "Fingerprint": "sha256:f1bc7b9cf779ebef6d2208be4e54080b8c1c9a55ba2ef09ec8eb934149e90441",
+          "Title": "filelock: filelock: Denial of Service via improper lock file permissions on Windows",
+          "Description": "filelock is a platform-independent file lock for Python. From 3.10.0 until 4.2.1, filelock on Windows ignores the mode argument for WindowsFileLock files and the ReadWriteLock SQLite database. A lock created with mode=0o600 receives the parent directory's inheritable ACL because _open_non_reparse_fd and _nt_open do not create an owner-only security descriptor. Another local account with inherited access can read holder metadata or the lock database, modify those files where the ACL permits writes, or take the byte-range lock after release and delay later acquisitions. UnixFileLock is not affected, and mutual exclusion between cooperating processes continues to hold. This issue is fixed in version 4.2.1.",
+          "Severity": "MEDIUM",
+          "CweIDs": [
+            "CWE-732"
+          ],
+          "VendorSeverity": {
+            "ghsa": 2,
+            "redhat": 2
+          },
+          "CVSS": {
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:L",
+              "V3Score": 5.3
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:L",
+              "V3Score": 5.3
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2026-112910",
+            "https://github.com/tox-dev/filelock",
+            "https://github.com/tox-dev/filelock/commit/72786d41aa25159ad28c1bcf4291738b135b2c6c",
+            "https://github.com/tox-dev/filelock/commit/e1e825b1992f69fb6b346dc395d5ae4893536c0a",
+            "https://github.com/tox-dev/filelock/pull/835",
+            "https://github.com/tox-dev/filelock/releases/tag/4.2.1",
+            "https://github.com/tox-dev/filelock/security/advisories/GHSA-8mx5-7m5m-r77g",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-112910",
+            "https://www.cve.org/CVERecord?id=CVE-2026-112910"
+          ],
+          "PublishedDate": "2026-11-05T22:17:46.877Z",
+          "LastModifiedDate": "2026-11-09T19:16:41.707Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-112915",
+          "VendorIDs": [
+            "GHSA-cwqr-hh33-gh44"
+          ],
+          "PkgID": "filelock@3.25.2",
+          "PkgName": "filelock",
+          "PkgIdentifier": {
+            "PURL": "pkg:pypi/filelock@3.25.2",
+            "UID": "fffa58c632fd3718",
+            "BOMRef": "pkg:pypi/filelock@3.25.2"
+          },
+          "InstalledVersion": "3.25.2",
+          "FixedVersion": "4.2.1",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-112915",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory pip",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip"
+          },
+          "Fingerprint": "sha256:80d4c212e2135fe26ef3aafa1a16986df2c59344fd1481f2ce9a14c3e6ceb810",
+          "Title": "filelock: filelock: Denial of Service via crafted SQLite lock database",
+          "Description": "filelock is a platform-independent file lock for Python. From 3.20.4 until 4.2.1, ReadWriteLock can open a crafted SQLite lock database without bounding schema and query work, allowing another local user who can replace the database to make acquisition stall or hang; versions from 3.20.4 expose this on initial per-instance opening, and versions from 3.30.0 repeat the exposure on every acquisition. This issue is fixed in version 4.2.1.",
+          "Severity": "MEDIUM",
+          "CweIDs": [
+            "CWE-400"
+          ],
+          "VendorSeverity": {
+            "ghsa": 2,
+            "redhat": 2
+          },
+          "CVSS": {
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 5.5
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 5.5
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2026-112915",
+            "https://advisory.echohq.com/cve/CVE-2026-112915",
+            "https://getsafety.com/v/SFTY-20261020-18367/52d",
+            "https://github.com/tox-dev/filelock",
+            "https://github.com/tox-dev/filelock/commit/5e3f2ec0c5fb17cb2635b60b2b68bc63ab81ca2d",
+            "https://github.com/tox-dev/filelock/pull/834",
+            "https://github.com/tox-dev/filelock/releases/tag/4.2.1",
+            "https://github.com/tox-dev/filelock/security/advisories/GHSA-cwqr-hh33-gh44",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-112915",
+            "https://www.cve.org/CVERecord?id=CVE-2026-112915"
+          ],
+          "PublishedDate": "2026-10-20T15:17:15.953Z",
+          "LastModifiedDate": "2026-10-21T21:15:34.3Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-112935",
+          "VendorIDs": [
+            "GHSA-fq56-3cx3-fjxp"
+          ],
+          "PkgID": "filelock@3.25.2",
+          "PkgName": "filelock",
+          "PkgIdentifier": {
+            "PURL": "pkg:pypi/filelock@3.25.2",
+            "UID": "fffa58c632fd3718",
+            "BOMRef": "pkg:pypi/filelock@3.25.2"
+          },
+          "InstalledVersion": "3.25.2",
+          "FixedVersion": "4.2.1",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-112935",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory pip",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip"
+          },
+          "Fingerprint": "sha256:ef71844b191bdced923fd0f4869e6013c4ecdd543e2891bbf6b09c8e653f74a7",
+          "Title": "filelock: filelock: Unauthorized concurrent access via stale lock cleanup race condition",
+          "Description": "filelock is a platform-independent file lock for Python. From 3.22.0 until 4.2.1, SoftFileLock can break a stale marker after an attacker frees its own marker following the stale read, an honest contender creates a live successor on the reused inode, and the successor's modification time is not newer than the saved observation, causing the live marker to be removed and two holders to be admitted. This issue is fixed in version 4.2.1.",
+          "Severity": "MEDIUM",
+          "CweIDs": [
+            "CWE-367"
+          ],
+          "VendorSeverity": {
+            "azure": 2,
+            "ghsa": 2,
+            "redhat": 2
+          },
+          "CVSS": {
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:H/A:N",
+              "V3Score": 4.7
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:H/A:N",
+              "V3Score": 4.7
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2026-112935",
+            "https://advisory.echohq.com/cve/CVE-2026-112935",
+            "https://getsafety.com/v/SFTY-20261020-13394/52d",
+            "https://github.com/tox-dev/filelock",
+            "https://github.com/tox-dev/filelock/commit/740ff666b62a88496c8d7394e4e6230605e4d62b",
+            "https://github.com/tox-dev/filelock/pull/843",
+            "https://github.com/tox-dev/filelock/releases/tag/4.2.1",
+            "https://github.com/tox-dev/filelock/security/advisories/GHSA-fq56-3cx3-fjxp",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-112935",
+            "https://www.cve.org/CVERecord?id=CVE-2026-112935"
+          ],
+          "PublishedDate": "2026-10-20T15:17:16.243Z",
+          "LastModifiedDate": "2026-10-28T15:17:02.94Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-112936",
+          "VendorIDs": [
+            "GHSA-j8f7-rjxc-mr56"
+          ],
+          "PkgID": "filelock@3.25.2",
+          "PkgName": "filelock",
+          "PkgIdentifier": {
+            "PURL": "pkg:pypi/filelock@3.25.2",
+            "UID": "fffa58c632fd3718",
+            "BOMRef": "pkg:pypi/filelock@3.25.2"
+          },
+          "InstalledVersion": "3.25.2",
+          "FixedVersion": "4.0.9",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-112936",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory pip",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip"
+          },
+          "Fingerprint": "sha256:ff76c4ea52263a88c46831e5cff840868a89148a8dcffc0e4f2c68eeee0cf0c6",
+          "Title": "filelock: filelock: Lock redirection and mutual exclusion bypass via symbolic links",
+          "Description": "filelock is a platform-independent file lock for Python. From 3.20.4 until 4.0.9, ReadWriteLock and AsyncReadWriteLock versions from 3.20.4 resolve the lock path and pass it to SQLite without rejecting a final symbolic link, allowing another local user who can create names in the lock directory to redirect database creation and locking or split mutual exclusion between targets. This issue is fixed in version 4.0.9.",
+          "Severity": "MEDIUM",
+          "CweIDs": [
+            "CWE-59",
+            "CWE-668"
+          ],
+          "VendorSeverity": {
+            "ghsa": 2,
+            "redhat": 2
+          },
+          "CVSS": {
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:L",
+              "V3Score": 6.1
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:L",
+              "V3Score": 6.1
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2026-112936",
+            "https://advisory.echohq.com/cve/CVE-2026-112936",
+            "https://getsafety.com/v/SFTY-20261020-11422/52d",
+            "https://github.com/tox-dev/filelock",
+            "https://github.com/tox-dev/filelock/commit/4d45e83caf7e31f9a12fb44526bdc07f70114f04",
+            "https://github.com/tox-dev/filelock/releases/tag/4.0.9",
+            "https://github.com/tox-dev/filelock/security/advisories/GHSA-j8f7-rjxc-mr56",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-112936",
+            "https://www.cve.org/CVERecord?id=CVE-2026-112936"
+          ],
+          "PublishedDate": "2026-10-20T15:17:16.383Z",
+          "LastModifiedDate": "2026-10-21T18:09:40.07Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-112939",
+          "VendorIDs": [
+            "GHSA-rfpc-qcw5-3pc4"
+          ],
+          "PkgID": "filelock@3.25.2",
+          "PkgName": "filelock",
+          "PkgIdentifier": {
+            "PURL": "pkg:pypi/filelock@3.25.2",
+            "UID": "fffa58c632fd3718",
+            "BOMRef": "pkg:pypi/filelock@3.25.2"
+          },
+          "InstalledVersion": "3.25.2",
+          "FixedVersion": "4.2.1",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-112939",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory pip",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip"
+          },
+          "Fingerprint": "sha256:8599485a74b9048e5fe071d3ed3d1bc1932ab2ea3e8ebddd238c298eed4c4e0c",
+          "Title": "filelock: filelock: Unauthorized lock acquisition via forged process identifier in SoftFileLock",
+          "Description": "filelock is a platform-independent file lock for Python. From 3.22.0 until 4.2.1, SoftFileLock can trust a forged process identifier in a marker that an attacker can modify but cannot remove, allowing an authorized contender such as another process of the holder's account or root to act as a confused deputy, remove the live marker, and admit another holder. This issue is fixed in version 4.2.1.",
+          "Severity": "MEDIUM",
+          "CweIDs": [
+            "CWE-345"
+          ],
+          "VendorSeverity": {
+            "ghsa": 2,
+            "redhat": 2
+          },
+          "CVSS": {
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:H/A:N",
+              "V3Score": 4.7
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:H/A:N",
+              "V3Score": 4.7
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2026-112939",
+            "https://advisory.echohq.com/cve/CVE-2026-112939",
+            "https://github.com/tox-dev/filelock",
+            "https://github.com/tox-dev/filelock/commit/eeceaa846cbe4df72718d94c8371ca1ab8f5b3cc",
+            "https://github.com/tox-dev/filelock/pull/836",
+            "https://github.com/tox-dev/filelock/releases/tag/4.2.1",
+            "https://github.com/tox-dev/filelock/security/advisories/GHSA-rfpc-qcw5-3pc4",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-112939",
+            "https://www.cve.org/CVERecord?id=CVE-2026-112939"
+          ],
+          "PublishedDate": "2026-10-20T15:17:16.663Z",
+          "LastModifiedDate": "2026-10-21T18:02:59.067Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-144334",
+          "VendorIDs": [
+            "GHSA-fmp2-7mgr-gp5h"
+          ],
+          "PkgID": "filelock@3.25.2",
+          "PkgName": "filelock",
+          "PkgIdentifier": {
+            "PURL": "pkg:pypi/filelock@3.25.2",
+            "UID": "fffa58c632fd3718",
+            "BOMRef": "pkg:pypi/filelock@3.25.2"
+          },
+          "InstalledVersion": "3.25.2",
+          "FixedVersion": "4.3.0",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-144334",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory pip",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip"
+          },
+          "Fingerprint": "sha256:ed863cbdf973271474caa9db3e989b63628860179c37df8585074432df73eed2",
+          "Title": "filelock: Planted Windows path prevents private soft-lock recovery",
+          "Description": "filelock is a platform-independent file lock for Python. Prior to 4.3.0, on Windows, a local account allowed to create drive-root directories can influence the owner identity recorded by SoftFileLock and MarkerSoftFileLock, including for locks in a private directory. If the holder dies, later processes can mistake the dead owner's marker for a remote hold and leave the lock unavailable. This issue is fixed in version 4.3.0.",
+          "Severity": "MEDIUM",
+          "CweIDs": [
+            "CWE-427"
+          ],
+          "VendorSeverity": {
+            "ghsa": 2
+          },
+          "CVSS": {
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 4.7
+            }
+          },
+          "References": [
+            "https://github.com/tox-dev/filelock",
+            "https://github.com/tox-dev/filelock/commit/4f7a3d72f74157a638fa0a79dac45865f0cb8358",
+            "https://github.com/tox-dev/filelock/pull/1036",
+            "https://github.com/tox-dev/filelock/releases/tag/4.3.0",
+            "https://github.com/tox-dev/filelock/security/advisories/GHSA-fmp2-7mgr-gp5h",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-144334"
+          ],
+          "PublishedDate": "2026-12-03T19:17:31.19Z",
+          "LastModifiedDate": "2026-12-08T05:18:57.09Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-144335",
+          "VendorIDs": [
+            "GHSA-cx2x-xp53-fq3w"
+          ],
+          "PkgID": "filelock@3.25.2",
+          "PkgName": "filelock",
+          "PkgIdentifier": {
+            "PURL": "pkg:pypi/filelock@3.25.2",
+            "UID": "fffa58c632fd3718",
+            "BOMRef": "pkg:pypi/filelock@3.25.2"
+          },
+          "InstalledVersion": "3.25.2",
+          "FixedVersion": "4.3.0",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-144335",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory pip",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip"
+          },
+          "Fingerprint": "sha256:07c11698ccd512261254017be09cba243378feef9861b5bbb469837f5ab5c98d",
+          "Title": "filelock: filelock: Denial of service via improper lock reset in child processes",
+          "Description": "filelock is a platform-independent file lock for Python. Prior to 4.3.0, on POSIX, an AsyncReadWriteLock constructor failure could prevent a forked child from resetting unrelated locks, including locks in private directories. The process had to retain the failed construction and then fork. A local account able to populate an optional lock path could cause the initial failure. Overlapping holds were demonstrated only when the child reused an active SQLite lock before exec, an unsupported operation. This issue is fixed in version 4.3.0.",
+          "Severity": "MEDIUM",
+          "CweIDs": [
+            "CWE-665"
+          ],
+          "VendorSeverity": {
+            "ghsa": 2,
+            "redhat": 2
+          },
+          "CVSS": {
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 4.7
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 4.7
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2026-144335",
+            "https://advisory.echohq.com/cve/CVE-2026-144335",
+            "https://github.com/advisories/GHSA-cx2x-xp53-fq3w",
+            "https://github.com/tox-dev/filelock",
+            "https://github.com/tox-dev/filelock/commit/c427c56c6df5f95f5cf0ff9c075f76a775df1a0d",
+            "https://github.com/tox-dev/filelock/pull/1031",
+            "https://github.com/tox-dev/filelock/releases/tag/4.3.0",
+            "https://github.com/tox-dev/filelock/security/advisories/GHSA-cx2x-xp53-fq3w",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-144335",
+            "https://www.cve.org/CVERecord?id=CVE-2026-144335"
+          ],
+          "PublishedDate": "2026-12-03T19:17:31.36Z",
+          "LastModifiedDate": "2026-12-04T15:47:41.367Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-144340",
+          "VendorIDs": [
+            "GHSA-c7vg-7rqj-fjhq"
+          ],
+          "PkgID": "filelock@3.25.2",
+          "PkgName": "filelock",
+          "PkgIdentifier": {
+            "PURL": "pkg:pypi/filelock@3.25.2",
+            "UID": "fffa58c632fd3718",
+            "BOMRef": "pkg:pypi/filelock@3.25.2"
+          },
+          "InstalledVersion": "3.25.2",
+          "FixedVersion": "4.3.0",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-144340",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory pip",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip"
+          },
+          "Fingerprint": "sha256:43a584e382585646d2386c1649975ed938e333596187b0fb3315d2ab1b129523",
+          "Title": "filelock: filelock: Denial of Service via worker thread exhaustion in asynchronous locking",
+          "Description": "filelock is a platform-independent file lock for Python. Prior to 4.3.0, concurrent AsyncSoftReadWriteLock waits could occupy every worker in the default executor and delay the release of an unrelated private lock in the same process. This requires enough simultaneous waits and a workload that uses lock paths another account can influence, such as a group-writable, non-sticky directory. This issue is fixed in version 4.3.0.",
+          "Severity": "MEDIUM",
+          "CweIDs": [
+            "CWE-410"
+          ],
+          "VendorSeverity": {
+            "ghsa": 2,
+            "redhat": 2
+          },
+          "CVSS": {
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 4.7
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 4.7
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2026-144340",
+            "https://advisory.echohq.com/cve/CVE-2026-144340",
+            "https://github.com/advisories/GHSA-c7vg-7rqj-fjhq",
+            "https://github.com/tox-dev/filelock",
+            "https://github.com/tox-dev/filelock/commit/80485f8e43c13bc7f84bbdbd4b58d4b227ddb7de",
+            "https://github.com/tox-dev/filelock/pull/1073",
+            "https://github.com/tox-dev/filelock/releases/tag/4.3.0",
+            "https://github.com/tox-dev/filelock/security/advisories/GHSA-c7vg-7rqj-fjhq",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-144340",
+            "https://www.cve.org/CVERecord?id=CVE-2026-144340"
+          ],
+          "PublishedDate": "2026-12-03T19:17:32.04Z",
+          "LastModifiedDate": "2026-12-08T18:23:33.587Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-144395",
+          "VendorIDs": [
+            "GHSA-22wc-j8c9-7gxg"
+          ],
+          "PkgID": "filelock@3.25.2",
+          "PkgName": "filelock",
+          "PkgIdentifier": {
+            "PURL": "pkg:pypi/filelock@3.25.2",
+            "UID": "fffa58c632fd3718",
+            "BOMRef": "pkg:pypi/filelock@3.25.2"
+          },
+          "InstalledVersion": "3.25.2",
+          "FixedVersion": "4.3.0",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-144395",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory pip",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip"
+          },
+          "Fingerprint": "sha256:5c56bf5b5e9603e73bff79bb04a6aba01ae7aeb75f7dfdba4f71101d35b7ecbd",
+          "Title": "filelock is a platform-independent file lock for Python. Prior to 4.3. ...",
+          "Description": "filelock is a platform-independent file lock for Python. Prior to 4.3.0, on POSIX, another account with rename access in a shared, non-sticky lock directory can redirect a SQLite-backed ReadWriteLock operation to a file writable by the locking process. A cross-account overwrite was confirmed on Linux. The affected setup also required a victim-owned directory that the other account could previously read. This issue is fixed in version 4.3.0.",
+          "Severity": "MEDIUM",
+          "CweIDs": [
+            "CWE-367"
+          ],
+          "VendorSeverity": {
+            "ghsa": 2
+          },
+          "CVSS": {
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:R/S:U/C:N/I:H/A:N",
+              "V3Score": 4.4
+            }
+          },
+          "References": [
+            "https://advisory.echohq.com/cve/CVE-2026-144395",
+            "https://github.com/advisories/GHSA-22wc-j8c9-7gxg",
+            "https://github.com/tox-dev/filelock",
+            "https://github.com/tox-dev/filelock/commit/d7324f591a2532e28427dae342d73680cc4cf6e7",
+            "https://github.com/tox-dev/filelock/pull/1096",
+            "https://github.com/tox-dev/filelock/releases/tag/4.3.0",
+            "https://github.com/tox-dev/filelock/security/advisories/GHSA-22wc-j8c9-7gxg",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-144395"
+          ],
+          "PublishedDate": "2026-12-03T20:17:46.917Z",
+          "LastModifiedDate": "2026-12-04T15:47:41.367Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-112907",
+          "VendorIDs": [
+            "GHSA-567q-5qvw-pf92"
+          ],
+          "PkgID": "filelock@3.25.2",
+          "PkgName": "filelock",
+          "PkgIdentifier": {
+            "PURL": "pkg:pypi/filelock@3.25.2",
+            "UID": "fffa58c632fd3718",
+            "BOMRef": "pkg:pypi/filelock@3.25.2"
+          },
+          "InstalledVersion": "3.25.2",
+          "FixedVersion": "4.2.1",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-112907",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory pip",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip"
+          },
+          "Fingerprint": "sha256:2dd083967b55e58a0f2bb72a28c7235ae560f3f754be1534839152aef5f98e34",
+          "Title": "filelock: filelock: Denial of Service via Windows opportunistic lock on lock markers",
+          "Description": "filelock is a platform-independent file lock for Python. From 3.22.0 until 4.2.1, soft lock classes on Windows read an existing marker with _read_lock_file and remove a stale marker through break_lock_file using pathname operations that wait for an oplock break. Another local account with read access to an unheld marker can keep a Level 1 or batch oplock unanswered, causing SoftFileLock.acquire and related async or fallback locks to wait beyond timeout, blocking=False, and cancel_check. A stale marker under the oplock cannot be broken, but mutual exclusion remains intact and no file other than the marker is accessed. This issue is fixed in version 4.2.1.",
+          "Severity": "LOW",
+          "CweIDs": [
+            "CWE-667"
+          ],
+          "VendorSeverity": {
+            "ghsa": 1,
+            "redhat": 1
+          },
+          "CVSS": {
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:L",
+              "V3Score": 2.5
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:L",
+              "V3Score": 2.5
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2026-112907",
+            "https://github.com/tox-dev/filelock",
+            "https://github.com/tox-dev/filelock/commit/97d694a9a3ee1721d6c79a480174dfd9b060a080",
+            "https://github.com/tox-dev/filelock/commit/e1e825b1992f69fb6b346dc395d5ae4893536c0a",
+            "https://github.com/tox-dev/filelock/pull/835",
+            "https://github.com/tox-dev/filelock/releases/tag/4.2.1",
+            "https://github.com/tox-dev/filelock/security/advisories/GHSA-567q-5qvw-pf92",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-112907",
+            "https://www.cve.org/CVERecord?id=CVE-2026-112907"
+          ],
+          "PublishedDate": "2026-11-05T22:17:46.513Z",
+          "LastModifiedDate": "2026-11-10T05:17:42.503Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-112913",
+          "VendorIDs": [
+            "GHSA-9vhv-jxww-xfm5"
+          ],
+          "PkgID": "filelock@3.25.2",
+          "PkgName": "filelock",
+          "PkgIdentifier": {
+            "PURL": "pkg:pypi/filelock@3.25.2",
+            "UID": "fffa58c632fd3718",
+            "BOMRef": "pkg:pypi/filelock@3.25.2"
+          },
+          "InstalledVersion": "3.25.2",
+          "FixedVersion": "4.2.1",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-112913",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory pip",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip"
+          },
+          "Fingerprint": "sha256:9c5d0e4e1665700d1cb07d1ca44991fe49f8e1ce5bfdbde7fc59ed8e81145de5",
+          "Title": "filelock: filelock: Denial of service via pre-created SQLite side files",
+          "Description": "filelock is a platform-independent file lock for Python. From 3.20.4 until 4.2.1, ReadWriteLock and AsyncReadWriteLock on Windows use _connect to attach SQLite to the lock database by pathname, allowing another local account that can create adjacent names to place a database-wal or database-journal side file before acquisition. An undeletable WAL file makes each read or write acquisition fail immediately with sqlite3.OperationalError regardless of timeout. Separately, when the database contains at least one table, a hot journal that grants the lock account modify rights can cause SQLite recovery to delete a file named by that journal only when the lock account has permission to delete the target. The issue requires a directory writable by another account, such as a shared Windows temporary directory, and does not affect private directories. This issue is fixed in version 4.2.1.",
+          "Severity": "LOW",
+          "CweIDs": [
+            "CWE-367"
+          ],
+          "VendorSeverity": {
+            "ghsa": 1,
+            "redhat": 1
+          },
+          "CVSS": {
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L",
+              "V3Score": 3.3
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L",
+              "V3Score": 3.3
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2026-112913",
+            "https://github.com/tox-dev/filelock",
+            "https://github.com/tox-dev/filelock/commit/1f582d02c7e5cb4aa7e41ddae211d32d31778f3b",
+            "https://github.com/tox-dev/filelock/commit/5e3f2ec0c5fb17cb2635b60b2b68bc63ab81ca2d",
+            "https://github.com/tox-dev/filelock/pull/834",
+            "https://github.com/tox-dev/filelock/pull/854",
+            "https://github.com/tox-dev/filelock/releases/tag/4.2.1",
+            "https://github.com/tox-dev/filelock/security/advisories/GHSA-9vhv-jxww-xfm5",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-112913",
+            "https://www.cve.org/CVERecord?id=CVE-2026-112913"
+          ],
+          "PublishedDate": "2026-11-05T22:17:47.043Z",
+          "LastModifiedDate": "2026-11-06T21:40:43.45Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-144333",
+          "VendorIDs": [
+            "GHSA-f65c-c2qh-wf3m"
+          ],
+          "PkgID": "filelock@3.25.2",
+          "PkgName": "filelock",
+          "PkgIdentifier": {
+            "PURL": "pkg:pypi/filelock@3.25.2",
+            "UID": "fffa58c632fd3718",
+            "BOMRef": "pkg:pypi/filelock@3.25.2"
+          },
+          "InstalledVersion": "3.25.2",
+          "FixedVersion": "4.3.0",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-144333",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory pip",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip"
+          },
+          "Fingerprint": "sha256:9837251096c959fd7b54f7e67d18df2af4fb7b21fe0919c80654d9cae55d0c2d",
+          "Title": "filelock: filelock: Denial of Service via excessive files in shared claims directory",
+          "Description": "filelock is a platform-independent file lock for Python. Prior to 4.3.0, if another local account can write to a StrictSoftFileLock claims directory, a crowded directory can delay nonblocking and timed acquisitions and increase the caller's memory use. The effect concerns availability of that shared lock. This issue is fixed in version 4.3.0.",
+          "Severity": "LOW",
+          "CweIDs": [
+            "CWE-834"
+          ],
+          "VendorSeverity": {
+            "ghsa": 1,
+            "redhat": 1
+          },
+          "CVSS": {
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L",
+              "V3Score": 3.3
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L",
+              "V3Score": 3.3
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2026-144333",
+            "https://advisory.echohq.com/cve/CVE-2026-144333",
+            "https://github.com/advisories/GHSA-f65c-c2qh-wf3m",
+            "https://github.com/tox-dev/filelock",
+            "https://github.com/tox-dev/filelock/commit/158c903aa40ee3adcacd928cbb270223bd6bc8be",
+            "https://github.com/tox-dev/filelock/pull/1040",
+            "https://github.com/tox-dev/filelock/releases/tag/4.3.0",
+            "https://github.com/tox-dev/filelock/security/advisories/GHSA-f65c-c2qh-wf3m",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-144333",
+            "https://www.cve.org/CVERecord?id=CVE-2026-144333"
+          ],
+          "PublishedDate": "2026-12-03T19:17:31.007Z",
+          "LastModifiedDate": "2026-12-04T15:47:41.367Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-144336",
+          "VendorIDs": [
+            "GHSA-qg3h-xpfc-449f"
+          ],
+          "PkgID": "filelock@3.25.2",
+          "PkgName": "filelock",
+          "PkgIdentifier": {
+            "PURL": "pkg:pypi/filelock@3.25.2",
+            "UID": "fffa58c632fd3718",
+            "BOMRef": "pkg:pypi/filelock@3.25.2"
+          },
+          "InstalledVersion": "3.25.2",
+          "FixedVersion": "4.3.0",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-144336",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory pip",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip"
+          },
+          "Fingerprint": "sha256:fb941a42089241ec955353c276229fa6b7cde69bb39a3d5c982594e4bb975ace",
+          "Title": "filelock: filelock: Denial of Service via excessive CPU consumption during lock database schema loading",
+          "Description": "filelock is a platform-independent file lock for Python. Prior to 4.3.0, if another local account can create or modify a SQLite lock database, loading its schema can consume CPU past the acquisition timeout even when the lock is free. Both ReadWriteLock and AsyncReadWriteLock load the schema. Tests confirmed a finite timeout overrun. This issue is fixed in version 4.3.0.",
+          "Severity": "LOW",
+          "CweIDs": [
+            "CWE-407"
+          ],
+          "VendorSeverity": {
+            "ghsa": 1,
+            "redhat": 1
+          },
+          "CVSS": {
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L",
+              "V3Score": 3.3
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L",
+              "V3Score": 3.3
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2026-144336",
+            "https://advisory.echohq.com/cve/CVE-2026-144336",
+            "https://github.com/advisories/GHSA-qg3h-xpfc-449f",
+            "https://github.com/tox-dev/filelock",
+            "https://github.com/tox-dev/filelock/commit/780b93afc5873c9c0ba979e2cec07761b596a554",
+            "https://github.com/tox-dev/filelock/pull/1035",
+            "https://github.com/tox-dev/filelock/releases/tag/4.3.0",
+            "https://github.com/tox-dev/filelock/security/advisories/GHSA-qg3h-xpfc-449f",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-144336",
+            "https://www.cve.org/CVERecord?id=CVE-2026-144336"
+          ],
+          "PublishedDate": "2026-12-03T19:17:31.54Z",
+          "LastModifiedDate": "2026-12-04T15:47:41.367Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-144338",
+          "VendorIDs": [
+            "GHSA-5qxg-3g64-7g62"
+          ],
+          "PkgID": "filelock@3.25.2",
+          "PkgName": "filelock",
+          "PkgIdentifier": {
+            "PURL": "pkg:pypi/filelock@3.25.2",
+            "UID": "fffa58c632fd3718",
+            "BOMRef": "pkg:pypi/filelock@3.25.2"
+          },
+          "InstalledVersion": "3.25.2",
+          "FixedVersion": "4.3.0",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-144338",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory pip",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip"
+          },
+          "Fingerprint": "sha256:378bc1b56167535dc7f1b13f13b34e4c864ffa0fafb9a9af91dba726ef2f7611",
+          "Title": "filelock: filelock: Denial of Service via shared directory manipulation",
+          "Description": "filelock is a platform-independent file lock for Python. Prior to 4.3.0, on POSIX, another account with write access to the parent directory of a SQLite lock database can make ReadWriteLock initialization and acquisition run past their requested timeout, even when the lock is free. AsyncReadWriteLock constructs the same backend on the event-loop thread, so a slow initialization can also delay other tasks. This issue is fixed in version 4.3.0.",
+          "Severity": "LOW",
+          "CweIDs": [
+            "CWE-770"
+          ],
+          "VendorSeverity": {
+            "ghsa": 1,
+            "redhat": 1
+          },
+          "CVSS": {
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L",
+              "V3Score": 3.3
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L",
+              "V3Score": 3.3
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2026-144338",
+            "https://advisory.echohq.com/cve/CVE-2026-144338",
+            "https://github.com/advisories/GHSA-5qxg-3g64-7g62",
+            "https://github.com/tox-dev/filelock",
+            "https://github.com/tox-dev/filelock/commit/d7324f591a2532e28427dae342d73680cc4cf6e7",
+            "https://github.com/tox-dev/filelock/pull/1096",
+            "https://github.com/tox-dev/filelock/releases/tag/4.3.0",
+            "https://github.com/tox-dev/filelock/security/advisories/GHSA-5qxg-3g64-7g62",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-144338",
+            "https://www.cve.org/CVERecord?id=CVE-2026-144338"
+          ],
+          "PublishedDate": "2026-12-03T19:17:31.71Z",
+          "LastModifiedDate": "2026-12-04T15:47:41.367Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-144339",
+          "VendorIDs": [
+            "GHSA-57mc-wxv7-332q"
+          ],
+          "PkgID": "filelock@3.25.2",
+          "PkgName": "filelock",
+          "PkgIdentifier": {
+            "PURL": "pkg:pypi/filelock@3.25.2",
+            "UID": "fffa58c632fd3718",
+            "BOMRef": "pkg:pypi/filelock@3.25.2"
+          },
+          "InstalledVersion": "3.25.2",
+          "FixedVersion": "4.3.0",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-144339",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory pip",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip"
+          },
+          "Fingerprint": "sha256:6013b3d17cdc60ba42ab4c232b84f4a41b8440b88546750e74bd757a350d24ac",
+          "Title": "filelock: Read-handle oplock stalls unrelated async tasks on Windows",
+          "Description": "filelock is a platform-independent file lock for Python. Prior to 4.3.0, on Windows, a local account with read access to a native lock file can delay a nonblocking or short-timeout FileLock acquisition. With AsyncFileLock(run_in_executor=False), the delay also blocks unrelated tasks on the event loop. The default executor keeps the loop responsive but an acquisition can still miss its own deadline on the affected release. The delay is caused by a Windows opportunistic lock (oplock). This issue is fixed in version 4.3.0.",
+          "Severity": "LOW",
+          "CweIDs": [
+            "CWE-1322"
+          ],
+          "VendorSeverity": {
+            "ghsa": 1
+          },
+          "CVSS": {
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:L",
+              "V3Score": 2.5
+            }
+          },
+          "References": [
+            "https://advisory.echohq.com/cve/CVE-2026-144339",
+            "https://github.com/advisories/GHSA-57mc-wxv7-332q",
+            "https://github.com/tox-dev/filelock",
+            "https://github.com/tox-dev/filelock/commit/f6d1366d1c3b76f22109c772e3e2218b1815f769",
+            "https://github.com/tox-dev/filelock/pull/1033",
+            "https://github.com/tox-dev/filelock/releases/tag/4.3.0",
+            "https://github.com/tox-dev/filelock/security/advisories/GHSA-57mc-wxv7-332q",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-144339"
+          ],
+          "PublishedDate": "2026-12-03T19:17:31.87Z",
+          "LastModifiedDate": "2026-12-04T15:47:41.367Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-144342",
+          "VendorIDs": [
+            "GHSA-jcqr-c9r9-vgjh"
+          ],
+          "PkgID": "filelock@3.25.2",
+          "PkgName": "filelock",
+          "PkgIdentifier": {
+            "PURL": "pkg:pypi/filelock@3.25.2",
+            "UID": "fffa58c632fd3718",
+            "BOMRef": "pkg:pypi/filelock@3.25.2"
+          },
+          "InstalledVersion": "3.25.2",
+          "FixedVersion": "4.3.0",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-144342",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory pip",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip"
+          },
+          "Fingerprint": "sha256:6aa8b1ca45769749df0fa9f6861d90212c1016aef1dc39f8c11e07416a885af5",
+          "Title": "filelock is a platform-independent file lock for Python. Prior to 4.3. ...",
+          "Description": "filelock is a platform-independent file lock for Python. Prior to 4.3.0, on Windows, a local account with read access to a shared strict-lock claims directory can delay a later StrictSoftFileLock acquisition beyond its timeout. This requires an aged private record left by an interrupted acquisition. The observed effect was a delayed acquisition. This issue is fixed in version 4.3.0.",
+          "Severity": "LOW",
+          "CweIDs": [
+            "CWE-400"
+          ],
+          "VendorSeverity": {
+            "ghsa": 1
+          },
+          "CVSS": {
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:L",
+              "V3Score": 2.5
+            }
+          },
+          "References": [
+            "https://advisory.echohq.com/cve/CVE-2026-144342",
+            "https://github.com/advisories/GHSA-jcqr-c9r9-vgjh",
+            "https://github.com/tox-dev/filelock",
+            "https://github.com/tox-dev/filelock/commit/856b39c59e8dd6c85ef381927b8a76d369c108e5",
+            "https://github.com/tox-dev/filelock/pull/1045",
+            "https://github.com/tox-dev/filelock/releases/tag/4.3.0",
+            "https://github.com/tox-dev/filelock/security/advisories/GHSA-jcqr-c9r9-vgjh",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-144342"
+          ],
+          "PublishedDate": "2026-12-03T19:17:32.373Z",
+          "LastModifiedDate": "2026-12-04T15:47:41.367Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-144352",
+          "VendorIDs": [
+            "GHSA-v72p-9mx4-gh3c"
+          ],
+          "PkgID": "filelock@3.25.2",
+          "PkgName": "filelock",
+          "PkgIdentifier": {
+            "PURL": "pkg:pypi/filelock@3.25.2",
+            "UID": "fffa58c632fd3718",
+            "BOMRef": "pkg:pypi/filelock@3.25.2"
+          },
+          "InstalledVersion": "3.25.2",
+          "FixedVersion": "4.3.0",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-144352",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory pip",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip"
+          },
+          "Fingerprint": "sha256:34bbf9d3171eebcffb8790fb1ea4a43a50487bd725d3d3d899bca1af7c972db5",
+          "Title": "filelock: filelock: Mutual exclusion bypass via SQLite lock database manipulation",
+          "Description": "filelock is a platform-independent file lock for Python. Prior to 4.3.0, two ReadWriteLock callers can both acquire a write lock if the shared SQLite database advertises a write format that SQLite treats as read-only. Another account needs write access to the lock database. This issue is fixed in version 4.3.0.",
+          "Severity": "LOW",
+          "CweIDs": [
+            "CWE-413"
+          ],
+          "VendorSeverity": {
+            "ghsa": 1,
+            "redhat": 1
+          },
+          "CVSS": {
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:L",
+              "V3Score": 3.6
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:L",
+              "V3Score": 3.6
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2026-144352",
+            "https://advisory.echohq.com/cve/CVE-2026-144352",
+            "https://github.com/advisories/GHSA-v72p-9mx4-gh3c",
+            "https://github.com/tox-dev/filelock",
+            "https://github.com/tox-dev/filelock/commit/2fa1dd6bf4341a78a511374e710bb2967ea28092",
+            "https://github.com/tox-dev/filelock/pull/979",
+            "https://github.com/tox-dev/filelock/releases/tag/4.3.0",
+            "https://github.com/tox-dev/filelock/security/advisories/GHSA-v72p-9mx4-gh3c",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-144352",
+            "https://www.cve.org/CVERecord?id=CVE-2026-144352"
+          ],
+          "PublishedDate": "2026-12-03T19:17:33.24Z",
+          "LastModifiedDate": "2026-12-04T15:47:41.367Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-144353",
+          "VendorIDs": [
+            "GHSA-hjx8-83j4-9x3q"
+          ],
+          "PkgID": "filelock@3.25.2",
+          "PkgName": "filelock",
+          "PkgIdentifier": {
+            "PURL": "pkg:pypi/filelock@3.25.2",
+            "UID": "fffa58c632fd3718",
+            "BOMRef": "pkg:pypi/filelock@3.25.2"
+          },
+          "InstalledVersion": "3.25.2",
+          "FixedVersion": "4.3.0",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-144353",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory pip",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip"
+          },
+          "Fingerprint": "sha256:f19071a40b58f937f90cc33870c532c0f3eb8e038134dd849b358b8bc37b879a",
+          "Title": "filelock: filelock: Arbitrary file deletion via untrusted database transaction logs",
+          "Description": "filelock is a platform-independent file lock for Python. Prior to 4.3.0, a ReadWriteLock database can retain an untrusted SQLite journal after its directory changes from shared to private. Opening the database can delete an unrelated file that the locking account has permission to read and remove. Changing directory permissions does not remove existing journals. This issue is fixed in version 4.3.0.",
+          "Severity": "LOW",
+          "CweIDs": [
+            "CWE-73"
+          ],
+          "VendorSeverity": {
+            "ghsa": 1,
+            "redhat": 1
+          },
+          "CVSS": {
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:R/S:U/C:N/I:L/A:L",
+              "V3Score": 3.3
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:L",
+              "V3Score": 3.6
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2026-144353",
+            "https://advisory.echohq.com/cve/CVE-2026-144353",
+            "https://github.com/advisories/GHSA-hjx8-83j4-9x3q",
+            "https://github.com/tox-dev/filelock",
+            "https://github.com/tox-dev/filelock/commit/4c4010fc87a432a903c2ea8a2766d9b6f4a66000",
+            "https://github.com/tox-dev/filelock/pull/976",
+            "https://github.com/tox-dev/filelock/releases/tag/4.3.0",
+            "https://github.com/tox-dev/filelock/security/advisories/GHSA-hjx8-83j4-9x3q",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-144353",
+            "https://www.cve.org/CVERecord?id=CVE-2026-144353"
+          ],
+          "PublishedDate": "2026-12-03T19:17:33.42Z",
+          "LastModifiedDate": "2026-12-04T15:47:41.367Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-144381",
+          "VendorIDs": [
+            "GHSA-gqj6-5294-r46r"
+          ],
+          "PkgID": "filelock@3.25.2",
+          "PkgName": "filelock",
+          "PkgIdentifier": {
+            "PURL": "pkg:pypi/filelock@3.25.2",
+            "UID": "fffa58c632fd3718",
+            "BOMRef": "pkg:pypi/filelock@3.25.2"
+          },
+          "InstalledVersion": "3.25.2",
+          "FixedVersion": "4.3.0",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-144381",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory pip",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip"
+          },
+          "Fingerprint": "sha256:622778f6254347e6ea7b8970cf56981559523c76a3dd7431259d1d33011a0e00",
+          "Title": "filelock: filelock: Denial of Service via improper directory validation in group-writable folders",
+          "Description": "filelock is a platform-independent file lock for Python. Prior to 4.3.0, in a group-writable directory without the sticky bit, StrictSoftFileLock can mistake an unrelated directory owned by the locking account for its coordination directory. It can change that directory's permissions and create a claims directory inside it, disrupting access for other users. This issue is fixed in version 4.3.0.",
+          "Severity": "LOW",
+          "CweIDs": [
+            "CWE-732"
+          ],
+          "VendorSeverity": {
+            "ghsa": 1,
+            "redhat": 1
+          },
+          "CVSS": {
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:L",
+              "V3Score": 3.6
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:L",
+              "V3Score": 3.6
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2026-144381",
+            "https://advisory.echohq.com/cve/CVE-2026-144381",
+            "https://github.com/advisories/GHSA-gqj6-5294-r46r",
+            "https://github.com/tox-dev/filelock",
+            "https://github.com/tox-dev/filelock/commit/f028e2bea5e8c45c47b30a9c33ec38b015d5da22",
+            "https://github.com/tox-dev/filelock/pull/978",
+            "https://github.com/tox-dev/filelock/releases/tag/4.3.0",
+            "https://github.com/tox-dev/filelock/security/advisories/GHSA-gqj6-5294-r46r",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-144381",
+            "https://www.cve.org/CVERecord?id=CVE-2026-144381"
+          ],
+          "PublishedDate": "2026-12-03T19:17:33.593Z",
+          "LastModifiedDate": "2026-12-04T15:47:41.367Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-144382",
+          "VendorIDs": [
+            "GHSA-7mx6-8qvh-pvc4"
+          ],
+          "PkgID": "filelock@3.25.2",
+          "PkgName": "filelock",
+          "PkgIdentifier": {
+            "PURL": "pkg:pypi/filelock@3.25.2",
+            "UID": "fffa58c632fd3718",
+            "BOMRef": "pkg:pypi/filelock@3.25.2"
+          },
+          "InstalledVersion": "3.25.2",
+          "FixedVersion": "4.3.0",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-144382",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory pip",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip"
+          },
+          "Fingerprint": "sha256:6899d6880a628a75f63e1505e1a9a73a6e2e8828d07283ee2c5ec590378c8c50",
+          "Title": "filelock: filelock: Lock bypass via user ID collision in Linux user namespaces",
+          "Description": "filelock is a platform-independent file lock for Python. Prior to 4.3.0, a Linux user namespace can report the same overflow UID for unrelated host accounts. When the namespace shares a sticky lock directory with the host, SoftReadWriteLock can accept another account's protocol tree as trusted and admit a reader while a writer holds the lock. This issue is fixed in version 4.3.0.",
+          "Severity": "LOW",
+          "CweIDs": [
+            "CWE-283"
+          ],
+          "VendorSeverity": {
+            "ghsa": 1,
+            "redhat": 1
+          },
+          "CVSS": {
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:L",
+              "V3Score": 3.6
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:L",
+              "V3Score": 3.6
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2026-144382",
+            "https://github.com/tox-dev/filelock",
+            "https://github.com/tox-dev/filelock/pull/977",
+            "https://github.com/tox-dev/filelock/releases/tag/4.3.0",
+            "https://github.com/tox-dev/filelock/security/advisories/GHSA-7mx6-8qvh-pvc4",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-144382",
+            "https://www.cve.org/CVERecord?id=CVE-2026-144382"
+          ],
+          "PublishedDate": "2026-12-03T19:17:33.763Z",
+          "LastModifiedDate": "2026-12-08T18:23:39.933Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-144383",
+          "VendorIDs": [
+            "GHSA-8gxc-gmm5-cjc4"
+          ],
+          "PkgID": "filelock@3.25.2",
+          "PkgName": "filelock",
+          "PkgIdentifier": {
+            "PURL": "pkg:pypi/filelock@3.25.2",
+            "UID": "fffa58c632fd3718",
+            "BOMRef": "pkg:pypi/filelock@3.25.2"
+          },
+          "InstalledVersion": "3.25.2",
+          "FixedVersion": "4.3.0",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-144383",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory pip",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip"
+          },
+          "Fingerprint": "sha256:77ada91afa45be55b5a93c1b87577f605facfa7000af03c7ae72fc42923ea202",
+          "Title": "filelock: filelock: Loss of mutual exclusion via executor submission errors during lock release",
+          "Description": "filelock is a platform-independent file lock for Python. Prior to 4.3.0, an async lock can lose mutual exclusion after executor submission raises during release. A thread pool may already have queued the release. If the application reuses the same lock instance, that release can run during a later hold and allow another process to enter. On Linux, a local account sharing the application’s process and thread quota could trigger the submission failure. This issue is fixed in version 4.3.0.",
+          "Severity": "LOW",
+          "CweIDs": [
+            "CWE-460"
+          ],
+          "VendorSeverity": {
+            "ghsa": 1,
+            "redhat": 1
+          },
+          "CVSS": {
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:L",
+              "V3Score": 3.6
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:L",
+              "V3Score": 3.6
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2026-144383",
+            "https://advisory.echohq.com/cve/CVE-2026-144383",
+            "https://github.com/advisories/GHSA-8gxc-gmm5-cjc4",
+            "https://github.com/tox-dev/filelock",
+            "https://github.com/tox-dev/filelock/commit/2e1e1f6dca24f18cde0e8badda5ccaa444f63809",
+            "https://github.com/tox-dev/filelock/pull/986",
+            "https://github.com/tox-dev/filelock/releases/tag/4.3.0",
+            "https://github.com/tox-dev/filelock/security/advisories/GHSA-8gxc-gmm5-cjc4",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-144383",
+            "https://www.cve.org/CVERecord?id=CVE-2026-144383"
+          ],
+          "PublishedDate": "2026-12-03T19:17:33.937Z",
+          "LastModifiedDate": "2026-12-04T15:47:41.367Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-144384",
+          "VendorIDs": [
+            "GHSA-h4mc-mqxc-5vrm"
+          ],
+          "PkgID": "filelock@3.25.2",
+          "PkgName": "filelock",
+          "PkgIdentifier": {
+            "PURL": "pkg:pypi/filelock@3.25.2",
+            "UID": "fffa58c632fd3718",
+            "BOMRef": "pkg:pypi/filelock@3.25.2"
+          },
+          "InstalledVersion": "3.25.2",
+          "FixedVersion": "4.3.0",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-144384",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory pip",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip"
+          },
+          "Fingerprint": "sha256:a204c00e6b4ed35e17ffee34a9607711b52c9910661bd4afa488f1cde6e6d198",
+          "Title": "filelock: filelock: Concurrent access vulnerability via improper soft lock handling across PID namespaces",
+          "Description": "filelock is a platform-independent file lock for Python. Prior to 4.3.0, on Linux, a soft lock can mistake a live holder for a stale one when the locking processes see a /proc mount from a different PID namespace. If the same numeric PID identifies an unrelated process in that namespace, changes to that process can allow two holders into the protected section at the same time. This issue is fixed in version 4.3.0.",
+          "Severity": "LOW",
+          "CweIDs": [
+            "CWE-667"
+          ],
+          "VendorSeverity": {
+            "ghsa": 1,
+            "redhat": 1
+          },
+          "CVSS": {
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:N",
+              "V3Score": 2.5
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:N",
+              "V3Score": 2.5
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2026-144384",
+            "https://advisory.echohq.com/cve/CVE-2026-144384",
+            "https://github.com/advisories/GHSA-h4mc-mqxc-5vrm",
+            "https://github.com/tox-dev/filelock",
+            "https://github.com/tox-dev/filelock/commit/245f523d3414792c5e6640f0483c2d8cff9704ed",
+            "https://github.com/tox-dev/filelock/pull/983",
+            "https://github.com/tox-dev/filelock/releases/tag/4.3.0",
+            "https://github.com/tox-dev/filelock/security/advisories/GHSA-h4mc-mqxc-5vrm",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-144384",
+            "https://www.cve.org/CVERecord?id=CVE-2026-144384"
+          ],
+          "PublishedDate": "2026-12-03T19:17:34.11Z",
+          "LastModifiedDate": "2026-12-04T15:47:41.367Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-144385",
+          "VendorIDs": [
+            "GHSA-vggp-mrgc-7g8j"
+          ],
+          "PkgID": "filelock@3.25.2",
+          "PkgName": "filelock",
+          "PkgIdentifier": {
+            "PURL": "pkg:pypi/filelock@3.25.2",
+            "UID": "fffa58c632fd3718",
+            "BOMRef": "pkg:pypi/filelock@3.25.2"
+          },
+          "InstalledVersion": "3.25.2",
+          "FixedVersion": "4.3.0",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-144385",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory pip",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip"
+          },
+          "Fingerprint": "sha256:1187c52db8b8dcc249db906be70340f477cf5abc0d7b103e4176744101c95ab8",
+          "Title": "filelock: filelock: Mutual exclusion bypass via SQLite WAL mode transition",
+          "Description": "filelock is a platform-independent file lock for Python. Prior to 4.3.0, two ReadWriteLock callers can both enter write critical sections if another account can modify their shared SQLite lock database. The overlap can occur when the database changes to write-ahead logging (WAL) while acquisition is waiting. This issue is fixed in version 4.3.0.",
+          "Severity": "LOW",
+          "CweIDs": [
+            "CWE-367"
+          ],
+          "VendorSeverity": {
+            "ghsa": 1,
+            "redhat": 1
+          },
+          "CVSS": {
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:L",
+              "V3Score": 3.6
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:L",
+              "V3Score": 3.6
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2026-144385",
+            "https://advisory.echohq.com/cve/CVE-2026-144385",
+            "https://github.com/advisories/GHSA-vggp-mrgc-7g8j",
+            "https://github.com/tox-dev/filelock",
+            "https://github.com/tox-dev/filelock/commit/2ed77b40eda2bc7fbd0e14a5cad175295f4973b6",
+            "https://github.com/tox-dev/filelock/pull/980",
+            "https://github.com/tox-dev/filelock/releases/tag/4.3.0",
+            "https://github.com/tox-dev/filelock/security/advisories/GHSA-vggp-mrgc-7g8j",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-144385",
+            "https://www.cve.org/CVERecord?id=CVE-2026-144385"
+          ],
+          "PublishedDate": "2026-12-03T19:17:34.277Z",
+          "LastModifiedDate": "2026-12-04T15:47:41.367Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-144386",
+          "VendorIDs": [
+            "GHSA-x3f4-g3q6-f985"
+          ],
+          "PkgID": "filelock@3.25.2",
+          "PkgName": "filelock",
+          "PkgIdentifier": {
+            "PURL": "pkg:pypi/filelock@3.25.2",
+            "UID": "fffa58c632fd3718",
+            "BOMRef": "pkg:pypi/filelock@3.25.2"
+          },
+          "InstalledVersion": "3.25.2",
+          "FixedVersion": "4.3.0",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-144386",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory pip",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip"
+          },
+          "Fingerprint": "sha256:3d8648270b51a48edf8d462adacbd924b46ef9f2f4c86fb13c85803928262bbf",
+          "Title": "filelock: filelock: File corruption via SoftReadWriteLock heartbeat overwrite",
+          "Description": "filelock is a platform-independent file lock for Python. Prior to 4.3.0, a SoftReadWriteLock heartbeat can overwrite the beginning of an unrelated file with holder-record data. This requires a shared directory where another account can rename entries and a filesystem that reuses inode numbers. The overwrite was confirmed on ext4. This issue is fixed in version 4.3.0.",
+          "Severity": "LOW",
+          "CweIDs": [
+            "CWE-367"
+          ],
+          "VendorSeverity": {
+            "ghsa": 1,
+            "redhat": 1
+          },
+          "CVSS": {
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:N",
+              "V3Score": 2.5
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:N",
+              "V3Score": 2.5
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2026-144386",
+            "https://github.com/tox-dev/filelock",
+            "https://github.com/tox-dev/filelock/commit/184931a64dd221e68f41586bcab91a2f9e59b419",
+            "https://github.com/tox-dev/filelock/pull/982",
+            "https://github.com/tox-dev/filelock/releases/tag/4.3.0",
+            "https://github.com/tox-dev/filelock/security/advisories/GHSA-x3f4-g3q6-f985",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-144386",
+            "https://www.cve.org/CVERecord?id=CVE-2026-144386"
+          ],
+          "PublishedDate": "2026-12-03T19:17:34.44Z",
+          "LastModifiedDate": "2026-12-08T18:23:40.08Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-144387",
+          "VendorIDs": [
+            "GHSA-j77v-qg7h-37qr"
+          ],
+          "PkgID": "filelock@3.25.2",
+          "PkgName": "filelock",
+          "PkgIdentifier": {
+            "PURL": "pkg:pypi/filelock@3.25.2",
+            "UID": "fffa58c632fd3718",
+            "BOMRef": "pkg:pypi/filelock@3.25.2"
+          },
+          "InstalledVersion": "3.25.2",
+          "FixedVersion": "4.3.0",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-144387",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory pip",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip"
+          },
+          "Fingerprint": "sha256:af7d657f3d0fa5a2ff2a08bbe76ee834e331c079b6143f4c770fb1f33df4c58b",
+          "Title": "filelock: filelock: Denial of Service via uncontrolled CPU consumption during lock acquisition",
+          "Description": "filelock is a platform-independent file lock for Python. Prior to 4.3.0, an account with write access to a SoftReadWriteLock generation directory can keep an acquisition scanning beyond its timeout and consume CPU. The overrun was confirmed during write acquisition. This issue is fixed in version 4.3.0.",
+          "Severity": "LOW",
+          "CweIDs": [
+            "CWE-835"
+          ],
+          "VendorSeverity": {
+            "ghsa": 1,
+            "redhat": 1
+          },
+          "CVSS": {
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L",
+              "V3Score": 3.3
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L",
+              "V3Score": 3.3
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2026-144387",
+            "https://github.com/tox-dev/filelock",
+            "https://github.com/tox-dev/filelock/commit/6f0f71da7a85346c59176371054cfc9718e492e8",
+            "https://github.com/tox-dev/filelock/pull/981",
+            "https://github.com/tox-dev/filelock/releases/tag/4.3.0",
+            "https://github.com/tox-dev/filelock/security/advisories/GHSA-j77v-qg7h-37qr",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-144387",
+            "https://www.cve.org/CVERecord?id=CVE-2026-144387"
+          ],
+          "PublishedDate": "2026-12-03T19:17:34.617Z",
+          "LastModifiedDate": "2026-12-04T15:47:41.367Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-144388",
+          "VendorIDs": [
+            "GHSA-8f2v-28m2-26xx"
+          ],
+          "PkgID": "filelock@3.25.2",
+          "PkgName": "filelock",
+          "PkgIdentifier": {
+            "PURL": "pkg:pypi/filelock@3.25.2",
+            "UID": "fffa58c632fd3718",
+            "BOMRef": "pkg:pypi/filelock@3.25.2"
+          },
+          "InstalledVersion": "3.25.2",
+          "FixedVersion": "4.3.0",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-144388",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory pip",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip"
+          },
+          "Fingerprint": "sha256:83ed98e895049f092c541617861b5bc07350f52ba109caf2c1dbf625464980ae",
+          "Title": "filelock: filelock: Unauthorized file access via temporary directory manipulation",
+          "Description": "filelock is a platform-independent file lock for Python. Prior to 4.3.0, on Unix, temporary-directory exhaustion during filelock import can disable a safeguard in StrictSoftFileLock publication. A local account with rename access to entries in a shared, non-sticky lock directory can gain read access to a file on the same filesystem. The confirmed case involved a world-readable file whose enclosing directory prevented access. This issue is fixed in version 4.3.0.",
+          "Severity": "LOW",
+          "CweIDs": [
+            "CWE-59"
+          ],
+          "VendorSeverity": {
+            "ghsa": 1,
+            "redhat": 1
+          },
+          "CVSS": {
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:L/I:N/A:N",
+              "V3Score": 2.5
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:L/I:N/A:N",
+              "V3Score": 2.5
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2026-144388",
+            "https://advisory.echohq.com/cve/CVE-2026-144388",
+            "https://github.com/advisories/GHSA-8f2v-28m2-26xx",
+            "https://github.com/tox-dev/filelock",
+            "https://github.com/tox-dev/filelock/commit/57a8d6498cfe807a6c53598e36ce29a790b8fc6b",
+            "https://github.com/tox-dev/filelock/pull/990",
+            "https://github.com/tox-dev/filelock/releases/tag/4.3.0",
+            "https://github.com/tox-dev/filelock/security/advisories/GHSA-8f2v-28m2-26xx",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-144388",
+            "https://www.cve.org/CVERecord?id=CVE-2026-144388"
+          ],
+          "PublishedDate": "2026-12-03T19:17:34.857Z",
+          "LastModifiedDate": "2026-12-04T15:47:41.367Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-144389",
+          "VendorIDs": [
+            "GHSA-6hxh-7x44-pwfg"
+          ],
+          "PkgID": "filelock@3.25.2",
+          "PkgName": "filelock",
+          "PkgIdentifier": {
+            "PURL": "pkg:pypi/filelock@3.25.2",
+            "UID": "fffa58c632fd3718",
+            "BOMRef": "pkg:pypi/filelock@3.25.2"
+          },
+          "InstalledVersion": "3.25.2",
+          "FixedVersion": "4.3.0",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-144389",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory pip",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip"
+          },
+          "Fingerprint": "sha256:cc74464a0108b61deb18778dbc1a7878a19eb06d7826d2ad26a75a99c6bc2f50",
+          "Title": "filelock: filelock: Denial of Service via opportunistic lock on stale lock markers",
+          "Description": "filelock is a platform-independent file lock for Python. Prior to 4.3.0, on Windows, a local account with read access to a stale soft-lock marker can delay recovery beyond the caller’s acquisition timeout. This affects SoftFileLock, MarkerSoftFileLock and SoftFileLease when another process holds a read-handle opportunistic lock on the stale marker. The delay is caused by a Windows opportunistic lock (oplock). This issue is fixed in version 4.3.0.",
+          "Severity": "LOW",
+          "CweIDs": [
+            "CWE-412"
+          ],
+          "VendorSeverity": {
+            "ghsa": 1,
+            "redhat": 1
+          },
+          "CVSS": {
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:L",
+              "V3Score": 2.5
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:L",
+              "V3Score": 2.5
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2026-144389",
+            "https://advisory.echohq.com/cve/CVE-2026-144389",
+            "https://github.com/advisories/GHSA-6hxh-7x44-pwfg",
+            "https://github.com/tox-dev/filelock",
+            "https://github.com/tox-dev/filelock/commit/59d46b0c2c2b8f66bd7342c304e8bbea5250df09",
+            "https://github.com/tox-dev/filelock/pull/984",
+            "https://github.com/tox-dev/filelock/releases/tag/4.3.0",
+            "https://github.com/tox-dev/filelock/security/advisories/GHSA-6hxh-7x44-pwfg",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-144389",
+            "https://www.cve.org/CVERecord?id=CVE-2026-144389"
+          ],
+          "PublishedDate": "2026-12-03T20:17:46.063Z",
+          "LastModifiedDate": "2026-12-04T15:47:41.367Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-144391",
+          "VendorIDs": [
+            "GHSA-q5j8-xrw5-8mhf"
+          ],
+          "PkgID": "filelock@3.25.2",
+          "PkgName": "filelock",
+          "PkgIdentifier": {
+            "PURL": "pkg:pypi/filelock@3.25.2",
+            "UID": "fffa58c632fd3718",
+            "BOMRef": "pkg:pypi/filelock@3.25.2"
+          },
+          "InstalledVersion": "3.25.2",
+          "FixedVersion": "4.3.0",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-144391",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory pip",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip"
+          },
+          "Fingerprint": "sha256:2ec47f266f4b4ff88103254c0a55da783c8f88c8eb078379e28445335807c0aa",
+          "Title": "filelock is a platform-independent file lock for Python. Prior to 4.3. ...",
+          "Description": "filelock is a platform-independent file lock for Python. Prior to 4.3.0, on POSIX, a new StrictSoftFileLock sentinel can inherit group or other write permission. An account with that access can change the sentinel so that a SoftFileLock client enters the protected section while the strict lock remains held. This affects applications sharing a path between strict and legacy soft locks. This issue is fixed in version 4.3.0.",
+          "Severity": "LOW",
+          "CweIDs": [
+            "CWE-732"
+          ],
+          "VendorSeverity": {
+            "ghsa": 1
+          },
+          "CVSS": {
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:L",
+              "V3Score": 3.6
+            }
+          },
+          "References": [
+            "https://advisory.echohq.com/cve/CVE-2026-144391",
+            "https://github.com/advisories/GHSA-q5j8-xrw5-8mhf",
+            "https://github.com/tox-dev/filelock",
+            "https://github.com/tox-dev/filelock/commit/d746e455b427ec3139ee36596cd226c0bf6d4484",
+            "https://github.com/tox-dev/filelock/pull/985",
+            "https://github.com/tox-dev/filelock/releases/tag/4.3.0",
+            "https://github.com/tox-dev/filelock/security/advisories/GHSA-q5j8-xrw5-8mhf",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-144391"
+          ],
+          "PublishedDate": "2026-12-03T20:17:46.233Z",
+          "LastModifiedDate": "2026-12-04T15:47:41.367Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-144392",
+          "VendorIDs": [
+            "GHSA-f37p-fqrx-f498"
+          ],
+          "PkgID": "filelock@3.25.2",
+          "PkgName": "filelock",
+          "PkgIdentifier": {
+            "PURL": "pkg:pypi/filelock@3.25.2",
+            "UID": "fffa58c632fd3718",
+            "BOMRef": "pkg:pypi/filelock@3.25.2"
+          },
+          "InstalledVersion": "3.25.2",
+          "FixedVersion": "4.3.0",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-144392",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory pip",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip"
+          },
+          "Fingerprint": "sha256:32634a4fb0d5b91bd81e84c348b08596bb0b5bc2d05496d7e5193f90ea5d9531",
+          "Title": "filelock: Read-only oplock can hold strict lock acquisition past its timeout",
+          "Description": "filelock is a platform-independent file lock for Python. Prior to 4.3.0, on Windows, a local account with read access to an idle StrictSoftFileLock sentinel can delay acquisition beyond the requested timeout. A Windows opportunistic lock (oplock) on the sentinel can keep the caller’s thread waiting inside the operating system, including during a nonblocking acquisition. This issue is fixed in version 4.3.0.",
+          "Severity": "LOW",
+          "CweIDs": [
+            "CWE-412"
+          ],
+          "VendorSeverity": {
+            "ghsa": 1
+          },
+          "CVSS": {
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L",
+              "V3Score": 3.3
+            }
+          },
+          "References": [
+            "https://github.com/tox-dev/filelock",
+            "https://github.com/tox-dev/filelock/commit/5aa061c429efcaec93df35f453a7e7c8299e0449",
+            "https://github.com/tox-dev/filelock/pull/987",
+            "https://github.com/tox-dev/filelock/releases/tag/4.3.0",
+            "https://github.com/tox-dev/filelock/security/advisories/GHSA-f37p-fqrx-f498",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-144392"
+          ],
+          "PublishedDate": "2026-12-03T20:17:46.403Z",
+          "LastModifiedDate": "2026-12-08T18:23:40.23Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-144393",
+          "VendorIDs": [
+            "GHSA-jw9g-h6rh-jp8v"
+          ],
+          "PkgID": "filelock@3.25.2",
+          "PkgName": "filelock",
+          "PkgIdentifier": {
+            "PURL": "pkg:pypi/filelock@3.25.2",
+            "UID": "fffa58c632fd3718",
+            "BOMRef": "pkg:pypi/filelock@3.25.2"
+          },
+          "InstalledVersion": "3.25.2",
+          "FixedVersion": "4.3.0",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-144393",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory pip",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip"
+          },
+          "Fingerprint": "sha256:aaf95549d0c0584ba3475199bf39b84eb280281b26d2035993c8f94b15c92184",
+          "Title": "filelock: filelock: Concurrent write lock acquisition via insecure directory permissions",
+          "Description": "filelock is a platform-independent file lock for Python. Prior to 4.3.0, on POSIX, SoftReadWriteLock can accept a protocol directory whose owner it trusts but whose permissions allow another account to write. In a shared sticky lock location, an account with control over such a directory can cause two processes to hold write locks concurrently without a compromise notification. This issue is fixed in version 4.3.0.",
+          "Severity": "LOW",
+          "CweIDs": [
+            "CWE-283"
+          ],
+          "VendorSeverity": {
+            "ghsa": 1,
+            "redhat": 1
+          },
+          "CVSS": {
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:N",
+              "V3Score": 2.5
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:N",
+              "V3Score": 2.5
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2026-144393",
+            "https://github.com/tox-dev/filelock",
+            "https://github.com/tox-dev/filelock/commit/45ad9959a4ab8b78fc701db9b4947517f54fb232",
+            "https://github.com/tox-dev/filelock/pull/988",
+            "https://github.com/tox-dev/filelock/releases/tag/4.3.0",
+            "https://github.com/tox-dev/filelock/security/advisories/GHSA-jw9g-h6rh-jp8v",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-144393",
+            "https://www.cve.org/CVERecord?id=CVE-2026-144393"
+          ],
+          "PublishedDate": "2026-12-03T20:17:46.57Z",
+          "LastModifiedDate": "2026-12-04T15:47:41.367Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-144394",
+          "VendorIDs": [
+            "GHSA-fff3-xpx8-wvvv"
+          ],
+          "PkgID": "filelock@3.25.2",
+          "PkgName": "filelock",
+          "PkgIdentifier": {
+            "PURL": "pkg:pypi/filelock@3.25.2",
+            "UID": "fffa58c632fd3718",
+            "BOMRef": "pkg:pypi/filelock@3.25.2"
+          },
+          "InstalledVersion": "3.25.2",
+          "FixedVersion": "4.3.0",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-144394",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory pip",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip"
+          },
+          "Fingerprint": "sha256:dd648cc930949b73b5a2e4a0742310b63d1c6c2d5dea25908f9acbed7e000898",
+          "Title": "filelock is a platform-independent file lock for Python. Prior to 4.3. ...",
+          "Description": "filelock is a platform-independent file lock for Python. Prior to 4.3.0, on Linux, two processes can both hold a SoftReadWriteLock write lock after its protocol directory is removed while a lock instance remains alive. This requires another account able to replace directories in the shared location and filesystem reuse of a previously trusted inode number. The overlap was confirmed on ext4, without a compromise notification. This issue is fixed in version 4.3.0.",
+          "Severity": "LOW",
+          "CweIDs": [
+            "CWE-283"
+          ],
+          "VendorSeverity": {
+            "ghsa": 1
+          },
+          "CVSS": {
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:R/S:U/C:N/I:L/A:N",
+              "V3Score": 2.2
+            }
+          },
+          "References": [
+            "https://github.com/tox-dev/filelock",
+            "https://github.com/tox-dev/filelock/commit/45ad9959a4ab8b78fc701db9b4947517f54fb232",
+            "https://github.com/tox-dev/filelock/pull/988",
+            "https://github.com/tox-dev/filelock/releases/tag/4.3.0",
+            "https://github.com/tox-dev/filelock/security/advisories/GHSA-fff3-xpx8-wvvv",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-144394"
+          ],
+          "PublishedDate": "2026-12-03T20:17:46.747Z",
+          "LastModifiedDate": "2026-12-04T15:47:41.367Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-144403",
+          "VendorIDs": [
+            "GHSA-6w8w-m5rc-xhvp"
+          ],
+          "PkgID": "filelock@3.25.2",
+          "PkgName": "filelock",
+          "PkgIdentifier": {
+            "PURL": "pkg:pypi/filelock@3.25.2",
+            "UID": "fffa58c632fd3718",
+            "BOMRef": "pkg:pypi/filelock@3.25.2"
+          },
+          "InstalledVersion": "3.25.2",
+          "FixedVersion": "4.3.0",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-144403",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory pip",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip"
+          },
+          "Fingerprint": "sha256:907d16a8e34c22435bd97d4ec5b15974dbbe7d2a34dab2d1314980bfea8cd984",
+          "Title": "filelock is a platform-independent file lock for Python. Prior to 4.3. ...",
+          "Description": "filelock is a platform-independent file lock for Python. Prior to 4.3.0, on POSIX, a StrictSoftFileLock holder and a soft-lock client using the same path could both enter their critical sections if another account owned the sentinel in a shared sticky directory. This compromises mutual exclusion during a mixed-client migration. The report established overlapping holds. This issue is fixed in version 4.3.0.",
+          "Severity": "LOW",
+          "CweIDs": [
+            "CWE-283"
+          ],
+          "VendorSeverity": {
+            "ghsa": 1
+          },
+          "CVSS": {
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:N",
+              "V3Score": 2.5
+            }
+          },
+          "References": [
+            "https://advisory.echohq.com/cve/CVE-2026-144403",
+            "https://github.com/advisories/GHSA-6w8w-m5rc-xhvp",
+            "https://github.com/tox-dev/filelock",
+            "https://github.com/tox-dev/filelock/commit/7daf40d54221471123a76a66714120facd26bcb1",
+            "https://github.com/tox-dev/filelock/pull/992",
+            "https://github.com/tox-dev/filelock/releases/tag/4.3.0",
+            "https://github.com/tox-dev/filelock/security/advisories/GHSA-6w8w-m5rc-xhvp",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-144403"
+          ],
+          "PublishedDate": "2026-12-03T20:17:47.09Z",
+          "LastModifiedDate": "2026-12-08T18:23:40.377Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-144404",
+          "VendorIDs": [
+            "GHSA-qhq2-c99f-cqjv"
+          ],
+          "PkgID": "filelock@3.25.2",
+          "PkgName": "filelock",
+          "PkgIdentifier": {
+            "PURL": "pkg:pypi/filelock@3.25.2",
+            "UID": "fffa58c632fd3718",
+            "BOMRef": "pkg:pypi/filelock@3.25.2"
+          },
+          "InstalledVersion": "3.25.2",
+          "FixedVersion": "4.3.0",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-144404",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory pip",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip"
+          },
+          "Fingerprint": "sha256:c91a598631e6da500f2adc7659a27ec2638919f93ddd1cdca9059ad1c0a12fd8",
+          "Title": "filelock is a platform-independent file lock for Python. Prior to 4.3. ...",
+          "Description": "filelock is a platform-independent file lock for Python. Prior to 4.3.0, on Windows, a process with read access to strict-lock claims can cause StrictSoftFileLock.release() to fail. A published claim can continue blocking later acquisitions after the reader closes its handle. The handle behavior was confirmed on Windows 11. This issue is fixed in version 4.3.0.",
+          "Severity": "LOW",
+          "CweIDs": [
+            "CWE-755"
+          ],
+          "VendorSeverity": {
+            "ghsa": 1
+          },
+          "CVSS": {
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L",
+              "V3Score": 3.3
+            }
+          },
+          "References": [
+            "https://github.com/tox-dev/filelock",
+            "https://github.com/tox-dev/filelock/commit/51978e4a4bf433ec6c2d21b1b95baf9547f43b91",
+            "https://github.com/tox-dev/filelock/pull/989",
+            "https://github.com/tox-dev/filelock/releases/tag/4.3.0",
+            "https://github.com/tox-dev/filelock/security/advisories/GHSA-qhq2-c99f-cqjv",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-144404"
+          ],
+          "PublishedDate": "2026-12-03T20:17:47.257Z",
+          "LastModifiedDate": "2026-12-04T15:47:41.367Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-144405",
+          "VendorIDs": [
+            "GHSA-386w-3w6q-9c53"
+          ],
+          "PkgID": "filelock@3.25.2",
+          "PkgName": "filelock",
+          "PkgIdentifier": {
+            "PURL": "pkg:pypi/filelock@3.25.2",
+            "UID": "fffa58c632fd3718",
+            "BOMRef": "pkg:pypi/filelock@3.25.2"
+          },
+          "InstalledVersion": "3.25.2",
+          "FixedVersion": "4.2.12",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-144405",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory pip",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip"
+          },
+          "Fingerprint": "sha256:2486d57096d67106f39a4ca5d003e7852d9879fae5e535418c8f3911409ffb6e",
+          "Title": "filelock is a platform-independent file lock for Python. From 3.13.2 u ...",
+          "Description": "filelock is a platform-independent file lock for Python. From 3.13.2 until 4.2.12, on Unix, FileLock locks a regular file that already exists at the lock path, including one another local account created. Under a sticky directory such as /tmp that account owns the file and may remove it while a process holds the lock. The next process to acquire the lock creates and locks a new file at the same path, so two processes hold the same exclusive lock. oss-security-shopify reported this through private vulnerability reporting as GHSA-386w-3w6q-9c53, received on 17 November 2026. The affected native Unix lock is UnixFileLock, which FileLock selects where fcntl is available. Two cooperating processes run the protected section at the same time, so whatever the application guards with the lock can be written twice or left inconsistent. The attacker gains no access to that resource and no code execution. What the overlap costs depends on the application and is not established here. This issue is fixed in version 4.2.12.",
+          "Severity": "LOW",
+          "CweIDs": [
+            "CWE-667"
+          ],
+          "VendorSeverity": {
+            "ghsa": 1
+          },
+          "CVSS": {
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:N",
+              "V3Score": 2.5
+            }
+          },
+          "References": [
+            "https://advisory.echohq.com/cve/CVE-2026-144405",
+            "https://github.com/advisories/GHSA-386w-3w6q-9c53",
+            "https://github.com/tox-dev/filelock",
+            "https://github.com/tox-dev/filelock/commit/571eb998ea65c1cdd54157c70e4c592e6ac3cd04",
+            "https://github.com/tox-dev/filelock/pull/968",
+            "https://github.com/tox-dev/filelock/releases/tag/4.2.12",
+            "https://github.com/tox-dev/filelock/security/advisories/GHSA-386w-3w6q-9c53",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-144405"
+          ],
+          "PublishedDate": "2026-12-03T20:17:47.43Z",
+          "LastModifiedDate": "2026-12-04T15:47:41.367Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-126190",
+          "VendorIDs": [
+            "GHSA-mmhr-3c5m-f64f"
+          ],
+          "PkgID": "soupsieve@2.10",
+          "PkgName": "soupsieve",
+          "PkgIdentifier": {
+            "PURL": "pkg:pypi/soupsieve@2.10",
+            "UID": "1d98dec6fa75f614",
+            "BOMRef": "pkg:pypi/soupsieve@2.10"
+          },
+          "InstalledVersion": "2.10",
+          "FixedVersion": "4.0.0",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-126190",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory pip",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip"
+          },
+          "Fingerprint": "sha256:bc18d08d9d5b3be0a50192809de3eb7cd736cf14477f6db37773fa4a48154668",
+          "Title": "soupsieve: soupsieve: Denial of Service via inefficient descendant selector matching",
+          "Description": "Soup Sieve is a CSS selector library designed to be used with Beautiful Soup 4. Prior to 4.0, Soup Sieve repeatedly walks the same ancestors while matching descendant combinators, and each additional descendant combinator raises the polynomial degree of the work on deeply nested attacker-influenced HTML or XML. Applications using selectors such as section div div through select(), select_one(), or Beautiful Soup CSS APIs against untrusted documents can have a worker occupied for seconds or minutes, while trusted-only document processing is not affected. Selectors compiled with NOCACHE continue to use the old uncached behavior. This issue is fixed in version 4.0.",
+          "Severity": "HIGH",
+          "CweIDs": [
+            "CWE-407"
+          ],
+          "VendorSeverity": {
+            "ghsa": 3,
+            "redhat": 3,
+            "ubuntu": 2
+          },
+          "CVSS": {
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 7.5
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 7.5
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2026-126190",
+            "https://github.com/facelessuser/soupsieve",
+            "https://github.com/facelessuser/soupsieve/commit/ff1a5ce7e5addc31626d7b6053511fecdb4f6320",
+            "https://github.com/facelessuser/soupsieve/pull/351",
+            "https://github.com/facelessuser/soupsieve/releases/tag/4.0",
+            "https://github.com/facelessuser/soupsieve/security/advisories/GHSA-mmhr-3c5m-f64f",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-126190",
+            "https://www.cve.org/CVERecord?id=CVE-2026-126190"
+          ],
+          "PublishedDate": "2026-11-12T17:17:32.44Z",
+          "LastModifiedDate": "2026-11-13T23:17:15.307Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-126191",
+          "VendorIDs": [
+            "GHSA-6655-6qjp-jx7x"
+          ],
+          "PkgID": "soupsieve@2.10",
+          "PkgName": "soupsieve",
+          "PkgIdentifier": {
+            "PURL": "pkg:pypi/soupsieve@2.10",
+            "UID": "1d98dec6fa75f614",
+            "BOMRef": "pkg:pypi/soupsieve@2.10"
+          },
+          "InstalledVersion": "2.10",
+          "FixedVersion": "3.0.2",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-126191",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory pip",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip"
+          },
+          "Fingerprint": "sha256:8417c0859a7b94af0d573bc1b7d8efd6f88a25afc0beb4da86eb5ec24d6c9c84",
+          "Title": "Soup Sieve is a CSS selector library designed to be used with Beautifu ...",
+          "Description": "Soup Sieve is a CSS selector library designed to be used with Beautiful Soup 4. Prior to 3.0, the CSS_ESCAPES and IDENTIFIER regular-expression subpatterns can backtrack exponentially on runs of ambiguous digit escapes in an attribute-name or tag position of an otherwise valid selector. The failure occurs during selector compilation through soupsieve.compile() or Beautiful Soup select() before SELECTOR_LIMIT is applied, so an application that accepts untrusted selector strings can have a worker stalled by a short input. This issue is fixed in version 3.0.",
+          "Severity": "HIGH",
+          "CweIDs": [
+            "CWE-1333"
+          ],
+          "VendorSeverity": {
+            "ghsa": 3,
+            "ubuntu": 2
+          },
+          "CVSS": {
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 7.5
+            }
+          },
+          "References": [
+            "https://github.com/facelessuser/soupsieve",
+            "https://github.com/facelessuser/soupsieve/commit/dbfa2854ff31a863326bd6660d4e55c6f068db9e",
+            "https://github.com/facelessuser/soupsieve/pull/300",
+            "https://github.com/facelessuser/soupsieve/releases/tag/3.0",
+            "https://github.com/facelessuser/soupsieve/security/advisories/GHSA-6655-6qjp-jx7x",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-126191",
+            "https://www.cve.org/CVERecord?id=CVE-2026-126191"
+          ],
+          "PublishedDate": "2026-11-12T17:17:32.627Z",
+          "LastModifiedDate": "2026-11-13T19:19:23.66Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-126193",
+          "VendorIDs": [
+            "GHSA-7g44-g9rc-x53w"
+          ],
+          "PkgID": "soupsieve@2.10",
+          "PkgName": "soupsieve",
+          "PkgIdentifier": {
+            "PURL": "pkg:pypi/soupsieve@2.10",
+            "UID": "1d98dec6fa75f614",
+            "BOMRef": "pkg:pypi/soupsieve@2.10"
+          },
+          "InstalledVersion": "2.10",
+          "FixedVersion": "3.0.2",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-126193",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory pip",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip"
+          },
+          "Fingerprint": "sha256:7437d4de8a4e6671ddaacded9f0d2813aab87eb0894ace90be4bc337712faf40",
+          "Title": "soupsieve: Soup Sieve: Denial of Service via deeply nested CSS pseudo-class selectors",
+          "Description": "Soup Sieve is a CSS selector library for Beautiful Soup. From 0.4 until 3.0, deeply nested CSS pseudo-class selectors can cause recursive parsing to exceed Python’s recursion limit and raise  RecursionError . Applications accepting untrusted selectors may experience failure of the affected request or task if the exception is not handled. The demonstrated behavior is recoverable and does not establish an interpreter crash or persistent service-wide denial of service. This vulnerability is fixed in version 3.0.",
+          "Severity": "MEDIUM",
+          "CweIDs": [
+            "CWE-674"
+          ],
+          "VendorSeverity": {
+            "ghsa": 2,
+            "redhat": 2
+          },
+          "CVSS": {
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L",
+              "V3Score": 5.3
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L",
+              "V3Score": 5.3
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2026-126193",
+            "https://github.com/facelessuser/soupsieve",
+            "https://github.com/facelessuser/soupsieve/commit/52de12f157a373614ad0f486d434551c5a4378ee",
+            "https://github.com/facelessuser/soupsieve/pull/306",
+            "https://github.com/facelessuser/soupsieve/releases/tag/3.0",
+            "https://github.com/facelessuser/soupsieve/security/advisories/GHSA-7g44-g9rc-x53w",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-126193",
+            "https://www.cve.org/CVERecord?id=CVE-2026-126193"
+          ],
+          "PublishedDate": "2026-11-12T17:17:32.97Z",
+          "LastModifiedDate": "2026-11-16T20:18:59.157Z"
+        }
+      ]
+    }
+  ]
+}

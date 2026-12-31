@@ -1,0 +1,466 @@
+{
+  "SchemaVersion": 2,
+  "Trivy": {
+    "Version": "0.77.0"
+  },
+  "ReportID": "01a2c7d4-6f0e-7545-b371-51ec2b940f77",
+  "CreatedAt": "2026-12-30T16:41:57.774348904Z",
+  "ArtifactName": "/workspace/data/phase2_sboms/sboms/a5chin__python-uv.cdx.json",
+  "ArtifactType": "cyclonedx",
+  "Results": [
+    {
+      "Target": "uv.lock",
+      "Class": "lang-pkgs",
+      "Type": "uv",
+      "Packages": [
+        {
+          "ID": "annotated-types@0.8.0",
+          "Name": "annotated-types",
+          "Identifier": {
+            "PURL": "pkg:pypi/annotated-types@0.8.0",
+            "UID": "5fb9c7f4637c0f56",
+            "BOMRef": "pkg:pypi/annotated-types@0.8.0"
+          },
+          "Version": "0.8.0"
+        },
+        {
+          "ID": "beartype@0.23.1",
+          "Name": "beartype",
+          "Identifier": {
+            "PURL": "pkg:pypi/beartype@0.23.1",
+            "UID": "35036f20806a1ffa",
+            "BOMRef": "pkg:pypi/beartype@0.23.1"
+          },
+          "Version": "0.23.1"
+        },
+        {
+          "ID": "certifi@2026.11.20",
+          "Name": "certifi",
+          "Identifier": {
+            "PURL": "pkg:pypi/certifi@2026.11.20",
+            "UID": "bece0d2c53d7ef98",
+            "BOMRef": "pkg:pypi/certifi@2026.11.20"
+          },
+          "Version": "2026.11.20"
+        },
+        {
+          "ID": "cffi@2.1.1",
+          "Name": "cffi",
+          "Identifier": {
+            "PURL": "pkg:pypi/cffi@2.1.1",
+            "UID": "bf8ffc55e30fb88d",
+            "BOMRef": "pkg:pypi/cffi@2.1.1"
+          },
+          "Version": "2.1.1",
+          "DependsOn": [
+            "pycparser@3.12"
+          ]
+        },
+        {
+          "ID": "charset-normalizer@3.5.3",
+          "Name": "charset-normalizer",
+          "Identifier": {
+            "PURL": "pkg:pypi/charset-normalizer@3.5.3",
+            "UID": "d8a9a94797a19314",
+            "BOMRef": "pkg:pypi/charset-normalizer@3.5.3"
+          },
+          "Version": "3.5.3"
+        },
+        {
+          "ID": "cryptography@51.0.1",
+          "Name": "cryptography",
+          "Identifier": {
+            "PURL": "pkg:pypi/cryptography@51.0.1",
+            "UID": "6a27f6763648e3fd",
+            "BOMRef": "pkg:pypi/cryptography@51.0.1"
+          },
+          "Version": "51.0.1",
+          "DependsOn": [
+            "cffi@2.1.1"
+          ]
+        },
+        {
+          "ID": "default@0.1.0",
+          "Name": "default",
+          "Identifier": {
+            "PURL": "pkg:pypi/default@0.1.0",
+            "UID": "347f496a870d3c28",
+            "BOMRef": "pkg:pypi/default@0.1.0"
+          },
+          "Version": "0.1.0",
+          "DependsOn": [
+            "beartype@0.23.1",
+            "google-cloud-logging@3.17.3",
+            "jaxtyping@0.3.11",
+            "pydantic-settings@2.16.4",
+            "pydantic@2.14.4"
+          ]
+        },
+        {
+          "ID": "google-api-core@2.46.1",
+          "Name": "google-api-core",
+          "Identifier": {
+            "PURL": "pkg:pypi/google-api-core@2.46.1",
+            "UID": "aaac4008ec23eba7",
+            "BOMRef": "pkg:pypi/google-api-core@2.46.1"
+          },
+          "Version": "2.46.1",
+          "DependsOn": [
+            "google-auth@2.63.5",
+            "googleapis-common-protos@1.76.0",
+            "grpcio-status@1.86.0",
+            "grpcio@1.86.0",
+            "opentelemetry-api@1.46.1",
+            "proto-plus@1.29.0",
+            "protobuf@7.37.0",
+            "requests@2.34.2"
+          ]
+        },
+        {
+          "ID": "google-auth@2.63.5",
+          "Name": "google-auth",
+          "Identifier": {
+            "PURL": "pkg:pypi/google-auth@2.63.5",
+            "UID": "61616011df1c6782",
+            "BOMRef": "pkg:pypi/google-auth@2.63.5"
+          },
+          "Version": "2.63.5",
+          "DependsOn": [
+            "cryptography@51.0.1",
+            "pyasn1-modules@0.4.2"
+          ]
+        },
+        {
+          "ID": "google-cloud-appengine-logging@1.11.0",
+          "Name": "google-cloud-appengine-logging",
+          "Identifier": {
+            "PURL": "pkg:pypi/google-cloud-appengine-logging@1.11.0",
+            "UID": "17822a839849c659",
+            "BOMRef": "pkg:pypi/google-cloud-appengine-logging@1.11.0"
+          },
+          "Version": "1.11.0",
+          "DependsOn": [
+            "google-api-core@2.46.1",
+            "google-auth@2.63.5",
+            "grpcio@1.86.0",
+            "proto-plus@1.29.0",
+            "protobuf@7.37.0"
+          ]
+        },
+        {
+          "ID": "google-cloud-audit-log@0.6.3",
+          "Name": "google-cloud-audit-log",
+          "Identifier": {
+            "PURL": "pkg:pypi/google-cloud-audit-log@0.6.3",
+            "UID": "6a7a8bcb4e05f5a7",
+            "BOMRef": "pkg:pypi/google-cloud-audit-log@0.6.3"
+          },
+          "Version": "0.6.3",
+          "DependsOn": [
+            "googleapis-common-protos@1.76.0",
+            "protobuf@7.37.0"
+          ]
+        },
+        {
+          "ID": "google-cloud-core@2.9.1",
+          "Name": "google-cloud-core",
+          "Identifier": {
+            "PURL": "pkg:pypi/google-cloud-core@2.9.1",
+            "UID": "d8c8659ada035ed4",
+            "BOMRef": "pkg:pypi/google-cloud-core@2.9.1"
+          },
+          "Version": "2.9.1",
+          "DependsOn": [
+            "google-api-core@2.46.1",
+            "google-auth@2.63.5"
+          ]
+        },
+        {
+          "ID": "google-cloud-logging@3.17.3",
+          "Name": "google-cloud-logging",
+          "Identifier": {
+            "PURL": "pkg:pypi/google-cloud-logging@3.17.3",
+            "UID": "644bc114b9ca2a22",
+            "BOMRef": "pkg:pypi/google-cloud-logging@3.17.3"
+          },
+          "Version": "3.17.3",
+          "DependsOn": [
+            "google-api-core@2.46.1",
+            "google-auth@2.63.5",
+            "google-cloud-appengine-logging@1.11.0",
+            "google-cloud-audit-log@0.6.3",
+            "google-cloud-core@2.9.1",
+            "grpc-google-iam-v1@0.14.6",
+            "grpcio@1.86.0",
+            "opentelemetry-api@1.46.1",
+            "proto-plus@1.29.0",
+            "protobuf@7.37.0"
+          ]
+        },
+        {
+          "ID": "googleapis-common-protos@1.76.0",
+          "Name": "googleapis-common-protos",
+          "Identifier": {
+            "PURL": "pkg:pypi/googleapis-common-protos@1.76.0",
+            "UID": "3c84b939543e3321",
+            "BOMRef": "pkg:pypi/googleapis-common-protos@1.76.0"
+          },
+          "Version": "1.76.0",
+          "DependsOn": [
+            "grpcio@1.86.0",
+            "protobuf@7.37.0"
+          ]
+        },
+        {
+          "ID": "grpc-google-iam-v1@0.14.6",
+          "Name": "grpc-google-iam-v1",
+          "Identifier": {
+            "PURL": "pkg:pypi/grpc-google-iam-v1@0.14.6",
+            "UID": "d5b18a6618637309",
+            "BOMRef": "pkg:pypi/grpc-google-iam-v1@0.14.6"
+          },
+          "Version": "0.14.6",
+          "DependsOn": [
+            "googleapis-common-protos@1.76.0",
+            "grpcio@1.86.0",
+            "protobuf@7.37.0"
+          ]
+        },
+        {
+          "ID": "grpcio@1.86.0",
+          "Name": "grpcio",
+          "Identifier": {
+            "PURL": "pkg:pypi/grpcio@1.86.0",
+            "UID": "fa6cc93e49784f15",
+            "BOMRef": "pkg:pypi/grpcio@1.86.0"
+          },
+          "Version": "1.86.0",
+          "DependsOn": [
+            "typing-extensions@4.16.0"
+          ]
+        },
+        {
+          "ID": "grpcio-status@1.86.0",
+          "Name": "grpcio-status",
+          "Identifier": {
+            "PURL": "pkg:pypi/grpcio-status@1.86.0",
+            "UID": "2ad2da4a1cdae28a",
+            "BOMRef": "pkg:pypi/grpcio-status@1.86.0"
+          },
+          "Version": "1.86.0",
+          "DependsOn": [
+            "googleapis-common-protos@1.76.0",
+            "grpcio@1.86.0",
+            "protobuf@7.37.0"
+          ]
+        },
+        {
+          "ID": "idna@3.22",
+          "Name": "idna",
+          "Identifier": {
+            "PURL": "pkg:pypi/idna@3.22",
+            "UID": "b72ba2842cf616d8",
+            "BOMRef": "pkg:pypi/idna@3.22"
+          },
+          "Version": "3.22"
+        },
+        {
+          "ID": "jaxtyping@0.3.11",
+          "Name": "jaxtyping",
+          "Identifier": {
+            "PURL": "pkg:pypi/jaxtyping@0.3.11",
+            "UID": "eed4b4cc353a41c4",
+            "BOMRef": "pkg:pypi/jaxtyping@0.3.11"
+          },
+          "Version": "0.3.11",
+          "DependsOn": [
+            "wadler-lindig@0.1.8"
+          ]
+        },
+        {
+          "ID": "opentelemetry-api@1.46.1",
+          "Name": "opentelemetry-api",
+          "Identifier": {
+            "PURL": "pkg:pypi/opentelemetry-api@1.46.1",
+            "UID": "75343111f343ca4e",
+            "BOMRef": "pkg:pypi/opentelemetry-api@1.46.1"
+          },
+          "Version": "1.46.1",
+          "DependsOn": [
+            "typing-extensions@4.16.0"
+          ]
+        },
+        {
+          "ID": "proto-plus@1.29.0",
+          "Name": "proto-plus",
+          "Identifier": {
+            "PURL": "pkg:pypi/proto-plus@1.29.0",
+            "UID": "b8752ead9364020c",
+            "BOMRef": "pkg:pypi/proto-plus@1.29.0"
+          },
+          "Version": "1.29.0",
+          "DependsOn": [
+            "protobuf@7.37.0"
+          ]
+        },
+        {
+          "ID": "protobuf@7.37.0",
+          "Name": "protobuf",
+          "Identifier": {
+            "PURL": "pkg:pypi/protobuf@7.37.0",
+            "UID": "dacd36a7c3886727",
+            "BOMRef": "pkg:pypi/protobuf@7.37.0"
+          },
+          "Version": "7.37.0"
+        },
+        {
+          "ID": "pyasn1@0.6.5",
+          "Name": "pyasn1",
+          "Identifier": {
+            "PURL": "pkg:pypi/pyasn1@0.6.5",
+            "UID": "51ed3e66bdbe0bd3",
+            "BOMRef": "pkg:pypi/pyasn1@0.6.5"
+          },
+          "Version": "0.6.5"
+        },
+        {
+          "ID": "pyasn1-modules@0.4.2",
+          "Name": "pyasn1-modules",
+          "Identifier": {
+            "PURL": "pkg:pypi/pyasn1-modules@0.4.2",
+            "UID": "955201fd54a150db",
+            "BOMRef": "pkg:pypi/pyasn1-modules@0.4.2"
+          },
+          "Version": "0.4.2",
+          "DependsOn": [
+            "pyasn1@0.6.5"
+          ]
+        },
+        {
+          "ID": "pycparser@3.12",
+          "Name": "pycparser",
+          "Identifier": {
+            "PURL": "pkg:pypi/pycparser@3.12",
+            "UID": "803227491dc5674",
+            "BOMRef": "pkg:pypi/pycparser@3.12"
+          },
+          "Version": "3.12"
+        },
+        {
+          "ID": "pydantic@2.14.4",
+          "Name": "pydantic",
+          "Identifier": {
+            "PURL": "pkg:pypi/pydantic@2.14.4",
+            "UID": "9fa75877ddc280d0",
+            "BOMRef": "pkg:pypi/pydantic@2.14.4"
+          },
+          "Version": "2.14.4",
+          "DependsOn": [
+            "annotated-types@0.8.0",
+            "pydantic-core@2.50.5",
+            "typing-extensions@4.16.0",
+            "typing-inspection@0.4.5"
+          ]
+        },
+        {
+          "ID": "pydantic-core@2.50.5",
+          "Name": "pydantic-core",
+          "Identifier": {
+            "PURL": "pkg:pypi/pydantic-core@2.50.5",
+            "UID": "393a2267d67e1458",
+            "BOMRef": "pkg:pypi/pydantic-core@2.50.5"
+          },
+          "Version": "2.50.5",
+          "DependsOn": [
+            "typing-extensions@4.16.0"
+          ]
+        },
+        {
+          "ID": "pydantic-settings@2.16.4",
+          "Name": "pydantic-settings",
+          "Identifier": {
+            "PURL": "pkg:pypi/pydantic-settings@2.16.4",
+            "UID": "3338f80c64e118e0",
+            "BOMRef": "pkg:pypi/pydantic-settings@2.16.4"
+          },
+          "Version": "2.16.4",
+          "DependsOn": [
+            "pydantic@2.14.4",
+            "python-dotenv@1.2.4",
+            "typing-extensions@4.16.0",
+            "typing-inspection@0.4.5"
+          ]
+        },
+        {
+          "ID": "python-dotenv@1.2.4",
+          "Name": "python-dotenv",
+          "Identifier": {
+            "PURL": "pkg:pypi/python-dotenv@1.2.4",
+            "UID": "d29f32c756234747",
+            "BOMRef": "pkg:pypi/python-dotenv@1.2.4"
+          },
+          "Version": "1.2.4"
+        },
+        {
+          "ID": "requests@2.34.2",
+          "Name": "requests",
+          "Identifier": {
+            "PURL": "pkg:pypi/requests@2.34.2",
+            "UID": "6589b8d43f6492ba",
+            "BOMRef": "pkg:pypi/requests@2.34.2"
+          },
+          "Version": "2.34.2",
+          "DependsOn": [
+            "certifi@2026.11.20",
+            "charset-normalizer@3.5.3",
+            "idna@3.22",
+            "urllib3@2.8.0"
+          ]
+        },
+        {
+          "ID": "typing-extensions@4.16.0",
+          "Name": "typing-extensions",
+          "Identifier": {
+            "PURL": "pkg:pypi/typing-extensions@4.16.0",
+            "UID": "723395bea24ede41",
+            "BOMRef": "pkg:pypi/typing-extensions@4.16.0"
+          },
+          "Version": "4.16.0"
+        },
+        {
+          "ID": "typing-inspection@0.4.5",
+          "Name": "typing-inspection",
+          "Identifier": {
+            "PURL": "pkg:pypi/typing-inspection@0.4.5",
+            "UID": "a2c94a009673b7e0",
+            "BOMRef": "pkg:pypi/typing-inspection@0.4.5"
+          },
+          "Version": "0.4.5",
+          "DependsOn": [
+            "typing-extensions@4.16.0"
+          ]
+        },
+        {
+          "ID": "urllib3@2.8.0",
+          "Name": "urllib3",
+          "Identifier": {
+            "PURL": "pkg:pypi/urllib3@2.8.0",
+            "UID": "a6209252f3eecf35",
+            "BOMRef": "pkg:pypi/urllib3@2.8.0"
+          },
+          "Version": "2.8.0"
+        },
+        {
+          "ID": "wadler-lindig@0.1.8",
+          "Name": "wadler-lindig",
+          "Identifier": {
+            "PURL": "pkg:pypi/wadler-lindig@0.1.8",
+            "UID": "c2a6986fbd15b378",
+            "BOMRef": "pkg:pypi/wadler-lindig@0.1.8"
+          },
+          "Version": "0.1.8"
+        }
+      ]
+    }
+  ]
+}

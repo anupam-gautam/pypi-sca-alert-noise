@@ -127,10 +127,11 @@ Follow these 10 ordered steps across 13 weeks to take your Python (PyPI) SCA ale
 - [x] **Step 1 (Week 1):** Lock scope, RQs, and read the 3 baseline methodologies
 - [x] **Step 2 (Week 2):** Curate 30–50 Python repos (`40` done) & 20–30 OSV CVEs (`25` done)
 - [x] **Step 3 (Week 3):** Set up Dockerized workspace and generate lock-file SBOMs *(40/40 populated: 28 via `trivy`, 12 `pdm.lock` via `pdm_to_cyclonedx`)*
-- [ ] **Step 4 (Week 4):** Run `OSV-Scanner` + `Trivy` baseline scans and normalize alerts to OSV *(Checkpoint 1)*
-- [ ] **Step 5 (Week 5):** Map flagged CVEs to vulnerable Python functions + Missing Metadata log
-- [ ] **Step 6 (Week 6):** Build and test MVP reachability script ($C_{\text{mod}}$ and $C_{\text{vuln\_func}}$) on 5–15 repos
-- [ ] **Step 7 (Weeks 7–8):** Scale reachability across all 40 repos with 1–4 hop depth & C/C++ flags *(Checkpoint 2)*
-- [ ] **Step 8 (Week 9):** Classify pruned alerts (dead vs. safe-API, broad vs. narrow, hop curve)
-- [ ] **Step 9 (Week 10):** Manually audit 50–100 alerts for precision/recall & failure-mode taxonomy *(Checkpoint 3)*
+- [x] **Step 4 (Week 4):** Run `OSV-Scanner` + `Trivy` baseline scans and normalize alerts to OSV *(Checkpoint 1 — 40/40 scanned, 0 errors, 1,070 Critical/High alerts, 10.7% scanner disagreement)*
+- [x] **Fast-Track Preprint Sprint (`preprint_fasttrack/`):** Completed 4-page arXiv/workshop empirical sprint in dedicated root folder `preprint_fasttrack/` *(336/336 OSV advisory metadata audit: 100% missing explicit vuln functions, 20.5% missing patch commits, 37.8% missing CVSS v3; 1,070/1,070 hop-depth BFS: 35.6% direct vs 64.4% transitive; offline Docker AST $C_{\text{mod}}$ across 31 repos / 4,078 `.py` files: 30.8% directly imported, 69.2% never directly imported, attenuation 69.0% → 12.4% → 1.6% → 0.0% across hops 1–4; see `preprint_fasttrack/fasttrack_results.md`)*
+- [ ] **Step 5 (Week 5 — Extended Study):** Map flagged CVEs to vulnerable Python functions + Missing Metadata log
+- [ ] **Step 6 (Week 6 — Extended Study):** Build and test MVP function-level reachability script ($C_{\text{vuln\_func}}$) on 5–15 repos
+- [ ] **Step 7 (Weeks 7–8 — Extended Study):** Scale $C_{\text{vuln\_func}}$ across all 40 repos with 1–4 hop depth & C/C++ flags *(Checkpoint 2)*
+- [ ] **Step 8 (Week 9 — Extended Study):** Classify pruned alerts (dead vs. safe-API, broad vs. narrow, hop curve)
+- [ ] **Step 9 (Week 10 — Extended Study):** Manually audit 50–100 alerts for precision/recall & failure-mode taxonomy *(Checkpoint 3)*
 - [ ] **Step 10 (Weeks 11–13):** Draft paper, publish GitHub replication package, submit, and email professors *(Final Milestone)*

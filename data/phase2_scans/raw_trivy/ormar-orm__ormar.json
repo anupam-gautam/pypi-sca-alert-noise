@@ -1,0 +1,505 @@
+{
+  "SchemaVersion": 2,
+  "Trivy": {
+    "Version": "0.77.0"
+  },
+  "ReportID": "01a2c7d2-a8da-7d7b-b845-ee151e296a5d",
+  "CreatedAt": "2026-12-30T16:40:01.498889059Z",
+  "ArtifactName": "/workspace/data/phase2_sboms/sboms/ormar-orm__ormar.cdx.json",
+  "ArtifactType": "cyclonedx",
+  "Results": [
+    {
+      "Target": "poetry.lock",
+      "Class": "lang-pkgs",
+      "Type": "poetry",
+      "Packages": [
+        {
+          "ID": "aiomysql@0.3.2",
+          "Name": "aiomysql",
+          "Identifier": {
+            "PURL": "pkg:pypi/aiomysql@0.3.2",
+            "UID": "c4c70e0056a5aa7e",
+            "BOMRef": "pkg:pypi/aiomysql@0.3.2"
+          },
+          "Version": "0.3.2",
+          "DependsOn": [
+            "pymysql@1.2.4"
+          ]
+        },
+        {
+          "ID": "aiopg@1.4.0",
+          "Name": "aiopg",
+          "Identifier": {
+            "PURL": "pkg:pypi/aiopg@1.4.0",
+            "UID": "10a390203368d00b",
+            "BOMRef": "pkg:pypi/aiopg@1.4.0"
+          },
+          "Version": "1.4.0",
+          "DependsOn": [
+            "async-timeout@4.0.3",
+            "psycopg2-binary@2.9.13"
+          ]
+        },
+        {
+          "ID": "aiosqlite@0.22.1",
+          "Name": "aiosqlite",
+          "Identifier": {
+            "PURL": "pkg:pypi/aiosqlite@0.22.1",
+            "UID": "55fa92b487938c7a",
+            "BOMRef": "pkg:pypi/aiosqlite@0.22.1"
+          },
+          "Version": "0.22.1"
+        },
+        {
+          "ID": "annotated-types@0.7.0",
+          "Name": "annotated-types",
+          "Identifier": {
+            "PURL": "pkg:pypi/annotated-types@0.7.0",
+            "UID": "a605a4a87cd273c5",
+            "BOMRef": "pkg:pypi/annotated-types@0.7.0"
+          },
+          "Version": "0.7.0"
+        },
+        {
+          "ID": "async-timeout@4.0.3",
+          "Name": "async-timeout",
+          "Identifier": {
+            "PURL": "pkg:pypi/async-timeout@4.0.3",
+            "UID": "3061f44d521be51e",
+            "BOMRef": "pkg:pypi/async-timeout@4.0.3"
+          },
+          "Version": "4.0.3"
+        },
+        {
+          "ID": "asyncmy@0.2.18",
+          "Name": "asyncmy",
+          "Identifier": {
+            "PURL": "pkg:pypi/asyncmy@0.2.18",
+            "UID": "ed2554a4b5c1d410",
+            "BOMRef": "pkg:pypi/asyncmy@0.2.18"
+          },
+          "Version": "0.2.18"
+        },
+        {
+          "ID": "asyncpg@0.32.0",
+          "Name": "asyncpg",
+          "Identifier": {
+            "PURL": "pkg:pypi/asyncpg@0.32.0",
+            "UID": "640da5998bdaeeda",
+            "BOMRef": "pkg:pypi/asyncpg@0.32.0"
+          },
+          "Version": "0.32.0"
+        },
+        {
+          "ID": "cffi@2.1.1",
+          "Name": "cffi",
+          "Identifier": {
+            "PURL": "pkg:pypi/cffi@2.1.1",
+            "UID": "656868a837d6dc94",
+            "BOMRef": "pkg:pypi/cffi@2.1.1"
+          },
+          "Version": "2.1.1",
+          "DependsOn": [
+            "pycparser@2.22"
+          ]
+        },
+        {
+          "ID": "cryptography@51.0.1",
+          "Name": "cryptography",
+          "Identifier": {
+            "PURL": "pkg:pypi/cryptography@51.0.1",
+            "UID": "d3cf43d25b89fe12",
+            "BOMRef": "pkg:pypi/cryptography@51.0.1"
+          },
+          "Version": "51.0.1"
+        },
+        {
+          "ID": "greenlet@3.5.6",
+          "Name": "greenlet",
+          "Identifier": {
+            "PURL": "pkg:pypi/greenlet@3.5.6",
+            "UID": "a064ba9c81d0cb06",
+            "BOMRef": "pkg:pypi/greenlet@3.5.6"
+          },
+          "Version": "3.5.6"
+        },
+        {
+          "ID": "mysqlclient@2.3.2",
+          "Name": "mysqlclient",
+          "Identifier": {
+            "PURL": "pkg:pypi/mysqlclient@2.3.2",
+            "UID": "de36397951e22cf3",
+            "BOMRef": "pkg:pypi/mysqlclient@2.3.2"
+          },
+          "Version": "2.3.2"
+        },
+        {
+          "ID": "orjson@3.13.0",
+          "Name": "orjson",
+          "Identifier": {
+            "PURL": "pkg:pypi/orjson@3.13.0",
+            "UID": "e025ef43def4475d",
+            "BOMRef": "pkg:pypi/orjson@3.13.0"
+          },
+          "Version": "3.13.0"
+        },
+        {
+          "ID": "ormar-utils@0.2.1",
+          "Name": "ormar-utils",
+          "Identifier": {
+            "PURL": "pkg:pypi/ormar-utils@0.2.1",
+            "UID": "c715c45fd2dd0821",
+            "BOMRef": "pkg:pypi/ormar-utils@0.2.1"
+          },
+          "Version": "0.2.1"
+        },
+        {
+          "ID": "psycopg2-binary@2.9.13",
+          "Name": "psycopg2-binary",
+          "Identifier": {
+            "PURL": "pkg:pypi/psycopg2-binary@2.9.13",
+            "UID": "d97611d1cdfcaefe",
+            "BOMRef": "pkg:pypi/psycopg2-binary@2.9.13"
+          },
+          "Version": "2.9.13"
+        },
+        {
+          "ID": "pycparser@2.22",
+          "Name": "pycparser",
+          "Identifier": {
+            "PURL": "pkg:pypi/pycparser@2.22",
+            "UID": "fc81df4654d152dd",
+            "BOMRef": "pkg:pypi/pycparser@2.22"
+          },
+          "Version": "2.22"
+        },
+        {
+          "ID": "pydantic@2.14.4",
+          "Name": "pydantic",
+          "Identifier": {
+            "PURL": "pkg:pypi/pydantic@2.14.4",
+            "UID": "5449efcdf2b688f0",
+            "BOMRef": "pkg:pypi/pydantic@2.14.4"
+          },
+          "Version": "2.14.4",
+          "DependsOn": [
+            "annotated-types@0.7.0",
+            "pydantic-core@2.50.5",
+            "typing-extensions@4.16.0",
+            "typing-inspection@0.4.4"
+          ]
+        },
+        {
+          "ID": "pydantic-core@2.50.5",
+          "Name": "pydantic-core",
+          "Identifier": {
+            "PURL": "pkg:pypi/pydantic-core@2.50.5",
+            "UID": "99b860e0563fdd03",
+            "BOMRef": "pkg:pypi/pydantic-core@2.50.5"
+          },
+          "Version": "2.50.5",
+          "DependsOn": [
+            "typing-extensions@4.16.0"
+          ]
+        },
+        {
+          "ID": "pymysql@1.2.4",
+          "Name": "pymysql",
+          "Identifier": {
+            "PURL": "pkg:pypi/pymysql@1.2.4",
+            "UID": "7d0f6e0935954cdc",
+            "BOMRef": "pkg:pypi/pymysql@1.2.4"
+          },
+          "Version": "1.2.4",
+          "DependsOn": [
+            "cryptography@51.0.1"
+          ]
+        },
+        {
+          "ID": "sqlalchemy@2.1.10",
+          "Name": "sqlalchemy",
+          "Identifier": {
+            "PURL": "pkg:pypi/sqlalchemy@2.1.10",
+            "UID": "cb4d940367b8c502",
+            "BOMRef": "pkg:pypi/sqlalchemy@2.1.10"
+          },
+          "Version": "2.1.10",
+          "DependsOn": [
+            "greenlet@3.5.6",
+            "typing-extensions@4.16.0"
+          ]
+        },
+        {
+          "ID": "typing-extensions@4.16.0",
+          "Name": "typing-extensions",
+          "Identifier": {
+            "PURL": "pkg:pypi/typing-extensions@4.16.0",
+            "UID": "883eea095eada7f6",
+            "BOMRef": "pkg:pypi/typing-extensions@4.16.0"
+          },
+          "Version": "4.16.0"
+        },
+        {
+          "ID": "typing-inspection@0.4.4",
+          "Name": "typing-inspection",
+          "Identifier": {
+            "PURL": "pkg:pypi/typing-inspection@0.4.4",
+            "UID": "6417a72cd2ec8c5e",
+            "BOMRef": "pkg:pypi/typing-inspection@0.4.4"
+          },
+          "Version": "0.4.4",
+          "DependsOn": [
+            "typing-extensions@4.16.0"
+          ]
+        }
+      ],
+      "Vulnerabilities": [
+        {
+          "VulnerabilityID": "CVE-2026-120506",
+          "VendorIDs": [
+            "GHSA-x24x-6cph-g679"
+          ],
+          "PkgID": "orjson@3.13.0",
+          "PkgName": "orjson",
+          "PkgIdentifier": {
+            "PURL": "pkg:pypi/orjson@3.13.0",
+            "UID": "e025ef43def4475d",
+            "BOMRef": "pkg:pypi/orjson@3.13.0"
+          },
+          "InstalledVersion": "3.13.0",
+          "Status": "affected",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-120506",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory pip",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip"
+          },
+          "Fingerprint": "sha256:a13be16b8c4d56ca6255630d872ff91abe60b74b5ee6039ba10eb08ace074e4a",
+          "Title": "orjson: orjson: Arbitrary code execution via heap buffer overflow during JSON serialization",
+          "Description": "Out-of-bounds write in the compact serializer of orjson. In affected releases through 3.11.9 the flaw is in Formatter::end_array; in versions 3.12.0 and 3.13.0 it is in CompactFormatter::array_close. Affected versions include orjson 3.10.6 through 3.13.0 on all platforms, together with certain 3.8.x wheels published on PyPI: 3.8.4 through 3.8.9 on macOS and glibc-based Linux (manylinux), 3.8.4 through 3.8.6 on musl-based Linux (musllinux), and 3.8.4 and 3.8.6 on Windows. In versions 3.10.6 through 3.13.0 the buffer-capacity checks performed before writing each closing ] are implemented as debug_assert! calls, which are compiled out in release builds and provide no protection; the affected 3.8.x wheels omit the capacity check entirely. When nested JSON arrays are serialized, they can consume the pre-reserved buffer space, causing closing brackets to be written beyond the allocated buffer boundary and producing a heap buffer overflow.",
+          "Severity": "CRITICAL",
+          "CweIDs": [
+            "CWE-122",
+            "CWE-787"
+          ],
+          "VendorSeverity": {
+            "ghsa": 4,
+            "redhat": 3
+          },
+          "CVSS": {
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+              "V3Score": 9.8
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+              "V3Score": 8.1
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2026-120506",
+            "https://advisory.echohq.com/cve/CVE-2026-120506",
+            "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson",
+            "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/",
+            "https://codeberg.org/ijl/orjson",
+            "https://github.com/advisories/GHSA-x24x-6cph-g679",
+            "https://github.com/ijl/orjson",
+            "https://github.com/ijl/orjson/blob/bd00937c5c46ab20eb5d7fe1cfc034b906c4578f/src/serialize/writer/byteswriter.rs#L300-L303",
+            "https://github.com/pypa/advisory-database/tree/main/vulns/orjson/PYSEC-2026-4406.yaml",
+            "https://kb.cert.org/vuls/id/691395",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-120506",
+            "https://osv.dev/vulnerability/CVE-2026-120506",
+            "https://pypi.org/project/orjson/",
+            "https://www.cve.org/CVERecord?id=CVE-2026-120506"
+          ],
+          "PublishedDate": "2026-12-08T18:18:51.94Z",
+          "LastModifiedDate": "2026-12-18T22:14:28.933Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-111182",
+          "VendorIDs": [
+            "GHSA-8w9h-qcf8-jg86"
+          ],
+          "PkgID": "orjson@3.13.0",
+          "PkgName": "orjson",
+          "PkgIdentifier": {
+            "PURL": "pkg:pypi/orjson@3.13.0",
+            "UID": "e025ef43def4475d",
+            "BOMRef": "pkg:pypi/orjson@3.13.0"
+          },
+          "InstalledVersion": "3.13.0",
+          "Status": "affected",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-111182",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory pip",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip"
+          },
+          "Fingerprint": "sha256:9769f15ca0bb09898025454cfbf1e12dfb05372a411a10ca032e4710e00ca567",
+          "Title": "orjson: orjson: Access control bypass via JSON key cache poisoning",
+          "Description": "Affects orjson 2.0.10 through 3.13.0. orjson.loads() caches JSON object keys by their 64-bit hashes. Releases beginning with 3.10.6 use XXH3, while earlier releases use WyHash or AHash; none of these hash functions are cryptographically secure. In all affected versions, the decoder reuses a cached key on a hash match without comparing the key strings. An attacker can supply a colliding key and thus poison the cache, causing the decoder to assign a value to the wrong field within the same document or in a later request handled by the same process. This can overwrite or hide a field used for authorization, potentially bypassing access controls even when the application first verifies a signature over the byte-level contents as in a JWT.\n\nUnfixed in upstream orjson as of 3.13.0. We are not aware of evidence of exploitation in the wild.",
+          "Severity": "HIGH",
+          "CweIDs": [
+            "CWE-328",
+            "CWE-1025"
+          ],
+          "VendorSeverity": {
+            "ghsa": 3,
+            "redhat": 3
+          },
+          "CVSS": {
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:H/A:N",
+              "V3Score": 8.2
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
+              "V3Score": 7.4
+            }
+          },
+          "References": [
+            "http://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson",
+            "http://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/",
+            "https://access.redhat.com/security/cve/CVE-2026-111182",
+            "https://advisory.echohq.com/cve/CVE-2026-111182",
+            "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson",
+            "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/",
+            "https://github.com/ijl/orjson",
+            "https://github.com/ijl/orjson/blob/8cc10c8689e862ad7c17bd22c3879127094c7cdd/src/decode.rs#L195-L216",
+            "https://github.com/ijl/orjson/blob/bd00937c5c46ab20eb5d7fe1cfc034b906c4578f/src/deserialize/pyobject.rs#L6-L36",
+            "https://github.com/pypa/advisory-database/tree/main/vulns/orjson/PYSEC-2026-4403.yaml",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-111182",
+            "https://osv.dev/vulnerability/CVE-2026-111182",
+            "https://www.cve.org/CVERecord?id=CVE-2026-111182"
+          ],
+          "PublishedDate": "2026-12-10T13:17:41.833Z",
+          "LastModifiedDate": "2026-12-18T17:58:01.08Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-111186",
+          "VendorIDs": [
+            "GHSA-gxwc-9pfr-x84p"
+          ],
+          "PkgID": "orjson@3.13.0",
+          "PkgName": "orjson",
+          "PkgIdentifier": {
+            "PURL": "pkg:pypi/orjson@3.13.0",
+            "UID": "e025ef43def4475d",
+            "BOMRef": "pkg:pypi/orjson@3.13.0"
+          },
+          "InstalledVersion": "3.13.0",
+          "Status": "affected",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-111186",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory pip",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip"
+          },
+          "Fingerprint": "sha256:c820a37f9cc843a4687f021f76c49b8a427f7833cb78386e59c7a4171ca4c274",
+          "Title": "orjson: orjson: Arbitrary code execution via heap buffer overflow during container serialization",
+          "Description": "Affects orjson 3.12.0 and 3.13.0. The default compact serializer reserves output space for a Python list or tuple before writing its elements. Encoded strings can consume the space reserved for subsequent numbers, which the serializer writes without rechecking the remaining capacity in release builds. An attacker who can cause a service to serialize a crafted list of strings followed by numbers with orjson.dumps() can trigger a heap buffer overflow. The overflow can crash the process or disclose data from an earlier request in the returned JSON. With a suitable heap layout, subsequent use of a corrupted object can also allow the attacker to execute arbitrary code.\n\nUnfixed in upstream orjson as of 3.13.0. We are not aware of evidence of exploitation in the wild.",
+          "Severity": "HIGH",
+          "CweIDs": [
+            "CWE-122"
+          ],
+          "VendorSeverity": {
+            "ghsa": 3,
+            "redhat": 3
+          },
+          "CVSS": {
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+              "V3Score": 8.4
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+              "V3Score": 8.1
+            }
+          },
+          "References": [
+            "http://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson",
+            "http://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/",
+            "https://access.redhat.com/security/cve/CVE-2026-111186",
+            "https://advisory.echohq.com/cve/CVE-2026-111186",
+            "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson",
+            "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/",
+            "https://github.com/ijl/orjson",
+            "https://github.com/ijl/orjson/blob/6737895a1a4e3e26df0569a40147893a786f9a58/src/serialize/writer/container.rs#L150-L170",
+            "https://github.com/ijl/orjson/blob/bd00937c5c46ab20eb5d7fe1cfc034b906c4578f/src/serialize/writer/num.rs#L76-L86",
+            "https://github.com/pypa/advisory-database/tree/main/vulns/orjson/PYSEC-2026-4404.yaml",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-111186",
+            "https://osv.dev/vulnerability/CVE-2026-111186",
+            "https://www.cve.org/CVERecord?id=CVE-2026-111186"
+          ],
+          "PublishedDate": "2026-12-10T13:17:41.95Z",
+          "LastModifiedDate": "2026-12-18T17:58:01.08Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-111189",
+          "VendorIDs": [
+            "GHSA-xx49-6mph-j9xm"
+          ],
+          "PkgID": "orjson@3.13.0",
+          "PkgName": "orjson",
+          "PkgIdentifier": {
+            "PURL": "pkg:pypi/orjson@3.13.0",
+            "UID": "e025ef43def4475d",
+            "BOMRef": "pkg:pypi/orjson@3.13.0"
+          },
+          "InstalledVersion": "3.13.0",
+          "Status": "affected",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-111189",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory pip",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip"
+          },
+          "Fingerprint": "sha256:6777e0202797f428d3b7e65ee76f163b6695b449b0a09ae70c2901a2d0f8b52e",
+          "Title": "orjson: orjson: Information disclosure or Denial of Service via released memory buffer read",
+          "Description": "Affects orjson 3.5.0 through 3.13.0. orjson.loads() reads the buffer address and length from a C-contiguous memoryview without checking whether the view has been released. If an application erroneously passes a released view after its backing storage has been freed, the decoder reads through a dangling pointer. This can crash the process or, if the allocator has reused the storage for another request, disclose that request’s data to the caller.\n\nUnfixed in upstream orjson as of 3.13.0. We are not aware of evidence of exploitation in the wild.",
+          "Severity": "MEDIUM",
+          "CweIDs": [
+            "CWE-416"
+          ],
+          "VendorSeverity": {
+            "ghsa": 2,
+            "redhat": 2
+          },
+          "CVSS": {
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:H",
+              "V3Score": 6.8
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:H",
+              "V3Score": 6.5
+            }
+          },
+          "References": [
+            "http://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson",
+            "http://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/",
+            "https://access.redhat.com/security/cve/CVE-2026-111189",
+            "https://advisory.echohq.com/cve/CVE-2026-111189",
+            "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson",
+            "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/",
+            "https://docs.python.org/3.12/library/stdtypes.html#memoryview.release",
+            "https://github.com/ijl/orjson",
+            "https://github.com/ijl/orjson/blob/1d9ee1c3f98c2391561595aba1a4f66e5c453e91/src/deserialize/deserializer.rs#L34-L47",
+            "https://github.com/ijl/orjson/blob/bd00937c5c46ab20eb5d7fe1cfc034b906c4578f/src/ffi/pymemoryview.rs#L73-L94",
+            "https://github.com/pypa/advisory-database/tree/main/vulns/orjson/PYSEC-2026-4405.yaml",
+            "https://github.com/python/cpython/blob/e56f86fb6cc7cf14c255d88465e9d51f6e977b4c/Objects/memoryobject.c#L1574-L1582",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-111189",
+            "https://osv.dev/vulnerability/CVE-2026-111189",
+            "https://www.cve.org/CVERecord?id=CVE-2026-111189"
+          ],
+          "PublishedDate": "2026-12-10T13:17:42.067Z",
+          "LastModifiedDate": "2026-12-18T17:58:01.08Z"
+        }
+      ]
+    }
+  ]
+}

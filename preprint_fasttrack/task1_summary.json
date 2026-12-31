@@ -1,0 +1,157 @@
+{
+  "generated_at_utc": "2026-12-31T02:05:25Z",
+  "total_unique_osv_ids": 336,
+  "total_alerts": 1070,
+  "found_in_osv_zip": 336,
+  "not_in_osv_zip": 0,
+  "canonical_record_completeness": {
+    "patch_commit_url": {
+      "present_osv_ids": 267,
+      "missing_osv_ids": 69,
+      "missing_osv_pct": 20.54,
+      "present_alerts": 917,
+      "missing_alerts": 153,
+      "missing_alerts_pct": 14.3
+    },
+    "fix_reference_any": {
+      "present_osv_ids": 6,
+      "missing_osv_ids": 330,
+      "missing_osv_pct": 98.21,
+      "present_alerts": 7,
+      "missing_alerts": 1063,
+      "missing_alerts_pct": 99.35
+    },
+    "pr_url": {
+      "present_osv_ids": 137,
+      "missing_osv_ids": 199,
+      "missing_osv_pct": 59.23,
+      "present_alerts": 382,
+      "missing_alerts": 688,
+      "missing_alerts_pct": 64.3
+    },
+    "cwe_id": {
+      "present_osv_ids": 319,
+      "missing_osv_ids": 17,
+      "missing_osv_pct": 5.06,
+      "present_alerts": 1042,
+      "missing_alerts": 28,
+      "missing_alerts_pct": 2.62
+    },
+    "cvss_v3_vector": {
+      "present_osv_ids": 209,
+      "missing_osv_ids": 127,
+      "missing_osv_pct": 37.8,
+      "present_alerts": 482,
+      "missing_alerts": 588,
+      "missing_alerts_pct": 54.95
+    },
+    "cvss_v4_vector": {
+      "present_osv_ids": 162,
+      "missing_osv_ids": 174,
+      "missing_osv_pct": 51.79,
+      "present_alerts": 675,
+      "missing_alerts": 395,
+      "missing_alerts_pct": 36.92
+    },
+    "fixed_version": {
+      "present_osv_ids": 320,
+      "missing_osv_ids": 16,
+      "missing_osv_pct": 4.76,
+      "present_alerts": 1038,
+      "missing_alerts": 32,
+      "missing_alerts_pct": 2.99
+    },
+    "explicit_vuln_function": {
+      "present_osv_ids": 0,
+      "missing_osv_ids": 336,
+      "missing_osv_pct": 100.0,
+      "present_alerts": 0,
+      "missing_alerts": 1070,
+      "missing_alerts_pct": 100.0
+    },
+    "all_four_core_fields_present": {
+      "osv_ids": 146,
+      "osv_pct": 43.45,
+      "missing_at_least_one_osv_ids": 190,
+      "missing_at_least_one_osv_pct": 56.55,
+      "alerts": 365,
+      "alerts_pct": 34.11
+    }
+  },
+  "alias_merged_completeness": {
+    "patch_commit_url": {
+      "present_osv_ids": 270,
+      "missing_osv_ids": 66,
+      "missing_osv_pct": 19.64,
+      "present_alerts": 930,
+      "missing_alerts": 140,
+      "missing_alerts_pct": 13.08
+    },
+    "cwe_id": {
+      "present_osv_ids": 319,
+      "missing_osv_ids": 17,
+      "missing_osv_pct": 5.06,
+      "present_alerts": 1042,
+      "missing_alerts": 28,
+      "missing_alerts_pct": 2.62
+    },
+    "cvss_v3_vector": {
+      "present_osv_ids": 251,
+      "missing_osv_ids": 85,
+      "missing_osv_pct": 25.3,
+      "present_alerts": 674,
+      "missing_alerts": 396,
+      "missing_alerts_pct": 37.01
+    },
+    "fixed_version": {
+      "present_osv_ids": 321,
+      "missing_osv_ids": 15,
+      "missing_osv_pct": 4.46,
+      "present_alerts": 1042,
+      "missing_alerts": 28,
+      "missing_alerts_pct": 2.62
+    }
+  },
+  "top_10_cwes": [
+    [
+      "CWE-400",
+      66
+    ],
+    [
+      "CWE-770",
+      46
+    ],
+    [
+      "CWE-407",
+      25
+    ],
+    [
+      "CWE-22",
+      18
+    ],
+    [
+      "CWE-78",
+      17
+    ],
+    [
+      "CWE-835",
+      13
+    ],
+    [
+      "CWE-94",
+      12
+    ],
+    [
+      "CWE-88",
+      12
+    ],
+    [
+      "CWE-787",
+      12
+    ],
+    [
+      "CWE-73",
+      10
+    ]
+  ]
+}

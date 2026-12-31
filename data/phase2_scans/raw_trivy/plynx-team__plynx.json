@@ -1,0 +1,272 @@
+{
+  "SchemaVersion": 2,
+  "Trivy": {
+    "Version": "0.77.0"
+  },
+  "ReportID": "01a2c7d4-9005-714e-bccd-c89d0ccc9855",
+  "CreatedAt": "2026-12-30T16:42:06.21308919Z",
+  "ArtifactName": "/workspace/data/phase2_sboms/sboms/plynx-team__plynx.cdx.json",
+  "ArtifactType": "cyclonedx",
+  "Results": [
+    {
+      "Target": "uv.lock",
+      "Class": "lang-pkgs",
+      "Type": "uv",
+      "Packages": [
+        {
+          "ID": "annotated-doc@0.0.6",
+          "Name": "annotated-doc",
+          "Identifier": {
+            "PURL": "pkg:pypi/annotated-doc@0.0.6",
+            "UID": "3d8b8cd4c02b8995",
+            "BOMRef": "pkg:pypi/annotated-doc@0.0.6"
+          },
+          "Version": "0.0.6"
+        },
+        {
+          "ID": "annotated-types@0.8.0",
+          "Name": "annotated-types",
+          "Identifier": {
+            "PURL": "pkg:pypi/annotated-types@0.8.0",
+            "UID": "5fb9c7f4637c0f56",
+            "BOMRef": "pkg:pypi/annotated-types@0.8.0"
+          },
+          "Version": "0.8.0"
+        },
+        {
+          "ID": "anyio@4.16.0",
+          "Name": "anyio",
+          "Identifier": {
+            "PURL": "pkg:pypi/anyio@4.16.0",
+            "UID": "c099273d68e24d76",
+            "BOMRef": "pkg:pypi/anyio@4.16.0"
+          },
+          "Version": "4.16.0",
+          "DependsOn": [
+            "idna@3.20",
+            "typing-extensions@4.16.0"
+          ]
+        },
+        {
+          "ID": "click@8.5.1",
+          "Name": "click",
+          "Identifier": {
+            "PURL": "pkg:pypi/click@8.5.1",
+            "UID": "879f17f29ead4f4d",
+            "BOMRef": "pkg:pypi/click@8.5.1"
+          },
+          "Version": "8.5.1"
+        },
+        {
+          "ID": "fastapi@0.163.1",
+          "Name": "fastapi",
+          "Identifier": {
+            "PURL": "pkg:pypi/fastapi@0.163.1",
+            "UID": "3b0950f9956ace16",
+            "BOMRef": "pkg:pypi/fastapi@0.163.1"
+          },
+          "Version": "0.163.1",
+          "DependsOn": [
+            "annotated-doc@0.0.6",
+            "anyio@4.16.0",
+            "opentelemetry-api@1.45.2",
+            "pydantic@2.14.3",
+            "starlette@1.10.0",
+            "typing-extensions@4.16.0",
+            "typing-inspection@0.4.5"
+          ]
+        },
+        {
+          "ID": "h11@0.16.0",
+          "Name": "h11",
+          "Identifier": {
+            "PURL": "pkg:pypi/h11@0.16.0",
+            "UID": "df39dcf5a46e68e5",
+            "BOMRef": "pkg:pypi/h11@0.16.0"
+          },
+          "Version": "0.16.0"
+        },
+        {
+          "ID": "idna@3.20",
+          "Name": "idna",
+          "Identifier": {
+            "PURL": "pkg:pypi/idna@3.20",
+            "UID": "65da2a1aad3acc5e",
+            "BOMRef": "pkg:pypi/idna@3.20"
+          },
+          "Version": "3.20"
+        },
+        {
+          "ID": "opentelemetry-api@1.45.2",
+          "Name": "opentelemetry-api",
+          "Identifier": {
+            "PURL": "pkg:pypi/opentelemetry-api@1.45.2",
+            "UID": "d0d2bd75c8ce16f1",
+            "BOMRef": "pkg:pypi/opentelemetry-api@1.45.2"
+          },
+          "Version": "1.45.2",
+          "DependsOn": [
+            "typing-extensions@4.16.0"
+          ]
+        },
+        {
+          "ID": "plynx@2.4.0",
+          "Name": "plynx",
+          "Identifier": {
+            "PURL": "pkg:pypi/plynx@2.4.0",
+            "UID": "620bba6ea95eafe6",
+            "BOMRef": "pkg:pypi/plynx@2.4.0"
+          },
+          "Version": "2.4.0",
+          "DependsOn": [
+            "click@8.5.1",
+            "fastapi@0.163.1",
+            "plynx-sdk@2.4.0",
+            "pydantic@2.14.3",
+            "python-multipart@0.0.34",
+            "ruamel-yaml@0.19.1",
+            "uvicorn@0.54.0"
+          ]
+        },
+        {
+          "ID": "plynx-sdk@2.4.0",
+          "Name": "plynx-sdk",
+          "Identifier": {
+            "PURL": "pkg:pypi/plynx-sdk@2.4.0",
+            "UID": "4df57c2c777b9f5f",
+            "BOMRef": "pkg:pypi/plynx-sdk@2.4.0"
+          },
+          "Version": "2.4.0"
+        },
+        {
+          "ID": "plynx-workspace@2.4.0",
+          "Name": "plynx-workspace",
+          "Identifier": {
+            "PURL": "pkg:pypi/plynx-workspace@2.4.0",
+            "UID": "6d09b6336632c32f",
+            "BOMRef": "pkg:pypi/plynx-workspace@2.4.0"
+          },
+          "Version": "2.4.0",
+          "DependsOn": [
+            "plynx-sdk@2.4.0",
+            "plynx@2.4.0",
+            "standard-io@2.4.0"
+          ]
+        },
+        {
+          "ID": "pydantic@2.14.3",
+          "Name": "pydantic",
+          "Identifier": {
+            "PURL": "pkg:pypi/pydantic@2.14.3",
+            "UID": "491cc5a9b4ee3b7a",
+            "BOMRef": "pkg:pypi/pydantic@2.14.3"
+          },
+          "Version": "2.14.3",
+          "DependsOn": [
+            "annotated-types@0.8.0",
+            "pydantic-core@2.50.4",
+            "typing-extensions@4.16.0",
+            "typing-inspection@0.4.5"
+          ]
+        },
+        {
+          "ID": "pydantic-core@2.50.4",
+          "Name": "pydantic-core",
+          "Identifier": {
+            "PURL": "pkg:pypi/pydantic-core@2.50.4",
+            "UID": "fd10a6d1a681b56f",
+            "BOMRef": "pkg:pypi/pydantic-core@2.50.4"
+          },
+          "Version": "2.50.4",
+          "DependsOn": [
+            "typing-extensions@4.16.0"
+          ]
+        },
+        {
+          "ID": "python-multipart@0.0.34",
+          "Name": "python-multipart",
+          "Identifier": {
+            "PURL": "pkg:pypi/python-multipart@0.0.34",
+            "UID": "17199daa36a9439d",
+            "BOMRef": "pkg:pypi/python-multipart@0.0.34"
+          },
+          "Version": "0.0.34"
+        },
+        {
+          "ID": "ruamel-yaml@0.19.1",
+          "Name": "ruamel-yaml",
+          "Identifier": {
+            "PURL": "pkg:pypi/ruamel-yaml@0.19.1",
+            "UID": "85fefbd4b684fa25",
+            "BOMRef": "pkg:pypi/ruamel-yaml@0.19.1"
+          },
+          "Version": "0.19.1"
+        },
+        {
+          "ID": "standard-io@2.4.0",
+          "Name": "standard-io",
+          "Identifier": {
+            "PURL": "pkg:pypi/standard-io@2.4.0",
+            "UID": "30f31ca2af4f53ae",
+            "BOMRef": "pkg:pypi/standard-io@2.4.0"
+          },
+          "Version": "2.4.0",
+          "DependsOn": [
+            "plynx-sdk@2.4.0"
+          ]
+        },
+        {
+          "ID": "starlette@1.10.0",
+          "Name": "starlette",
+          "Identifier": {
+            "PURL": "pkg:pypi/starlette@1.10.0",
+            "UID": "13c0d46839969035",
+            "BOMRef": "pkg:pypi/starlette@1.10.0"
+          },
+          "Version": "1.10.0",
+          "DependsOn": [
+            "anyio@4.16.0",
+            "typing-extensions@4.16.0"
+          ]
+        },
+        {
+          "ID": "typing-extensions@4.16.0",
+          "Name": "typing-extensions",
+          "Identifier": {
+            "PURL": "pkg:pypi/typing-extensions@4.16.0",
+            "UID": "723395bea24ede41",
+            "BOMRef": "pkg:pypi/typing-extensions@4.16.0"
+          },
+          "Version": "4.16.0"
+        },
+        {
+          "ID": "typing-inspection@0.4.5",
+          "Name": "typing-inspection",
+          "Identifier": {
+            "PURL": "pkg:pypi/typing-inspection@0.4.5",
+            "UID": "a2c94a009673b7e0",
+            "BOMRef": "pkg:pypi/typing-inspection@0.4.5"
+          },
+          "Version": "0.4.5",
+          "DependsOn": [
+            "typing-extensions@4.16.0"
+          ]
+        },
+        {
+          "ID": "uvicorn@0.54.0",
+          "Name": "uvicorn",
+          "Identifier": {
+            "PURL": "pkg:pypi/uvicorn@0.54.0",
+            "UID": "e83ecf9d1f86e531",
+            "BOMRef": "pkg:pypi/uvicorn@0.54.0"
+          },
+          "Version": "0.54.0",
+          "DependsOn": [
+            "click@8.5.1",
+            "h11@0.16.0"
+          ]
+        }
+      ]
+    }
+  ]
+}

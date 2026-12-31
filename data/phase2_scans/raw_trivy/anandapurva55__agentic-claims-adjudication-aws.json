@@ -1,0 +1,856 @@
+{
+  "SchemaVersion": 2,
+  "Trivy": {
+    "Version": "0.77.0"
+  },
+  "ReportID": "01a2c7d4-b8c9-7e2f-9f8b-c36e1321dfb9",
+  "CreatedAt": "2026-12-30T16:42:16.649932692Z",
+  "ArtifactName": "/workspace/data/phase2_sboms/sboms/anandapurva55__agentic-claims-adjudication-aws.cdx.json",
+  "ArtifactType": "cyclonedx",
+  "Results": [
+    {
+      "Target": "uv.lock",
+      "Class": "lang-pkgs",
+      "Type": "uv",
+      "Packages": [
+        {
+          "ID": "agentic-claims-adjudication-aws@1.0.0",
+          "Name": "agentic-claims-adjudication-aws",
+          "Identifier": {
+            "PURL": "pkg:pypi/agentic-claims-adjudication-aws@1.0.0",
+            "UID": "d9b400b341230ead",
+            "BOMRef": "pkg:pypi/agentic-claims-adjudication-aws@1.0.0"
+          },
+          "Version": "1.0.0",
+          "DependsOn": [
+            "boto3@1.44.3",
+            "fastapi@0.163.0",
+            "httpx@0.28.1",
+            "mcp@2.3.0",
+            "pydantic-settings@2.16.3",
+            "pydantic@2.14.3",
+            "pyjwt@2.15.1",
+            "pypdf@7.1.0",
+            "strands-agents@1.65.0",
+            "uvicorn@0.54.0"
+          ]
+        },
+        {
+          "ID": "annotated-doc@0.0.6",
+          "Name": "annotated-doc",
+          "Identifier": {
+            "PURL": "pkg:pypi/annotated-doc@0.0.6",
+            "UID": "3d8b8cd4c02b8995",
+            "BOMRef": "pkg:pypi/annotated-doc@0.0.6"
+          },
+          "Version": "0.0.6"
+        },
+        {
+          "ID": "annotated-types@0.8.0",
+          "Name": "annotated-types",
+          "Identifier": {
+            "PURL": "pkg:pypi/annotated-types@0.8.0",
+            "UID": "5fb9c7f4637c0f56",
+            "BOMRef": "pkg:pypi/annotated-types@0.8.0"
+          },
+          "Version": "0.8.0"
+        },
+        {
+          "ID": "anyio@4.16.0",
+          "Name": "anyio",
+          "Identifier": {
+            "PURL": "pkg:pypi/anyio@4.16.0",
+            "UID": "c099273d68e24d76",
+            "BOMRef": "pkg:pypi/anyio@4.16.0"
+          },
+          "Version": "4.16.0",
+          "DependsOn": [
+            "idna@3.20",
+            "typing-extensions@4.16.0"
+          ]
+        },
+        {
+          "ID": "attrs@26.1.0",
+          "Name": "attrs",
+          "Identifier": {
+            "PURL": "pkg:pypi/attrs@26.1.0",
+            "UID": "39d10c90cbb8e4bb",
+            "BOMRef": "pkg:pypi/attrs@26.1.0"
+          },
+          "Version": "26.1.0"
+        },
+        {
+          "ID": "boto3@1.44.3",
+          "Name": "boto3",
+          "Identifier": {
+            "PURL": "pkg:pypi/boto3@1.44.3",
+            "UID": "86603d99553ad223",
+            "BOMRef": "pkg:pypi/boto3@1.44.3"
+          },
+          "Version": "1.44.3",
+          "DependsOn": [
+            "botocore@1.44.3",
+            "jmespath@1.1.0",
+            "s3transfer@0.19.3"
+          ]
+        },
+        {
+          "ID": "botocore@1.44.3",
+          "Name": "botocore",
+          "Identifier": {
+            "PURL": "pkg:pypi/botocore@1.44.3",
+            "UID": "888a07ccc64f7214",
+            "BOMRef": "pkg:pypi/botocore@1.44.3"
+          },
+          "Version": "1.44.3",
+          "DependsOn": [
+            "jmespath@1.1.0",
+            "python-dateutil@2.9.0.post0",
+            "urllib3@2.8.0"
+          ]
+        },
+        {
+          "ID": "certifi@2026.10.23",
+          "Name": "certifi",
+          "Identifier": {
+            "PURL": "pkg:pypi/certifi@2026.10.23",
+            "UID": "143c3e985ab78594",
+            "BOMRef": "pkg:pypi/certifi@2026.10.23"
+          },
+          "Version": "2026.10.23"
+        },
+        {
+          "ID": "cffi@2.1.1",
+          "Name": "cffi",
+          "Identifier": {
+            "PURL": "pkg:pypi/cffi@2.1.1",
+            "UID": "bf8ffc55e30fb88d",
+            "BOMRef": "pkg:pypi/cffi@2.1.1"
+          },
+          "Version": "2.1.1",
+          "DependsOn": [
+            "pycparser@3.12"
+          ]
+        },
+        {
+          "ID": "click@8.5.1",
+          "Name": "click",
+          "Identifier": {
+            "PURL": "pkg:pypi/click@8.5.1",
+            "UID": "879f17f29ead4f4d",
+            "BOMRef": "pkg:pypi/click@8.5.1"
+          },
+          "Version": "8.5.1"
+        },
+        {
+          "ID": "cryptography@50.0.2",
+          "Name": "cryptography",
+          "Identifier": {
+            "PURL": "pkg:pypi/cryptography@50.0.2",
+            "UID": "f2a0196ac031eaf7",
+            "BOMRef": "pkg:pypi/cryptography@50.0.2"
+          },
+          "Version": "50.0.2",
+          "DependsOn": [
+            "cffi@2.1.1"
+          ]
+        },
+        {
+          "ID": "docstring-parser@0.18.0",
+          "Name": "docstring-parser",
+          "Identifier": {
+            "PURL": "pkg:pypi/docstring-parser@0.18.0",
+            "UID": "a144ef6a2aa6fc45",
+            "BOMRef": "pkg:pypi/docstring-parser@0.18.0"
+          },
+          "Version": "0.18.0"
+        },
+        {
+          "ID": "fastapi@0.163.0",
+          "Name": "fastapi",
+          "Identifier": {
+            "PURL": "pkg:pypi/fastapi@0.163.0",
+            "UID": "5c0bc6eb23837458",
+            "BOMRef": "pkg:pypi/fastapi@0.163.0"
+          },
+          "Version": "0.163.0",
+          "DependsOn": [
+            "annotated-doc@0.0.6",
+            "anyio@4.16.0",
+            "opentelemetry-api@1.45.2",
+            "pydantic@2.14.3",
+            "starlette@1.10.0",
+            "typing-extensions@4.16.0",
+            "typing-inspection@0.4.5"
+          ]
+        },
+        {
+          "ID": "h11@0.16.0",
+          "Name": "h11",
+          "Identifier": {
+            "PURL": "pkg:pypi/h11@0.16.0",
+            "UID": "df39dcf5a46e68e5",
+            "BOMRef": "pkg:pypi/h11@0.16.0"
+          },
+          "Version": "0.16.0"
+        },
+        {
+          "ID": "httpcore@1.0.9",
+          "Name": "httpcore",
+          "Identifier": {
+            "PURL": "pkg:pypi/httpcore@1.0.9",
+            "UID": "e66eca07a6073ee0",
+            "BOMRef": "pkg:pypi/httpcore@1.0.9"
+          },
+          "Version": "1.0.9",
+          "DependsOn": [
+            "certifi@2026.10.23",
+            "h11@0.16.0"
+          ]
+        },
+        {
+          "ID": "httpcore2@2.16.1",
+          "Name": "httpcore2",
+          "Identifier": {
+            "PURL": "pkg:pypi/httpcore2@2.16.1",
+            "UID": "1e9c0aa380d550cf",
+            "BOMRef": "pkg:pypi/httpcore2@2.16.1"
+          },
+          "Version": "2.16.1",
+          "DependsOn": [
+            "h11@0.16.0",
+            "truststore@0.10.5"
+          ]
+        },
+        {
+          "ID": "httptools@0.9.0",
+          "Name": "httptools",
+          "Identifier": {
+            "PURL": "pkg:pypi/httptools@0.9.0",
+            "UID": "30f61e29b453f60c",
+            "BOMRef": "pkg:pypi/httptools@0.9.0"
+          },
+          "Version": "0.9.0"
+        },
+        {
+          "ID": "httpx@0.28.1",
+          "Name": "httpx",
+          "Identifier": {
+            "PURL": "pkg:pypi/httpx@0.28.1",
+            "UID": "eb08c8d0c8e62941",
+            "BOMRef": "pkg:pypi/httpx@0.28.1"
+          },
+          "Version": "0.28.1",
+          "DependsOn": [
+            "anyio@4.16.0",
+            "certifi@2026.10.23",
+            "httpcore@1.0.9",
+            "idna@3.20"
+          ]
+        },
+        {
+          "ID": "httpx2@2.16.1",
+          "Name": "httpx2",
+          "Identifier": {
+            "PURL": "pkg:pypi/httpx2@2.16.1",
+            "UID": "61634d5dc7f555da",
+            "BOMRef": "pkg:pypi/httpx2@2.16.1"
+          },
+          "Version": "2.16.1",
+          "DependsOn": [
+            "anyio@4.16.0",
+            "httpcore2@2.16.1",
+            "httpx2-jsfetch@1.0",
+            "idna@3.20",
+            "truststore@0.10.5",
+            "typing-extensions@4.16.0"
+          ]
+        },
+        {
+          "ID": "httpx2-jsfetch@1.0",
+          "Name": "httpx2-jsfetch",
+          "Identifier": {
+            "PURL": "pkg:pypi/httpx2-jsfetch@1.0",
+            "UID": "3171f017e95742ed",
+            "BOMRef": "pkg:pypi/httpx2-jsfetch@1.0"
+          },
+          "Version": "1.0"
+        },
+        {
+          "ID": "idna@3.20",
+          "Name": "idna",
+          "Identifier": {
+            "PURL": "pkg:pypi/idna@3.20",
+            "UID": "65da2a1aad3acc5e",
+            "BOMRef": "pkg:pypi/idna@3.20"
+          },
+          "Version": "3.20"
+        },
+        {
+          "ID": "jmespath@1.1.0",
+          "Name": "jmespath",
+          "Identifier": {
+            "PURL": "pkg:pypi/jmespath@1.1.0",
+            "UID": "e2690d0c5219a08e",
+            "BOMRef": "pkg:pypi/jmespath@1.1.0"
+          },
+          "Version": "1.1.0"
+        },
+        {
+          "ID": "jsonschema@4.26.0",
+          "Name": "jsonschema",
+          "Identifier": {
+            "PURL": "pkg:pypi/jsonschema@4.26.0",
+            "UID": "c5d40e3f97bbcabe",
+            "BOMRef": "pkg:pypi/jsonschema@4.26.0"
+          },
+          "Version": "4.26.0",
+          "DependsOn": [
+            "attrs@26.1.0",
+            "jsonschema-specifications@2025.9.1",
+            "referencing@0.37.0",
+            "rpds-py@2026.9.1"
+          ]
+        },
+        {
+          "ID": "jsonschema-specifications@2025.9.1",
+          "Name": "jsonschema-specifications",
+          "Identifier": {
+            "PURL": "pkg:pypi/jsonschema-specifications@2025.9.1",
+            "UID": "e38762872290ab90",
+            "BOMRef": "pkg:pypi/jsonschema-specifications@2025.9.1"
+          },
+          "Version": "2025.9.1",
+          "DependsOn": [
+            "referencing@0.37.0"
+          ]
+        },
+        {
+          "ID": "mcp@2.3.0",
+          "Name": "mcp",
+          "Identifier": {
+            "PURL": "pkg:pypi/mcp@2.3.0",
+            "UID": "902e3dca6a95f5f7",
+            "BOMRef": "pkg:pypi/mcp@2.3.0"
+          },
+          "Version": "2.3.0",
+          "DependsOn": [
+            "anyio@4.16.0",
+            "httpx2@2.16.1",
+            "jsonschema@4.26.0",
+            "mcp-types@2.3.0",
+            "opentelemetry-api@1.45.2",
+            "pydantic@2.14.3",
+            "pyjwt@2.15.1",
+            "python-multipart@0.0.33",
+            "pywin32@312",
+            "sse-starlette@3.7.0",
+            "starlette@1.10.0",
+            "typing-extensions@4.16.0",
+            "typing-inspection@0.4.5",
+            "uvicorn@0.54.0"
+          ]
+        },
+        {
+          "ID": "mcp-types@2.3.0",
+          "Name": "mcp-types",
+          "Identifier": {
+            "PURL": "pkg:pypi/mcp-types@2.3.0",
+            "UID": "e107a8d140bfa136",
+            "BOMRef": "pkg:pypi/mcp-types@2.3.0"
+          },
+          "Version": "2.3.0",
+          "DependsOn": [
+            "pydantic@2.14.3",
+            "typing-extensions@4.16.0"
+          ]
+        },
+        {
+          "ID": "opentelemetry-api@1.45.2",
+          "Name": "opentelemetry-api",
+          "Identifier": {
+            "PURL": "pkg:pypi/opentelemetry-api@1.45.2",
+            "UID": "d0d2bd75c8ce16f1",
+            "BOMRef": "pkg:pypi/opentelemetry-api@1.45.2"
+          },
+          "Version": "1.45.2",
+          "DependsOn": [
+            "typing-extensions@4.16.0"
+          ]
+        },
+        {
+          "ID": "opentelemetry-instrumentation@0.66b2",
+          "Name": "opentelemetry-instrumentation",
+          "Identifier": {
+            "PURL": "pkg:pypi/opentelemetry-instrumentation@0.66b2",
+            "UID": "18bb98351412cb7d",
+            "BOMRef": "pkg:pypi/opentelemetry-instrumentation@0.66b2"
+          },
+          "Version": "0.66b2",
+          "DependsOn": [
+            "opentelemetry-api@1.45.2",
+            "opentelemetry-semantic-conventions@0.66b2",
+            "packaging@26.3",
+            "wrapt@2.5.2"
+          ]
+        },
+        {
+          "ID": "opentelemetry-instrumentation-threading@0.66b2",
+          "Name": "opentelemetry-instrumentation-threading",
+          "Identifier": {
+            "PURL": "pkg:pypi/opentelemetry-instrumentation-threading@0.66b2",
+            "UID": "58eec245b8922f0f",
+            "BOMRef": "pkg:pypi/opentelemetry-instrumentation-threading@0.66b2"
+          },
+          "Version": "0.66b2",
+          "DependsOn": [
+            "opentelemetry-api@1.45.2",
+            "opentelemetry-instrumentation@0.66b2",
+            "wrapt@2.5.2"
+          ]
+        },
+        {
+          "ID": "opentelemetry-sdk@1.45.2",
+          "Name": "opentelemetry-sdk",
+          "Identifier": {
+            "PURL": "pkg:pypi/opentelemetry-sdk@1.45.2",
+            "UID": "df958a2589da3f3f",
+            "BOMRef": "pkg:pypi/opentelemetry-sdk@1.45.2"
+          },
+          "Version": "1.45.2",
+          "DependsOn": [
+            "opentelemetry-api@1.45.2",
+            "opentelemetry-semantic-conventions@0.66b2",
+            "typing-extensions@4.16.0"
+          ]
+        },
+        {
+          "ID": "opentelemetry-semantic-conventions@0.66b2",
+          "Name": "opentelemetry-semantic-conventions",
+          "Identifier": {
+            "PURL": "pkg:pypi/opentelemetry-semantic-conventions@0.66b2",
+            "UID": "83d81f9cb219a8ee",
+            "BOMRef": "pkg:pypi/opentelemetry-semantic-conventions@0.66b2"
+          },
+          "Version": "0.66b2",
+          "DependsOn": [
+            "opentelemetry-api@1.45.2",
+            "typing-extensions@4.16.0"
+          ]
+        },
+        {
+          "ID": "packaging@26.3",
+          "Name": "packaging",
+          "Identifier": {
+            "PURL": "pkg:pypi/packaging@26.3",
+            "UID": "e8224893dcaf4408",
+            "BOMRef": "pkg:pypi/packaging@26.3"
+          },
+          "Version": "26.3"
+        },
+        {
+          "ID": "pycparser@3.12",
+          "Name": "pycparser",
+          "Identifier": {
+            "PURL": "pkg:pypi/pycparser@3.12",
+            "UID": "803227491dc5674",
+            "BOMRef": "pkg:pypi/pycparser@3.12"
+          },
+          "Version": "3.12"
+        },
+        {
+          "ID": "pydantic@2.14.3",
+          "Name": "pydantic",
+          "Identifier": {
+            "PURL": "pkg:pypi/pydantic@2.14.3",
+            "UID": "491cc5a9b4ee3b7a",
+            "BOMRef": "pkg:pypi/pydantic@2.14.3"
+          },
+          "Version": "2.14.3",
+          "DependsOn": [
+            "annotated-types@0.8.0",
+            "pydantic-core@2.50.4",
+            "typing-extensions@4.16.0",
+            "typing-inspection@0.4.5"
+          ]
+        },
+        {
+          "ID": "pydantic-core@2.50.4",
+          "Name": "pydantic-core",
+          "Identifier": {
+            "PURL": "pkg:pypi/pydantic-core@2.50.4",
+            "UID": "fd10a6d1a681b56f",
+            "BOMRef": "pkg:pypi/pydantic-core@2.50.4"
+          },
+          "Version": "2.50.4",
+          "DependsOn": [
+            "typing-extensions@4.16.0"
+          ]
+        },
+        {
+          "ID": "pydantic-settings@2.16.3",
+          "Name": "pydantic-settings",
+          "Identifier": {
+            "PURL": "pkg:pypi/pydantic-settings@2.16.3",
+            "UID": "bcc3346972692a4",
+            "BOMRef": "pkg:pypi/pydantic-settings@2.16.3"
+          },
+          "Version": "2.16.3",
+          "DependsOn": [
+            "pydantic@2.14.3",
+            "python-dotenv@1.2.4",
+            "typing-extensions@4.16.0",
+            "typing-inspection@0.4.5"
+          ]
+        },
+        {
+          "ID": "pyjwt@2.15.1",
+          "Name": "pyjwt",
+          "Identifier": {
+            "PURL": "pkg:pypi/pyjwt@2.15.1",
+            "UID": "7218532697eb6faf",
+            "BOMRef": "pkg:pypi/pyjwt@2.15.1"
+          },
+          "Version": "2.15.1",
+          "DependsOn": [
+            "cryptography@50.0.2"
+          ]
+        },
+        {
+          "ID": "pypdf@7.1.0",
+          "Name": "pypdf",
+          "Identifier": {
+            "PURL": "pkg:pypi/pypdf@7.1.0",
+            "UID": "26b4d09b66fa1d8c",
+            "BOMRef": "pkg:pypi/pypdf@7.1.0"
+          },
+          "Version": "7.1.0"
+        },
+        {
+          "ID": "python-dateutil@2.9.0.post0",
+          "Name": "python-dateutil",
+          "Identifier": {
+            "PURL": "pkg:pypi/python-dateutil@2.9.0.post0",
+            "UID": "3a580b72ada49a0b",
+            "BOMRef": "pkg:pypi/python-dateutil@2.9.0.post0"
+          },
+          "Version": "2.9.0.post0",
+          "DependsOn": [
+            "six@1.17.0"
+          ]
+        },
+        {
+          "ID": "python-dotenv@1.2.4",
+          "Name": "python-dotenv",
+          "Identifier": {
+            "PURL": "pkg:pypi/python-dotenv@1.2.4",
+            "UID": "d29f32c756234747",
+            "BOMRef": "pkg:pypi/python-dotenv@1.2.4"
+          },
+          "Version": "1.2.4"
+        },
+        {
+          "ID": "python-multipart@0.0.33",
+          "Name": "python-multipart",
+          "Identifier": {
+            "PURL": "pkg:pypi/python-multipart@0.0.33",
+            "UID": "df2815dfe5388347",
+            "BOMRef": "pkg:pypi/python-multipart@0.0.33"
+          },
+          "Version": "0.0.33"
+        },
+        {
+          "ID": "pywin32@312",
+          "Name": "pywin32",
+          "Identifier": {
+            "PURL": "pkg:pypi/pywin32@312",
+            "UID": "2e7b134360be70de",
+            "BOMRef": "pkg:pypi/pywin32@312"
+          },
+          "Version": "312"
+        },
+        {
+          "ID": "pyyaml@6.0.3",
+          "Name": "pyyaml",
+          "Identifier": {
+            "PURL": "pkg:pypi/pyyaml@6.0.3",
+            "UID": "b576bb46ececc085",
+            "BOMRef": "pkg:pypi/pyyaml@6.0.3"
+          },
+          "Version": "6.0.3"
+        },
+        {
+          "ID": "referencing@0.37.0",
+          "Name": "referencing",
+          "Identifier": {
+            "PURL": "pkg:pypi/referencing@0.37.0",
+            "UID": "d56fcc2b66f97e10",
+            "BOMRef": "pkg:pypi/referencing@0.37.0"
+          },
+          "Version": "0.37.0",
+          "DependsOn": [
+            "attrs@26.1.0",
+            "rpds-py@2026.9.1",
+            "typing-extensions@4.16.0"
+          ]
+        },
+        {
+          "ID": "rpds-py@2026.9.1",
+          "Name": "rpds-py",
+          "Identifier": {
+            "PURL": "pkg:pypi/rpds-py@2026.9.1",
+            "UID": "a25d4b7411f2ad4b",
+            "BOMRef": "pkg:pypi/rpds-py@2026.9.1"
+          },
+          "Version": "2026.9.1"
+        },
+        {
+          "ID": "s3transfer@0.19.3",
+          "Name": "s3transfer",
+          "Identifier": {
+            "PURL": "pkg:pypi/s3transfer@0.19.3",
+            "UID": "e17c12bdd5650131",
+            "BOMRef": "pkg:pypi/s3transfer@0.19.3"
+          },
+          "Version": "0.19.3",
+          "DependsOn": [
+            "botocore@1.44.3"
+          ]
+        },
+        {
+          "ID": "six@1.17.0",
+          "Name": "six",
+          "Identifier": {
+            "PURL": "pkg:pypi/six@1.17.0",
+            "UID": "677e48791e25d21",
+            "BOMRef": "pkg:pypi/six@1.17.0"
+          },
+          "Version": "1.17.0"
+        },
+        {
+          "ID": "sse-starlette@3.7.0",
+          "Name": "sse-starlette",
+          "Identifier": {
+            "PURL": "pkg:pypi/sse-starlette@3.7.0",
+            "UID": "c75039f154f82075",
+            "BOMRef": "pkg:pypi/sse-starlette@3.7.0"
+          },
+          "Version": "3.7.0",
+          "DependsOn": [
+            "anyio@4.16.0",
+            "starlette@1.10.0"
+          ]
+        },
+        {
+          "ID": "starlette@1.10.0",
+          "Name": "starlette",
+          "Identifier": {
+            "PURL": "pkg:pypi/starlette@1.10.0",
+            "UID": "13c0d46839969035",
+            "BOMRef": "pkg:pypi/starlette@1.10.0"
+          },
+          "Version": "1.10.0",
+          "DependsOn": [
+            "anyio@4.16.0",
+            "typing-extensions@4.16.0"
+          ]
+        },
+        {
+          "ID": "strands-agents@1.65.0",
+          "Name": "strands-agents",
+          "Identifier": {
+            "PURL": "pkg:pypi/strands-agents@1.65.0",
+            "UID": "9157c8ecf4018cf3",
+            "BOMRef": "pkg:pypi/strands-agents@1.65.0"
+          },
+          "Version": "1.65.0",
+          "DependsOn": [
+            "boto3@1.44.3",
+            "botocore@1.44.3",
+            "docstring-parser@0.18.0",
+            "httpx@0.28.1",
+            "jsonschema@4.26.0",
+            "mcp@2.3.0",
+            "opentelemetry-api@1.45.2",
+            "opentelemetry-instrumentation-threading@0.66b2",
+            "opentelemetry-sdk@1.45.2",
+            "pydantic@2.14.3",
+            "pyyaml@6.0.3",
+            "typing-extensions@4.16.0",
+            "watchdog@6.0.0"
+          ]
+        },
+        {
+          "ID": "truststore@0.10.5",
+          "Name": "truststore",
+          "Identifier": {
+            "PURL": "pkg:pypi/truststore@0.10.5",
+            "UID": "2a71cc02fbaba182",
+            "BOMRef": "pkg:pypi/truststore@0.10.5"
+          },
+          "Version": "0.10.5"
+        },
+        {
+          "ID": "typing-extensions@4.16.0",
+          "Name": "typing-extensions",
+          "Identifier": {
+            "PURL": "pkg:pypi/typing-extensions@4.16.0",
+            "UID": "723395bea24ede41",
+            "BOMRef": "pkg:pypi/typing-extensions@4.16.0"
+          },
+          "Version": "4.16.0"
+        },
+        {
+          "ID": "typing-inspection@0.4.5",
+          "Name": "typing-inspection",
+          "Identifier": {
+            "PURL": "pkg:pypi/typing-inspection@0.4.5",
+            "UID": "a2c94a009673b7e0",
+            "BOMRef": "pkg:pypi/typing-inspection@0.4.5"
+          },
+          "Version": "0.4.5",
+          "DependsOn": [
+            "typing-extensions@4.16.0"
+          ]
+        },
+        {
+          "ID": "urllib3@2.8.0",
+          "Name": "urllib3",
+          "Identifier": {
+            "PURL": "pkg:pypi/urllib3@2.8.0",
+            "UID": "a6209252f3eecf35",
+            "BOMRef": "pkg:pypi/urllib3@2.8.0"
+          },
+          "Version": "2.8.0"
+        },
+        {
+          "ID": "uvicorn@0.54.0",
+          "Name": "uvicorn",
+          "Identifier": {
+            "PURL": "pkg:pypi/uvicorn@0.54.0",
+            "UID": "1b3e3ecd81bab839",
+            "BOMRef": "pkg:pypi/uvicorn@0.54.0"
+          },
+          "Version": "0.54.0",
+          "DependsOn": [
+            "click@8.5.1",
+            "h11@0.16.0",
+            "httptools@0.9.0",
+            "python-dotenv@1.2.4",
+            "pyyaml@6.0.3",
+            "uvloop@0.23.0",
+            "watchfiles@1.3.0",
+            "websockets@17.4"
+          ]
+        },
+        {
+          "ID": "uvloop@0.23.0",
+          "Name": "uvloop",
+          "Identifier": {
+            "PURL": "pkg:pypi/uvloop@0.23.0",
+            "UID": "1ae239d7cd879ecd",
+            "BOMRef": "pkg:pypi/uvloop@0.23.0"
+          },
+          "Version": "0.23.0"
+        },
+        {
+          "ID": "watchdog@6.0.0",
+          "Name": "watchdog",
+          "Identifier": {
+            "PURL": "pkg:pypi/watchdog@6.0.0",
+            "UID": "1c3a360f1c434326",
+            "BOMRef": "pkg:pypi/watchdog@6.0.0"
+          },
+          "Version": "6.0.0"
+        },
+        {
+          "ID": "watchfiles@1.3.0",
+          "Name": "watchfiles",
+          "Identifier": {
+            "PURL": "pkg:pypi/watchfiles@1.3.0",
+            "UID": "61f31ae64025cd55",
+            "BOMRef": "pkg:pypi/watchfiles@1.3.0"
+          },
+          "Version": "1.3.0",
+          "DependsOn": [
+            "anyio@4.16.0"
+          ]
+        },
+        {
+          "ID": "websockets@17.4",
+          "Name": "websockets",
+          "Identifier": {
+            "PURL": "pkg:pypi/websockets@17.4",
+            "UID": "f28fdec35392b522",
+            "BOMRef": "pkg:pypi/websockets@17.4"
+          },
+          "Version": "17.4"
+        },
+        {
+          "ID": "wrapt@2.5.2",
+          "Name": "wrapt",
+          "Identifier": {
+            "PURL": "pkg:pypi/wrapt@2.5.2",
+            "UID": "a4b758cb392cd33b",
+            "BOMRef": "pkg:pypi/wrapt@2.5.2"
+          },
+          "Version": "2.5.2"
+        }
+      ],
+      "Vulnerabilities": [
+        {
+          "VulnerabilityID": "CVE-2026-150312",
+          "VendorIDs": [
+            "GHSA-vxwm-8m4v-3m2w"
+          ],
+          "PkgID": "pypdf@7.1.0",
+          "PkgName": "pypdf",
+          "PkgIdentifier": {
+            "PURL": "pkg:pypi/pypdf@7.1.0",
+            "UID": "26b4d09b66fa1d8c",
+            "BOMRef": "pkg:pypi/pypdf@7.1.0"
+          },
+          "InstalledVersion": "7.1.0",
+          "FixedVersion": "7.2.0",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-150312",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory pip",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip"
+          },
+          "Fingerprint": "sha256:bb027e329a5899944d6f5636b908d98c2f35cbcd999dca8fe97be1cf8d0ca3c5",
+          "Title": "pypdf before 7.2.0 contains an uncontrolled resource consumption vulne ...",
+          "Description": "pypdf before 7.2.0 contains an uncontrolled resource consumption vulnerability that allows attackers to cause large memory usage through crafted CMap entries in PDF files. Attackers can supply a PDF with oversized cmap entries that are split before being rejected, exhausting memory and causing denial of service.",
+          "Severity": "HIGH",
+          "CweIDs": [
+            "CWE-770"
+          ],
+          "VendorSeverity": {
+            "ghsa": 3
+          },
+          "CVSS": {
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V40Vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+              "V3Score": 7.5,
+              "V40Score": 8.7
+            }
+          },
+          "References": [
+            "https://github.com/py-pdf/pypdf",
+            "https://github.com/py-pdf/pypdf/commit/9cf6e8bdde4cbbde3f62730c993c6664dae13519",
+            "https://github.com/py-pdf/pypdf/pull/4531",
+            "https://github.com/py-pdf/pypdf/releases/tag/7.2.0",
+            "https://github.com/py-pdf/pypdf/security/advisories/GHSA-vxwm-8m4v-3m2w",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-150312",
+            "https://www.vulncheck.com/advisories/pypdf-before-7.2.0-excessive-memory-usage-via-cmap-parsing"
+          ],
+          "PublishedDate": "2026-12-11T20:18:20.56Z",
+          "LastModifiedDate": "2026-12-16T03:17:53.023Z"
+        }
+      ]
+    }
+  ]
+}

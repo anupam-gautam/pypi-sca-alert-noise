@@ -1,0 +1,156 @@
+{
+  "SchemaVersion": 2,
+  "Trivy": {
+    "Version": "0.77.0"
+  },
+  "ReportID": "01a2c7d3-da38-7037-b01c-6b06bd820b48",
+  "CreatedAt": "2026-12-30T16:41:19.672017319Z",
+  "ArtifactName": "/workspace/data/phase2_sboms/sboms/Kludex__uvicorn.cdx.json",
+  "ArtifactType": "cyclonedx",
+  "Results": [
+    {
+      "Target": "Python",
+      "Class": "lang-pkgs",
+      "Type": "python-pkg",
+      "Packages": [
+        {
+          "ID": "anyio@4.14.2",
+          "Name": "anyio",
+          "Identifier": {
+            "PURL": "pkg:pypi/anyio@4.14.2",
+            "UID": "8e26396d2840fcb0",
+            "BOMRef": "pkg:pypi/anyio@4.14.2"
+          },
+          "Version": "4.14.2",
+          "DependsOn": [
+            "idna@3.18",
+            "typing-extensions@4.15.0"
+          ]
+        },
+        {
+          "ID": "click@8.5.0",
+          "Name": "click",
+          "Identifier": {
+            "PURL": "pkg:pypi/click@8.5.0",
+            "UID": "33b8cdad83dec974",
+            "BOMRef": "pkg:pypi/click@8.5.0"
+          },
+          "Version": "8.5.0"
+        },
+        {
+          "ID": "h11@0.16.0",
+          "Name": "h11",
+          "Identifier": {
+            "PURL": "pkg:pypi/h11@0.16.0",
+            "UID": "1af0fb51fdb3f546",
+            "BOMRef": "pkg:pypi/h11@0.16.0"
+          },
+          "Version": "0.16.0"
+        },
+        {
+          "ID": "httptools@0.8.0",
+          "Name": "httptools",
+          "Identifier": {
+            "PURL": "pkg:pypi/httptools@0.8.0",
+            "UID": "bc312d8c6469e335",
+            "BOMRef": "pkg:pypi/httptools@0.8.0"
+          },
+          "Version": "0.8.0"
+        },
+        {
+          "ID": "idna@3.18",
+          "Name": "idna",
+          "Identifier": {
+            "PURL": "pkg:pypi/idna@3.18",
+            "UID": "e89b453ee682b2f1",
+            "BOMRef": "pkg:pypi/idna@3.18"
+          },
+          "Version": "3.18"
+        },
+        {
+          "ID": "python-dotenv@1.2.4",
+          "Name": "python-dotenv",
+          "Identifier": {
+            "PURL": "pkg:pypi/python-dotenv@1.2.4",
+            "UID": "be113bc59c6e3ec0",
+            "BOMRef": "pkg:pypi/python-dotenv@1.2.4"
+          },
+          "Version": "1.2.4"
+        },
+        {
+          "ID": "pyyaml@6.0.3",
+          "Name": "pyyaml",
+          "Identifier": {
+            "PURL": "pkg:pypi/pyyaml@6.0.3",
+            "UID": "62c1b17cce42a6e6",
+            "BOMRef": "pkg:pypi/pyyaml@6.0.3"
+          },
+          "Version": "6.0.3"
+        },
+        {
+          "ID": "typing-extensions@4.15.0",
+          "Name": "typing-extensions",
+          "Identifier": {
+            "PURL": "pkg:pypi/typing-extensions@4.15.0",
+            "UID": "49f59a9c356ab769",
+            "BOMRef": "pkg:pypi/typing-extensions@4.15.0"
+          },
+          "Version": "4.15.0"
+        },
+        {
+          "ID": "uvicorn",
+          "Name": "uvicorn",
+          "Identifier": {
+            "PURL": "pkg:pypi/uvicorn",
+            "UID": "71d91dca393f11a0",
+            "BOMRef": "pkg:pypi/uvicorn"
+          },
+          "DependsOn": [
+            "click@8.5.0",
+            "h11@0.16.0",
+            "httptools@0.8.0",
+            "python-dotenv@1.2.4",
+            "pyyaml@6.0.3",
+            "uvicorn",
+            "uvloop@0.23.0",
+            "watchfiles@1.3.0",
+            "websockets@17.3"
+          ]
+        },
+        {
+          "ID": "uvloop@0.23.0",
+          "Name": "uvloop",
+          "Identifier": {
+            "PURL": "pkg:pypi/uvloop@0.23.0",
+            "UID": "50eaaa0cb8aae59e",
+            "BOMRef": "pkg:pypi/uvloop@0.23.0"
+          },
+          "Version": "0.23.0"
+        },
+        {
+          "ID": "watchfiles@1.3.0",
+          "Name": "watchfiles",
+          "Identifier": {
+            "PURL": "pkg:pypi/watchfiles@1.3.0",
+            "UID": "d5a928bb704bd7e",
+            "BOMRef": "pkg:pypi/watchfiles@1.3.0"
+          },
+          "Version": "1.3.0",
+          "DependsOn": [
+            "anyio@4.14.2"
+          ]
+        },
+        {
+          "ID": "websockets@17.3",
+          "Name": "websockets",
+          "Identifier": {
+            "PURL": "pkg:pypi/websockets@17.3",
+            "UID": "9ffd0f07a5c1c8ad",
+            "BOMRef": "pkg:pypi/websockets@17.3"
+          },
+          "Version": "17.3"
+        }
+      ]
+    }
+  ]
+}

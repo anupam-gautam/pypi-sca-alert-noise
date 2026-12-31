@@ -1,0 +1,19 @@
+{
+  "scanned_at_utc": "2026-12-30T16:42:25Z",
+  "repos_scanned": 40,
+  "repos_with_critical_high_alerts": 31,
+  "total_normalized_alerts": 1070,
+  "unique_canonical_osv_ids": 336,
+  "unique_packages_flagged": 55,
+  "severity_distribution": {
+    "CRITICAL": 104,
+    "HIGH": 966
+  },
+  "agreement_distribution": {
+    "both": 956,
+    "osv_only": 32,
+    "trivy_only": 82
+  },
+  "disagreement_rate_percent": 10.65,
+  "scan_errors": []
+}

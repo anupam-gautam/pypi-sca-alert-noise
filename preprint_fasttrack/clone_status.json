@@ -1,0 +1,157 @@
+[
+  {
+    "repo": "CJackHwang/AIstudioProxyAPI",
+    "status": "cloned",
+    "commit_sha": "044c3db48e956097d4c509c87ebf0ecadb4e79e2"
+  },
+  {
+    "repo": "DavidVujic/python-polylith",
+    "status": "cloned",
+    "commit_sha": "ef84798b5108c656b6d9b07276f3d7358c5bbe05"
+  },
+  {
+    "repo": "EnhancedJax/Bagels",
+    "status": "cloned",
+    "commit_sha": "e8fe086a0a18bc31b9fa106516ba2177e60c78d7"
+  },
+  {
+    "repo": "HornCopper/Inkar-Suki",
+    "status": "cloned",
+    "commit_sha": "03995b9088d7c80641d732b1c9a5e58da44df79d"
+  },
+  {
+    "repo": "KimigaiiWuyi/Bangumi_Auto_Rename",
+    "status": "cloned",
+    "commit_sha": "b91e3897972e2f8b0eec2b2c2350c1b47d903e2f"
+  },
+  {
+    "repo": "LlmKira/fast-langdetect",
+    "status": "cloned",
+    "commit_sha": "939f2a7f202b7bf8e36216f8d8a4975ee9ee35f9"
+  },
+  {
+    "repo": "Role1776/netmon",
+    "status": "cloned",
+    "commit_sha": "8b103de505c82a0860d5b6766d21820b08f7e2f1"
+  },
+  {
+    "repo": "abersheeran/kui",
+    "status": "cloned",
+    "commit_sha": "329bb28bf8176be34d88641802c3258c31e28159"
+  },
+  {
+    "repo": "amisadmin/fastapi-amis-admin",
+    "status": "cloned",
+    "commit_sha": "028359b092f4ef6cc7aa0a44725c8fe4493e4f21"
+  },
+  {
+    "repo": "anandapurva55/agentic-claims-adjudication-aws",
+    "status": "cloned",
+    "commit_sha": "8a82e1d952e5d053d30a084cdd20bf92a3bf8f72"
+  },
+  {
+    "repo": "askui/python-sdk",
+    "status": "cloned",
+    "commit_sha": "f5740b4bbb39c6ca225837eb0dc8604516830daa"
+  },
+  {
+    "repo": "cjolowicz/nox-poetry",
+    "status": "cloned",
+    "commit_sha": "1de61fedf266a9f78a24fd1530cb195a7c5e0f93"
+  },
+  {
+    "repo": "djangostarter/web",
+    "status": "cloned",
+    "commit_sha": "2cce2f972b9a794e4830e29d1320f7e470246080"
+  },
+  {
+    "repo": "dranjan/python-plyfile",
+    "status": "cloned",
+    "commit_sha": "9191fccd3a83fcac1f1154b8cb8c756f36897144"
+  },
+  {
+    "repo": "drmingler/docling-api",
+    "status": "cloned",
+    "commit_sha": "6ba1ce740ec84a2338c99e5df9463a65616a45e2"
+  },
+  {
+    "repo": "fedejaure/cookiecutter-modern-pypackage",
+    "status": "cloned",
+    "commit_sha": "d4e1d7bb0c5374beaf38314f7471f44ae81bf48d"
+  },
+  {
+    "repo": "fit-project/fit",
+    "status": "cloned",
+    "commit_sha": "25f5ad9ae6a204faca5e4adae7e500c2b91ff3b2"
+  },
+  {
+    "repo": "fmind/mlops-python-package",
+    "status": "cloned",
+    "commit_sha": "3b298ab854200228bdc2e4ab9208ce5a36e60d5a"
+  },
+  {
+    "repo": "frostming/python-cfonts",
+    "status": "cloned",
+    "commit_sha": "ea07cd237d08a622ceb68f77595ce56182338db5"
+  },
+  {
+    "repo": "jacebrowning/template-python",
+    "status": "cloned",
+    "commit_sha": "258a8c205d7857311d25a43e5b34f28e519f5718"
+  },
+  {
+    "repo": "koldakov/futuramaapi",
+    "status": "cloned",
+    "commit_sha": "44a276e1603bdac2e9ec3e7f9ab0f19ca5a33ffa"
+  },
+  {
+    "repo": "laurentS/slowapi",
+    "status": "cloned",
+    "commit_sha": "d3442b2e1425a9db535732a0a06248470c7f9fd5"
+  },
+  {
+    "repo": "max-pfeiffer/uvicorn-poetry",
+    "status": "cloned",
+    "commit_sha": "827fea742b83baf65d85aa1bb4e9a7e74f1abea8"
+  },
+  {
+    "repo": "mousabaker/poetry-plugin-up",
+    "status": "cloned",
+    "commit_sha": "3abff477d31627bdf9d05100484455786920f7ab"
+  },
+  {
+    "repo": "mtkennerly/poetry-dynamic-versioning",
+    "status": "cloned",
+    "commit_sha": "13894c90f5b08f7c3c8b2d5bb02d11a29502bd1b"
+  },
+  {
+    "repo": "nat-n/poethepoet",
+    "status": "cloned",
+    "commit_sha": "b8e96a9c244b6dd1d8b8b46f36957f4420cfa7fd"
+  },
+  {
+    "repo": "ormar-orm/ormar",
+    "status": "cloned",
+    "commit_sha": "ae1f0c8598b98474c003ab6735f409a1723cbff8"
+  },
+  {
+    "repo": "osprey-oss/cookiecutter-uv",
+    "status": "cloned",
+    "commit_sha": "0a28c18c95ebb38633166a91ff2ac485f7cb6583"
+  },
+  {
+    "repo": "pdm-project/pdm",
+    "status": "cloned",
+    "commit_sha": "e85bed59a14ae442fd16c6ab17f71ab078df79c6"
+  },
+  {
+    "repo": "unshackle-dl/unshackle",
+    "status": "cloned",
+    "commit_sha": "5a39120332d53f327a1abe48a4ea19d9e7a364f4"
+  },
+  {
+    "repo": "yihong0618/gitblog",
+    "status": "checkout_failed",
+    "error": "error: invalid path 'BACKUP/253_feat:.store.backup.in.another.branch.md'"
+  }
+]

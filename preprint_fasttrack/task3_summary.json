@@ -1,0 +1,470 @@
+{
+  "generated_at_utc": "2026-12-31T02:13:16Z",
+  "repos_scanned": 31,
+  "repos_present": 31,
+  "total_py_files_scanned": 4078,
+  "total_py_syntax_errors": 12,
+  "total_alerts": 1070,
+  "cmod_overall_counts": {
+    "not_imported": 740,
+    "imported": 330
+  },
+  "cmod_overall_pct": {
+    "not_imported": 69.16,
+    "imported": 30.84
+  },
+  "cmod_prod_vs_test_counts": {
+    "not_imported": 740,
+    "imported_in_prod": 265,
+    "imported_in_tests_only": 65
+  },
+  "cmod_prod_vs_test_pct": {
+    "not_imported": 69.16,
+    "imported_in_prod": 24.77,
+    "imported_in_tests_only": 6.07
+  },
+  "attenuation_category_counts": {
+    "transitive_only_not_imported": 622,
+    "imported_direct": 263,
+    "dead_direct_dependency": 118,
+    "imported_transitive": 67
+  },
+  "attenuation_category_pct": {
+    "transitive_only_not_imported": 58.13,
+    "imported_direct": 24.58,
+    "dead_direct_dependency": 11.03,
+    "imported_transitive": 6.26
+  },
+  "cmod_by_hop_bucket": {
+    "1": {
+      "total_alerts": 381,
+      "imported": 263,
+      "not_imported": 118,
+      "imported_pct": 69.03,
+      "pruned_pct": 30.97
+    },
+    "2": {
+      "total_alerts": 526,
+      "imported": 65,
+      "not_imported": 461,
+      "imported_pct": 12.36,
+      "pruned_pct": 87.64
+    },
+    "3": {
+      "total_alerts": 129,
+      "imported": 2,
+      "not_imported": 127,
+      "imported_pct": 1.55,
+      "pruned_pct": 98.45
+    },
+    "4": {
+      "total_alerts": 34,
+      "imported": 0,
+      "not_imported": 34,
+      "imported_pct": 0.0,
+      "pruned_pct": 100.0
+    }
+  },
+  "cmod_by_severity": {
+    "CRITICAL": {
+      "total": 104,
+      "imported": 36,
+      "not_imported": 68,
+      "imported_pct": 34.62
+    },
+    "HIGH": {
+      "total": 966,
+      "imported": 294,
+      "not_imported": 672,
+      "imported_pct": 30.43
+    }
+  },
+  "top_15_packages_by_alerts": [
+    {
+      "package": "pillow",
+      "total_alerts": 277,
+      "imported": 200,
+      "not_imported": 77,
+      "imported_pct": 72.2
+    },
+    {
+      "package": "aiohttp",
+      "total_alerts": 123,
+      "imported": 31,
+      "not_imported": 92,
+      "imported_pct": 25.2
+    },
+    {
+      "package": "virtualenv",
+      "total_alerts": 105,
+      "imported": 15,
+      "not_imported": 90,
+      "imported_pct": 14.29
+    },
+    {
+      "package": "urllib3",
+      "total_alerts": 97,
+      "imported": 5,
+      "not_imported": 92,
+      "imported_pct": 5.15
+    },
+    {
+      "package": "cryptography",
+      "total_alerts": 37,
+      "imported": 11,
+      "not_imported": 26,
+      "imported_pct": 29.73
+    },
+    {
+      "package": "certifi",
+      "total_alerts": 33,
+      "imported": 0,
+      "not_imported": 33,
+      "imported_pct": 0.0
+    },
+    {
+      "package": "gitpython",
+      "total_alerts": 29,
+      "imported": 0,
+      "not_imported": 29,
+      "imported_pct": 0.0
+    },
+    {
+      "package": "pypdf",
+      "total_alerts": 29,
+      "imported": 1,
+      "not_imported": 28,
+      "imported_pct": 3.45
+    },
+    {
+      "package": "pyjwt",
+      "total_alerts": 28,
+      "imported": 7,
+      "not_imported": 21,
+      "imported_pct": 25.0
+    },
+    {
+      "package": "transformers",
+      "total_alerts": 28,
+      "imported": 0,
+      "not_imported": 28,
+      "imported_pct": 0.0
+    },
+    {
+      "package": "jinja2",
+      "total_alerts": 27,
+      "imported": 6,
+      "not_imported": 21,
+      "imported_pct": 22.22
+    },
+    {
+      "package": "pyasn1",
+      "total_alerts": 24,
+      "imported": 0,
+      "not_imported": 24,
+      "imported_pct": 0.0
+    },
+    {
+      "package": "tornado",
+      "total_alerts": 19,
+      "imported": 0,
+      "not_imported": 19,
+      "imported_pct": 0.0
+    },
+    {
+      "package": "soupsieve",
+      "total_alerts": 16,
+      "imported": 0,
+      "not_imported": 16,
+      "imported_pct": 0.0
+    },
+    {
+      "package": "starlette",
+      "total_alerts": 15,
+      "imported": 6,
+      "not_imported": 9,
+      "imported_pct": 40.0
+    }
+  ],
+  "repo_scan_stats": [
+    {
+      "repo_full_name": "CJackHwang/AIstudioProxyAPI",
+      "exists": true,
+      "py_files_total": 293,
+      "py_files_prod": 139,
+      "py_files_test": 154,
+      "syntax_errors": 0,
+      "unique_import_paths": 915
+    },
+    {
+      "repo_full_name": "DavidVujic/python-polylith",
+      "exists": true,
+      "py_files_total": 180,
+      "py_files_prod": 132,
+      "py_files_test": 48,
+      "syntax_errors": 0,
+      "unique_import_paths": 394
+    },
+    {
+      "repo_full_name": "EnhancedJax/Bagels",
+      "exists": true,
+      "py_files_total": 82,
+      "py_files_prod": 75,
+      "py_files_test": 7,
+      "syntax_errors": 0,
+      "unique_import_paths": 447
+    },
+    {
+      "repo_full_name": "HornCopper/Inkar-Suki",
+      "exists": true,
+      "py_files_total": 308,
+      "py_files_prod": 308,
+      "py_files_test": 0,
+      "syntax_errors": 3,
+      "unique_import_paths": 589
+    },
+    {
+      "repo_full_name": "KimigaiiWuyi/Bangumi_Auto_Rename",
+      "exists": true,
+      "py_files_total": 36,
+      "py_files_prod": 34,
+      "py_files_test": 2,
+      "syntax_errors": 0,
+      "unique_import_paths": 93
+    },
+    {
+      "repo_full_name": "LlmKira/fast-langdetect",
+      "exists": true,
+      "py_files_total": 14,
+      "py_files_prod": 6,
+      "py_files_test": 8,
+      "syntax_errors": 0,
+      "unique_import_paths": 47
+    },
+    {
+      "repo_full_name": "Role1776/netmon",
+      "exists": true,
+      "py_files_total": 20,
+      "py_files_prod": 11,
+      "py_files_test": 9,
+      "syntax_errors": 0,
+      "unique_import_paths": 69
+    },
+    {
+      "repo_full_name": "abersheeran/kui",
+      "exists": true,
+      "py_files_total": 113,
+      "py_files_prod": 67,
+      "py_files_test": 46,
+      "syntax_errors": 0,
+      "unique_import_paths": 269
+    },
+    {
+      "repo_full_name": "amisadmin/fastapi-amis-admin",
+      "exists": true,
+      "py_files_total": 75,
+      "py_files_prod": 39,
+      "py_files_test": 36,
+      "syntax_errors": 0,
+      "unique_import_paths": 426
+    },
+    {
+      "repo_full_name": "anandapurva55/agentic-claims-adjudication-aws",
+      "exists": true,
+      "py_files_total": 111,
+      "py_files_prod": 80,
+      "py_files_test": 31,
+      "syntax_errors": 0,
+      "unique_import_paths": 358
+    },
+    {
+      "repo_full_name": "askui/python-sdk",
+      "exists": true,
+      "py_files_total": 344,
+      "py_files_prod": 224,
+      "py_files_test": 120,
+      "syntax_errors": 0,
+      "unique_import_paths": 880
+    },
+    {
+      "repo_full_name": "cjolowicz/nox-poetry",
+      "exists": true,
+      "py_files_total": 23,
+      "py_files_prod": 5,
+      "py_files_test": 18,
+      "syntax_errors": 0,
+      "unique_import_paths": 66
+    },
+    {
+      "repo_full_name": "djangostarter/web",
+      "exists": true,
+      "py_files_total": 268,
+      "py_files_prod": 243,
+      "py_files_test": 25,
+      "syntax_errors": 0,
+      "unique_import_paths": 352
+    },
+    {
+      "repo_full_name": "dranjan/python-plyfile",
+      "exists": true,
+      "py_files_total": 3,
+      "py_files_prod": 2,
+      "py_files_test": 1,
+      "syntax_errors": 0,
+      "unique_import_paths": 21
+    },
+    {
+      "repo_full_name": "drmingler/docling-api",
+      "exists": true,
+      "py_files_total": 15,
+      "py_files_prod": 10,
+      "py_files_test": 5,
+      "syntax_errors": 0,
+      "unique_import_paths": 89
+    },
+    {
+      "repo_full_name": "fedejaure/cookiecutter-modern-pypackage",
+      "exists": true,
+      "py_files_total": 15,
+      "py_files_prod": 11,
+      "py_files_test": 4,
+      "syntax_errors": 4,
+      "unique_import_paths": 35
+    },
+    {
+      "repo_full_name": "fit-project/fit",
+      "exists": true,
+      "py_files_total": 237,
+      "py_files_prod": 221,
+      "py_files_test": 16,
+      "syntax_errors": 0,
+      "unique_import_paths": 472
+    },
+    {
+      "repo_full_name": "fmind/mlops-python-package",
+      "exists": true,
+      "py_files_total": 47,
+      "py_files_prod": 27,
+      "py_files_test": 20,
+      "syntax_errors": 0,
+      "unique_import_paths": 96
+    },
+    {
+      "repo_full_name": "frostming/python-cfonts",
+      "exists": true,
+      "py_files_total": 15,
+      "py_files_prod": 7,
+      "py_files_test": 8,
+      "syntax_errors": 0,
+      "unique_import_paths": 45
+    },
+    {
+      "repo_full_name": "jacebrowning/template-python",
+      "exists": true,
+      "py_files_total": 15,
+      "py_files_prod": 9,
+      "py_files_test": 6,
+      "syntax_errors": 4,
+      "unique_import_paths": 15
+    },
+    {
+      "repo_full_name": "koldakov/futuramaapi",
+      "exists": true,
+      "py_files_total": 187,
+      "py_files_prod": 167,
+      "py_files_test": 20,
+      "syntax_errors": 0,
+      "unique_import_paths": 514
+    },
+    {
+      "repo_full_name": "laurentS/slowapi",
+      "exists": true,
+      "py_files_total": 10,
+      "py_files_prod": 6,
+      "py_files_test": 4,
+      "syntax_errors": 0,
+      "unique_import_paths": 88
+    },
+    {
+      "repo_full_name": "max-pfeiffer/uvicorn-poetry",
+      "exists": true,
+      "py_files_total": 33,
+      "py_files_prod": 6,
+      "py_files_test": 27,
+      "syntax_errors": 0,
+      "unique_import_paths": 84
+    },
+    {
+      "repo_full_name": "mousabaker/poetry-plugin-up",
+      "exists": true,
+      "py_files_total": 9,
+      "py_files_prod": 3,
+      "py_files_test": 6,
+      "syntax_errors": 0,
+      "unique_import_paths": 62
+    },
+    {
+      "repo_full_name": "mtkennerly/poetry-dynamic-versioning",
+      "exists": true,
+      "py_files_total": 16,
+      "py_files_prod": 7,
+      "py_files_test": 9,
+      "syntax_errors": 0,
+      "unique_import_paths": 88
+    },
+    {
+      "repo_full_name": "nat-n/poethepoet",
+      "exists": true,
+      "py_files_total": 156,
+      "py_files_prod": 72,
+      "py_files_test": 84,
+      "syntax_errors": 0,
+      "unique_import_paths": 255
+    },
+    {
+      "repo_full_name": "ormar-orm/ormar",
+      "exists": true,
+      "py_files_total": 531,
+      "py_files_prod": 167,
+      "py_files_test": 364,
+      "syntax_errors": 0,
+      "unique_import_paths": 1087
+    },
+    {
+      "repo_full_name": "osprey-oss/cookiecutter-uv",
+      "exists": true,
+      "py_files_total": 16,
+      "py_files_prod": 11,
+      "py_files_test": 5,
+      "syntax_errors": 1,
+      "unique_import_paths": 42
+    },
+    {
+      "repo_full_name": "pdm-project/pdm",
+      "exists": true,
+      "py_files_total": 242,
+      "py_files_prod": 132,
+      "py_files_test": 110,
+      "syntax_errors": 0,
+      "unique_import_paths": 879
+    },
+    {
+      "repo_full_name": "unshackle-dl/unshackle",
+      "exists": true,
+      "py_files_total": 653,
+      "py_files_prod": 202,
+      "py_files_test": 451,
+      "syntax_errors": 0,
+      "unique_import_paths": 2399
+    },
+    {
+      "repo_full_name": "yihong0618/gitblog",
+      "exists": true,
+      "py_files_total": 11,
+      "py_files_prod": 7,
+      "py_files_test": 4,
+      "syntax_errors": 0,
+      "unique_import_paths": 86
+    }
+  ]
+}

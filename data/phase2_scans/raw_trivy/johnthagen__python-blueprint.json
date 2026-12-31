@@ -1,0 +1,189 @@
+{
+  "SchemaVersion": 2,
+  "Trivy": {
+    "Version": "0.77.0"
+  },
+  "ReportID": "01a2c7d4-27ab-7c84-9996-c5bff3b505b3",
+  "CreatedAt": "2026-12-30T16:41:39.499823406Z",
+  "ArtifactName": "/workspace/data/phase2_sboms/sboms/johnthagen__python-blueprint.cdx.json",
+  "ArtifactType": "cyclonedx",
+  "Results": [
+    {
+      "Target": "uv.lock",
+      "Class": "lang-pkgs",
+      "Type": "uv",
+      "Packages": [
+        {
+          "ID": "annotated-doc@0.0.7",
+          "Name": "annotated-doc",
+          "Identifier": {
+            "PURL": "pkg:pypi/annotated-doc@0.0.7",
+            "UID": "459dadf508b697ec",
+            "BOMRef": "pkg:pypi/annotated-doc@0.0.7"
+          },
+          "Version": "0.0.7"
+        },
+        {
+          "ID": "annotated-types@0.8.0",
+          "Name": "annotated-types",
+          "Identifier": {
+            "PURL": "pkg:pypi/annotated-types@0.8.0",
+            "UID": "5fb9c7f4637c0f56",
+            "BOMRef": "pkg:pypi/annotated-types@0.8.0"
+          },
+          "Version": "0.8.0"
+        },
+        {
+          "ID": "colorama@0.4.6",
+          "Name": "colorama",
+          "Identifier": {
+            "PURL": "pkg:pypi/colorama@0.4.6",
+            "UID": "a2a056caa2e6e942",
+            "BOMRef": "pkg:pypi/colorama@0.4.6"
+          },
+          "Version": "0.4.6"
+        },
+        {
+          "ID": "fact@1.0.0",
+          "Name": "fact",
+          "Identifier": {
+            "PURL": "pkg:pypi/fact@1.0.0",
+            "UID": "da5f049cec650e0c",
+            "BOMRef": "pkg:pypi/fact@1.0.0"
+          },
+          "Version": "1.0.0",
+          "DependsOn": [
+            "rich@15.0.0",
+            "typer@0.29.3"
+          ]
+        },
+        {
+          "ID": "markdown-it-py@4.3.0",
+          "Name": "markdown-it-py",
+          "Identifier": {
+            "PURL": "pkg:pypi/markdown-it-py@4.3.0",
+            "UID": "1a76e9cb80fabf18",
+            "BOMRef": "pkg:pypi/markdown-it-py@4.3.0"
+          },
+          "Version": "4.3.0",
+          "DependsOn": [
+            "mdurl@0.1.2"
+          ]
+        },
+        {
+          "ID": "mdurl@0.1.2",
+          "Name": "mdurl",
+          "Identifier": {
+            "PURL": "pkg:pypi/mdurl@0.1.2",
+            "UID": "62ae884fbf1b06d8",
+            "BOMRef": "pkg:pypi/mdurl@0.1.2"
+          },
+          "Version": "0.1.2"
+        },
+        {
+          "ID": "pydantic@2.14.4",
+          "Name": "pydantic",
+          "Identifier": {
+            "PURL": "pkg:pypi/pydantic@2.14.4",
+            "UID": "9fa75877ddc280d0",
+            "BOMRef": "pkg:pypi/pydantic@2.14.4"
+          },
+          "Version": "2.14.4",
+          "DependsOn": [
+            "annotated-types@0.8.0",
+            "pydantic-core@2.50.5",
+            "typing-extensions@4.16.0",
+            "typing-inspection@0.4.5"
+          ]
+        },
+        {
+          "ID": "pydantic-core@2.50.5",
+          "Name": "pydantic-core",
+          "Identifier": {
+            "PURL": "pkg:pypi/pydantic-core@2.50.5",
+            "UID": "393a2267d67e1458",
+            "BOMRef": "pkg:pypi/pydantic-core@2.50.5"
+          },
+          "Version": "2.50.5",
+          "DependsOn": [
+            "typing-extensions@4.16.0"
+          ]
+        },
+        {
+          "ID": "pygments@2.21.0",
+          "Name": "pygments",
+          "Identifier": {
+            "PURL": "pkg:pypi/pygments@2.21.0",
+            "UID": "c3378d66a2547004",
+            "BOMRef": "pkg:pypi/pygments@2.21.0"
+          },
+          "Version": "2.21.0"
+        },
+        {
+          "ID": "rich@15.0.0",
+          "Name": "rich",
+          "Identifier": {
+            "PURL": "pkg:pypi/rich@15.0.0",
+            "UID": "6769398e5f33b352",
+            "BOMRef": "pkg:pypi/rich@15.0.0"
+          },
+          "Version": "15.0.0",
+          "DependsOn": [
+            "markdown-it-py@4.3.0",
+            "pygments@2.21.0"
+          ]
+        },
+        {
+          "ID": "shellingham@1.5.4",
+          "Name": "shellingham",
+          "Identifier": {
+            "PURL": "pkg:pypi/shellingham@1.5.4",
+            "UID": "142eba3a22b14cc6",
+            "BOMRef": "pkg:pypi/shellingham@1.5.4"
+          },
+          "Version": "1.5.4"
+        },
+        {
+          "ID": "typer@0.29.3",
+          "Name": "typer",
+          "Identifier": {
+            "PURL": "pkg:pypi/typer@0.29.3",
+            "UID": "ae06e0395a2e499f",
+            "BOMRef": "pkg:pypi/typer@0.29.3"
+          },
+          "Version": "0.29.3",
+          "DependsOn": [
+            "annotated-doc@0.0.7",
+            "colorama@0.4.6",
+            "pydantic@2.14.4",
+            "rich@15.0.0",
+            "shellingham@1.5.4"
+          ]
+        },
+        {
+          "ID": "typing-extensions@4.16.0",
+          "Name": "typing-extensions",
+          "Identifier": {
+            "PURL": "pkg:pypi/typing-extensions@4.16.0",
+            "UID": "723395bea24ede41",
+            "BOMRef": "pkg:pypi/typing-extensions@4.16.0"
+          },
+          "Version": "4.16.0"
+        },
+        {
+          "ID": "typing-inspection@0.4.5",
+          "Name": "typing-inspection",
+          "Identifier": {
+            "PURL": "pkg:pypi/typing-inspection@0.4.5",
+            "UID": "a2c94a009673b7e0",
+            "BOMRef": "pkg:pypi/typing-inspection@0.4.5"
+          },
+          "Version": "0.4.5",
+          "DependsOn": [
+            "typing-extensions@4.16.0"
+          ]
+        }
+      ]
+    }
+  ]
+}

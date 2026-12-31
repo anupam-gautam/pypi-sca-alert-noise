@@ -1,0 +1,2756 @@
+{
+  "results": [
+    {
+      "source": {
+        "path": "/workspace/data/phase2_sboms/sboms/abersheeran__kui.cdx.json",
+        "type": "sbom"
+      },
+      "packages": [
+        {
+          "package": {
+            "name": "anyio",
+            "version": "4.10.0",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/anyio@4.10.0"
+          },
+          "groups": [
+            {
+              "ids": [
+                "PYSEC-2026-4024",
+                "GHSA-5p39-cfhj-2xmp"
+              ],
+              "aliases": [
+                "CVE-2026-64847",
+                "GHSA-5p39-cfhj-2xmp",
+                "PYSEC-2026-4024"
+              ],
+              "max_severity": "6.8"
+            },
+            {
+              "ids": [
+                "PYSEC-2026-4025",
+                "GHSA-82r6-8w77-94w6"
+              ],
+              "aliases": [
+                "CVE-2026-63374",
+                "GHSA-82r6-8w77-94w6",
+                "PYSEC-2026-4025"
+              ],
+              "max_severity": "9.3"
+            }
+          ],
+          "vulnerabilities": [
+            {
+              "affected": [
+                {
+                  "database_specific": {
+                    "source": "https://github.com/pypa/advisory-database/blob/main/vulns/anyio/PYSEC-2026-4024.yaml"
+                  },
+                  "package": {
+                    "ecosystem": "PyPI",
+                    "name": "anyio",
+                    "purl": "pkg:pypi/anyio"
+                  },
+                  "ranges": [
+                    {
+                      "events": [
+                        {
+                          "introduced": "0"
+                        },
+                        {
+                          "fixed": "4.14.2"
+                        }
+                      ],
+                      "type": "ECOSYSTEM"
+                    }
+                  ],
+                  "versions": [
+                    "1.0.0",
+                    "1.0.0a1",
+                    "1.0.0a2",
+                    "1.0.0b1",
+                    "1.0.0b2",
+                    "1.0.0rc1",
+                    "1.0.0rc2",
+                    "1.1.0",
+                    "1.2.0",
+                    "1.2.1",
+                    "1.2.2",
+                    "1.2.3",
+                    "1.3.0",
+                    "1.3.1",
+                    "1.4.0",
+                    "2.0.0",
+                    "2.0.0b1",
+                    "2.0.0b2",
+                    "2.0.0rc1",
+                    "2.0.0rc2",
+                    "2.0.1",
+                    "2.0.2",
+                    "2.1.0",
+                    "2.2.0",
+                    "3.0.0",
+                    "3.0.0rc1",
+                    "3.0.0rc2",
+                    "3.0.0rc3",
+                    "3.0.0rc4",
+                    "3.0.1",
+                    "3.1.0",
+                    "3.2.0",
+                    "3.2.1",
+                    "3.3.0",
+                    "3.3.1",
+                    "3.3.2",
+                    "3.3.3",
+                    "3.3.4",
+                    "3.4.0",
+                    "3.5.0",
+                    "3.6.0",
+                    "3.6.1",
+                    "3.6.2",
+                    "3.7.0",
+                    "3.7.0rc1",
+                    "3.7.1",
+                    "4.0.0",
+                    "4.0.0rc1",
+                    "4.1.0",
+                    "4.10.0",
+                    "4.11.0",
+                    "4.12.0",
+                    "4.12.1",
+                    "4.13.0",
+                    "4.14.0",
+                    "4.14.1",
+                    "4.2.0",
+                    "4.3.0",
+                    "4.4.0",
+                    "4.5.0",
+                    "4.5.1",
+                    "4.5.2",
+                    "4.6.0",
+                    "4.6.1",
+                    "4.6.2",
+                    "4.6.2.post1",
+                    "4.7.0",
+                    "4.8.0",
+                    "4.9.0"
+                  ]
+                }
+              ],
+              "aliases": [
+                "CVE-2026-64847",
+                "GHSA-5p39-cfhj-2xmp"
+              ],
+              "details": "### Impact\nAnyIO starts process-pool workers with stderr connected to a pipe but never drains that pipe. The worker redirects stdin and stdout to /dev/null to protect its protocol, but does not redirect stderr even though the documentation says all three standard streams are redirected. Worker code that writes enough attacker-influenced data to stderr can fill the pipe, block before returning the stdout protocol response, and wedge the awaiting process-pool call.\n\nAnyone who runs untrusted or faulty code that writes too much to `stderr` is at risk.\n\n### Patches\nThis vulnerability will be patched in v4.14.2.\n\n### Workarounds\nClosing `sys.stderr` in the target function should at least prevent the deadlock.",
+              "id": "PYSEC-2026-4024",
+              "modified": "2026-10-01T17:45:01.995149284Z",
+              "published": "2026-10-01T16:38:33.524594Z",
+              "references": [
+                {
+                  "type": "WEB",
+                  "url": "https://github.com/agronholm/anyio/security/advisories/GHSA-5p39-cfhj-2xmp"
+                },
+                {
+                  "type": "WEB",
+                  "url": "https://github.com/agronholm/anyio/pull/1207"
+                },
+                {
+                  "type": "WEB",
+                  "url": "https://github.com/agronholm/anyio/commit/f1b7301c8264b0d2e8d24a5788fd29e93dea4040"
+                },
+                {
+                  "type": "PACKAGE",
+                  "url": "https://github.com/agronholm/anyio"
+                },
+                {
+                  "type": "WEB",
+                  "url": "https://github.com/agronholm/anyio/releases/tag/4.14.2"
+                },
+                {
+                  "type": "PACKAGE",
+                  "url": "https://pypi.org/project/anyio"
+                },
+                {
+                  "type": "ADVISORY",
+                  "url": "https://github.com/advisories/GHSA-5p39-cfhj-2xmp"
+                },
+                {
+                  "type": "ADVISORY",
+                  "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-64847"
+                }
+              ],
+              "schema_version": "1.9.0",
+              "severity": [
+                {
+                  "score": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+                  "type": "CVSS_V4"
+                }
+              ],
+              "summary": "AnyIO process-pool workers can block indefinitely on undrained stderr"
+            },
+            {
+              "affected": [
+                {
+                  "database_specific": {
+                    "source": "https://github.com/pypa/advisory-database/blob/main/vulns/anyio/PYSEC-2026-4025.yaml"
+                  },
+                  "package": {
+                    "ecosystem": "PyPI",
+                    "name": "anyio",
+                    "purl": "pkg:pypi/anyio"
+                  },
+                  "ranges": [
+                    {
+                      "events": [
+                        {
+                          "introduced": "0"
+                        },
+                        {
+                          "fixed": "4.14.2"
+                        }
+                      ],
+                      "type": "ECOSYSTEM"
+                    }
+                  ],
+                  "versions": [
+                    "1.0.0",
+                    "1.0.0a1",
+                    "1.0.0a2",
+                    "1.0.0b1",
+                    "1.0.0b2",
+                    "1.0.0rc1",
+                    "1.0.0rc2",
+                    "1.1.0",
+                    "1.2.0",
+                    "1.2.1",
+                    "1.2.2",
+                    "1.2.3",
+                    "1.3.0",
+                    "1.3.1",
+                    "1.4.0",
+                    "2.0.0",
+                    "2.0.0b1",
+                    "2.0.0b2",
+                    "2.0.0rc1",
+                    "2.0.0rc2",
+                    "2.0.1",
+                    "2.0.2",
+                    "2.1.0",
+                    "2.2.0",
+                    "3.0.0",
+                    "3.0.0rc1",
+                    "3.0.0rc2",
+                    "3.0.0rc3",
+                    "3.0.0rc4",
+                    "3.0.1",
+                    "3.1.0",
+                    "3.2.0",
+                    "3.2.1",
+                    "3.3.0",
+                    "3.3.1",
+                    "3.3.2",
+                    "3.3.3",
+                    "3.3.4",
+                    "3.4.0",
+                    "3.5.0",
+                    "3.6.0",
+                    "3.6.1",
+                    "3.6.2",
+                    "3.7.0",
+                    "3.7.0rc1",
+                    "3.7.1",
+                    "4.0.0",
+                    "4.0.0rc1",
+                    "4.1.0",
+                    "4.10.0",
+                    "4.11.0",
+                    "4.12.0",
+                    "4.12.1",
+                    "4.13.0",
+                    "4.14.0",
+                    "4.14.1",
+                    "4.2.0",
+                    "4.3.0",
+                    "4.4.0",
+                    "4.5.0",
+                    "4.5.1",
+                    "4.5.2",
+                    "4.6.0",
+                    "4.6.1",
+                    "4.6.2",
+                    "4.6.2.post1",
+                    "4.7.0",
+                    "4.8.0",
+                    "4.9.0"
+                  ]
+                }
+              ],
+              "aliases": [
+                "CVE-2026-63374",
+                "GHSA-82r6-8w77-94w6"
+              ],
+              "details": "### Impact\nServices using internationalized (non-ASCII) domain names are potentially vulnerable to TLS connections made from AnyIO's `connect_tcp()` or directly via `TLSStream.wrap()` where the connection has (through other means) been hijacked and redirected to a malicious server. The attacker would obtain a legitimate certificate using the IDNA 2003 encoded version of the domain name and offer it to the connecting client, making the certificate validate properly on the client's end.\n\n### Patches\nThe vulnerability will be patched in v4.14.2.\n\n### Workarounds\nEncode host names via the `idna` package prior to connecting.",
+              "id": "PYSEC-2026-4025",
+              "modified": "2026-10-01T17:45:01.997111942Z",
+              "published": "2026-10-01T16:38:33.613922Z",
+              "references": [
+                {
+                  "type": "WEB",
+                  "url": "https://github.com/agronholm/anyio/security/advisories/GHSA-82r6-8w77-94w6"
+                },
+                {
+                  "type": "WEB",
+                  "url": "https://github.com/agronholm/anyio/pull/1208"
+                },
+                {
+                  "type": "WEB",
+                  "url": "https://github.com/agronholm/anyio/commit/68f58915f82d9be8109ebbbd8f5d70577d43f2ce"
+                },
+                {
+                  "type": "PACKAGE",
+                  "url": "https://github.com/agronholm/anyio"
+                },
+                {
+                  "type": "WEB",
+                  "url": "https://github.com/agronholm/anyio/releases/tag/4.14.2"
+                },
+                {
+                  "type": "PACKAGE",
+                  "url": "https://pypi.org/project/anyio"
+                },
+                {
+                  "type": "ADVISORY",
+                  "url": "https://github.com/advisories/GHSA-82r6-8w77-94w6"
+                },
+                {
+                  "type": "ADVISORY",
+                  "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-63374"
+                }
+              ],
+              "schema_version": "1.9.0",
+              "severity": [
+                {
+                  "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+                  "type": "CVSS_V4"
+                }
+              ],
+              "summary": "AnyIO: TLSStream IDNA 2003 host name encoding enables potential TLS certificate spoofing"
+            },
+            {
+              "affected": [
+                {
+                  "database_specific": {
+                    "source": "https://github.com/github/advisory-database/blob/main/advisories/github-reviewed/2026/09/GHSA-5p39-cfhj-2xmp/GHSA-5p39-cfhj-2xmp.json"
+                  },
+                  "package": {
+                    "ecosystem": "PyPI",
+                    "name": "anyio",
+                    "purl": "pkg:pypi/anyio"
+                  },
+                  "ranges": [
+                    {
+                      "events": [
+                        {
+                          "introduced": "0"
+                        },
+                        {
+                          "fixed": "4.14.2"
+                        }
+                      ],
+                      "type": "ECOSYSTEM"
+                    }
+                  ],
+                  "versions": [
+                    "1.0.0",
+                    "1.0.0a1",
+                    "1.0.0a2",
+                    "1.0.0b1",
+                    "1.0.0b2",
+                    "1.0.0rc1",
+                    "1.0.0rc2",
+                    "1.1.0",
+                    "1.2.0",
+                    "1.2.1",
+                    "1.2.2",
+                    "1.2.3",
+                    "1.3.0",
+                    "1.3.1",
+                    "1.4.0",
+                    "2.0.0",
+                    "2.0.0b1",
+                    "2.0.0b2",
+                    "2.0.0rc1",
+                    "2.0.0rc2",
+                    "2.0.1",
+                    "2.0.2",
+                    "2.1.0",
+                    "2.2.0",
+                    "3.0.0",
+                    "3.0.0rc1",
+                    "3.0.0rc2",
+                    "3.0.0rc3",
+                    "3.0.0rc4",
+                    "3.0.1",
+                    "3.1.0",
+                    "3.2.0",
+                    "3.2.1",
+                    "3.3.0",
+                    "3.3.1",
+                    "3.3.2",
+                    "3.3.3",
+                    "3.3.4",
+                    "3.4.0",
+                    "3.5.0",
+                    "3.6.0",
+                    "3.6.1",
+                    "3.6.2",
+                    "3.7.0",
+                    "3.7.0rc1",
+                    "3.7.1",
+                    "4.0.0",
+                    "4.0.0rc1",
+                    "4.1.0",
+                    "4.10.0",
+                    "4.11.0",
+                    "4.12.0",
+                    "4.12.1",
+                    "4.13.0",
+                    "4.14.0",
+                    "4.14.1",
+                    "4.2.0",
+                    "4.3.0",
+                    "4.4.0",
+                    "4.5.0",
+                    "4.5.1",
+                    "4.5.2",
+                    "4.6.0",
+                    "4.6.1",
+                    "4.6.2",
+                    "4.6.2.post1",
+                    "4.7.0",
+                    "4.8.0",
+                    "4.9.0"
+                  ]
+                }
+              ],
+              "aliases": [
+                "CVE-2026-64847",
+                "PYSEC-2026-4024"
+              ],
+              "database_specific": {
+                "cwe_ids": [
+                  "CWE-770"
+                ],
+                "github_reviewed": true,
+                "github_reviewed_at": "2026-09-18T17:17:10Z",
+                "nvd_published_at": null,
+                "severity": "MODERATE"
+              },
+              "details": "### Impact\nAnyIO starts process-pool workers with stderr connected to a pipe but never drains that pipe. The worker redirects stdin and stdout to /dev/null to protect its protocol, but does not redirect stderr even though the documentation says all three standard streams are redirected. Worker code that writes enough attacker-influenced data to stderr can fill the pipe, block before returning the stdout protocol response, and wedge the awaiting process-pool call.\n\nAnyone who runs untrusted or faulty code that writes too much to `stderr` is at risk.\n\n### Patches\nThis vulnerability will be patched in v4.14.2.\n\n### Workarounds\nClosing `sys.stderr` in the target function should at least prevent the deadlock.",
+              "id": "GHSA-5p39-cfhj-2xmp",
+              "modified": "2026-10-01T17:55:57.336188727Z",
+              "published": "2026-09-18T17:17:10Z",
+              "references": [
+                {
+                  "type": "WEB",
+                  "url": "https://github.com/agronholm/anyio/security/advisories/GHSA-5p39-cfhj-2xmp"
+                },
+                {
+                  "type": "WEB",
+                  "url": "https://github.com/agronholm/anyio/pull/1207"
+                },
+                {
+                  "type": "WEB",
+                  "url": "https://github.com/agronholm/anyio/commit/f1b7301c8264b0d2e8d24a5788fd29e93dea4040"
+                },
+                {
+                  "type": "PACKAGE",
+                  "url": "https://github.com/agronholm/anyio"
+                },
+                {
+                  "type": "WEB",
+                  "url": "https://github.com/agronholm/anyio/releases/tag/4.14.2"
+                }
+              ],
+              "schema_version": "1.9.0",
+              "severity": [
+                {
+                  "score": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+                  "type": "CVSS_V4"
+                }
+              ],
+              "summary": "AnyIO process-pool workers can block indefinitely on undrained stderr"
+            },
+            {
+              "affected": [
+                {
+                  "database_specific": {
+                    "source": "https://github.com/github/advisory-database/blob/main/advisories/github-reviewed/2026/09/GHSA-82r6-8w77-94w6/GHSA-82r6-8w77-94w6.json"
+                  },
+                  "package": {
+                    "ecosystem": "PyPI",
+                    "name": "anyio",
+                    "purl": "pkg:pypi/anyio"
+                  },
+                  "ranges": [
+                    {
+                      "events": [
+                        {
+                          "introduced": "0"
+                        },
+                        {
+                          "fixed": "4.14.2"
+                        }
+                      ],
+                      "type": "ECOSYSTEM"
+                    }
+                  ],
+                  "versions": [
+                    "1.0.0",
+                    "1.0.0a1",
+                    "1.0.0a2",
+                    "1.0.0b1",
+                    "1.0.0b2",
+                    "1.0.0rc1",
+                    "1.0.0rc2",
+                    "1.1.0",
+                    "1.2.0",
+                    "1.2.1",
+                    "1.2.2",
+                    "1.2.3",
+                    "1.3.0",
+                    "1.3.1",
+                    "1.4.0",
+                    "2.0.0",
+                    "2.0.0b1",
+                    "2.0.0b2",
+                    "2.0.0rc1",
+                    "2.0.0rc2",
+                    "2.0.1",
+                    "2.0.2",
+                    "2.1.0",
+                    "2.2.0",
+                    "3.0.0",
+                    "3.0.0rc1",
+                    "3.0.0rc2",
+                    "3.0.0rc3",
+                    "3.0.0rc4",
+                    "3.0.1",
+                    "3.1.0",
+                    "3.2.0",
+                    "3.2.1",
+                    "3.3.0",
+                    "3.3.1",
+                    "3.3.2",
+                    "3.3.3",
+                    "3.3.4",
+                    "3.4.0",
+                    "3.5.0",
+                    "3.6.0",
+                    "3.6.1",
+                    "3.6.2",
+                    "3.7.0",
+                    "3.7.0rc1",
+                    "3.7.1",
+                    "4.0.0",
+                    "4.0.0rc1",
+                    "4.1.0",
+                    "4.10.0",
+                    "4.11.0",
+                    "4.12.0",
+                    "4.12.1",
+                    "4.13.0",
+                    "4.14.0",
+                    "4.14.1",
+                    "4.2.0",
+                    "4.3.0",
+                    "4.4.0",
+                    "4.5.0",
+                    "4.5.1",
+                    "4.5.2",
+                    "4.6.0",
+                    "4.6.1",
+                    "4.6.2",
+                    "4.6.2.post1",
+                    "4.7.0",
+                    "4.8.0",
+                    "4.9.0"
+                  ]
+                }
+              ],
+              "aliases": [
+                "CVE-2026-63374",
+                "PYSEC-2026-4025"
+              ],
+              "database_specific": {
+                "cwe_ids": [
+                  "CWE-295",
+                  "CWE-297"
+                ],
+                "github_reviewed": true,
+                "github_reviewed_at": "2026-09-18T17:17:18Z",
+                "nvd_published_at": null,
+                "severity": "CRITICAL"
+              },
+              "details": "### Impact\nServices using internationalized (non-ASCII) domain names are potentially vulnerable to TLS connections made from AnyIO's `connect_tcp()` or directly via `TLSStream.wrap()` where the connection has (through other means) been hijacked and redirected to a malicious server. The attacker would obtain a legitimate certificate using the IDNA 2003 encoded version of the domain name and offer it to the connecting client, making the certificate validate properly on the client's end.\n\n### Patches\nThe vulnerability will be patched in v4.14.2.\n\n### Workarounds\nEncode host names via the `idna` package prior to connecting.",
+              "id": "GHSA-82r6-8w77-94w6",
+              "modified": "2026-10-01T17:56:11.058322399Z",
+              "published": "2026-09-18T17:17:18Z",
+              "references": [
+                {
+                  "type": "WEB",
+                  "url": "https://github.com/agronholm/anyio/security/advisories/GHSA-82r6-8w77-94w6"
+                },
+                {
+                  "type": "WEB",
+                  "url": "https://github.com/agronholm/anyio/pull/1208"
+                },
+                {
+                  "type": "WEB",
+                  "url": "https://github.com/agronholm/anyio/commit/68f58915f82d9be8109ebbbd8f5d70577d43f2ce"
+                },
+                {
+                  "type": "PACKAGE",
+                  "url": "https://github.com/agronholm/anyio"
+                },
+                {
+                  "type": "WEB",
+                  "url": "https://github.com/agronholm/anyio/releases/tag/4.14.2"
+                }
+              ],
+              "schema_version": "1.9.0",
+              "severity": [
+                {
+                  "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+                  "type": "CVSS_V4"
+                }
+              ],
+              "summary": "AnyIO: TLSStream IDNA 2003 host name encoding enables potential TLS certificate spoofing"
+            }
+          ]
+        },
+        {
+          "package": {
+            "name": "certifi",
+            "version": "2023.11.17",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/certifi@2023.11.17"
+          },
+          "groups": [
+            {
+              "ids": [
+                "PYSEC-2024-230",
+                "GHSA-248v-346w-9cwc"
+              ],
+              "aliases": [
+                "CVE-2024-39689",
+                "GHSA-248v-346w-9cwc",
+                "PYSEC-2024-230"
+              ],
+              "max_severity": "7.5"
+            },
+            {
+              "ids": [
+                "PYSEC-2026-4320",
+                "GHSA-6q48-6c7w-9gw2"
+              ],
+              "aliases": [
+                "CVE-2026-144304",
+                "GHSA-6q48-6c7w-9gw2",
+                "PYSEC-2026-4320"
+              ],
+              "max_severity": "9.1"
+            }
+          ],
+          "vulnerabilities": [
+            {
+              "affected": [
+                {
+                  "database_specific": {
+                    "source": "https://github.com/pypa/advisory-database/blob/main/vulns/certifi/PYSEC-2024-230.yaml"
+                  },
+                  "package": {
+                    "ecosystem": "PyPI",
+                    "name": "certifi",
+                    "purl": "pkg:pypi/certifi"
+                  },
+                  "ranges": [
+                    {
+                      "events": [
+                        {
+                          "introduced": "0"
+                        },
+                        {
+                          "fixed": "bd8153872e9c6fc98f4023df9c2deaffea2fa463"
+                        }
+                      ],
+                      "repo": "https://github.com/certifi/python-certifi",
+                      "type": "GIT"
+                    },
+                    {
+                      "events": [
+                        {
+                          "introduced": "2021.5.30"
+                        },
+                        {
+                          "fixed": "2024.7.4"
+                        }
+                      ],
+                      "type": "ECOSYSTEM"
+                    }
+                  ],
+                  "versions": [
+                    "2021.10.8",
+                    "2021.5.30",
+                    "2022.12.7",
+                    "2022.5.18",
+                    "2022.5.18.1",
+                    "2022.6.15",
+                    "2022.6.15.1",
+                    "2022.6.15.2",
+                    "2022.9.14",
+                    "2022.9.24",
+                    "2023.11.17",
+                    "2023.5.7",
+                    "2023.7.22",
+                    "2024.2.2",
+                    "2024.6.2",
+                    "2024.06.02",
+                    "2024.02.02",
+                    "2023.07.22",
+                    "2023.05.07",
+                    "2022.12.07",
+                    "2022.09.24",
+                    "2022.09.14",
+                    "2022.06.15.2",
+                    "2022.06.15.1",
+                    "2022.06.15",
+                    "2022.05.18.1",
+                    "2022.05.18",
+                    "2021.10.08",
+                    "2021.05.30",
+                    "2020.12.05",
+                    "2020.11.08",
+                    "2020.06.20",
+                    "2020.04.05.2",
+                    "2020.04.05.1",
+                    "2020.04.05",
+                    "2019.11.28",
+                    "2019.09.11",
+                    "2019.06.16",
+                    "2019.03.09",
+                    "2018.11.29",
+                    "2018.10.15",
+                    "2018.08.24",
+                    "2018.08.13",
+                    "2018.04.16",
+                    "2018.01.18",
+                    "2017.11.05",
+                    "2017.07.27.1",
+                    "2017.04.17",
+                    "2017.01.23",
+                    "2016.09.26",
+                    "2016.08.31",
+                    "2016.08.08",
+                    "2016.08.02",
+                    "2016.02.28",
+                    "2015.11.20.1",
+                    "2015.11.20",
+                    "2015.09.06.2",
+                    "2015.09.06.1",
+                    "2015.09.06",
+                    "2015.04.28",
+                    "v1.0.1",
+                    "v1.0.0"
+                  ]
+                }
+              ],
+              "aliases": [
+                "CVE-2024-39689",
+                "GHSA-248v-346w-9cwc"
+              ],
+              "details": "Certifi is a curated collection of Root Certificates for validating the trustworthiness of SSL certificates while verifying the identity of TLS hosts. Certifi starting in 2021.05.30 and prior to 2024.07.4 recognized root certificates from `GLOBALTRUST`. Certifi 2024.07.04 removes root certificates from `GLOBALTRUST` from the root store. These are in the process of being removed from Mozilla's trust store. `GLOBALTRUST`'s root certificates are being removed pursuant to an investigation which identified \"long-running and unresolved compliance issues.\"",
+              "id": "PYSEC-2024-230",
+              "modified": "2026-06-10T17:14:18.786020835Z",
+              "published": "2024-07-05T19:15:10Z",
+              "references": [
+                {
+                  "type": "ADVISORY",
+                  "url": "https://github.com/certifi/python-certifi/security/advisories/GHSA-248v-346w-9cwc"
+                },
+                {
+                  "type": "ADVISORY",
+                  "url": "https://security.netapp.com/advisory/ntap-20241206-0001/"
+                },
+                {
+                  "type": "ARTICLE",
+                  "url": "https://groups.google.com/a/mozilla.org/g/dev-security-policy/c/XpknYMPO8dI"
+                },
+                {
+                  "type": "FIX",
+                  "url": "https://github.com/certifi/python-certifi/commit/bd8153872e9c6fc98f4023df9c2deaffea2fa463"
+                },
+                {
+                  "type": "ADVISORY",
+                  "url": "https://github.com/advisories/GHSA-248v-346w-9cwc"
+                }
+              ],
+              "schema_version": "1.7.5",
+              "severity": [
+                {
+                  "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N",
+                  "type": "CVSS_V3"
+                }
+              ]
+            },
+            {
+              "affected": [
+                {
+                  "database_specific": {
+                    "source": "https://github.com/pypa/advisory-database/blob/main/vulns/certifi/PYSEC-2026-4320.yaml"
+                  },
+                  "package": {
+                    "ecosystem": "PyPI",
+                    "name": "certifi",
+                    "purl": "pkg:pypi/certifi"
+                  },
+                  "ranges": [
+                    {
+                      "events": [
+                        {
+                          "introduced": "2019.03.09"
+                        },
+                        {
+                          "fixed": "2026.10.18"
+                        }
+                      ],
+                      "type": "ECOSYSTEM"
+                    }
+                  ],
+                  "versions": [
+                    "2019.11.28",
+                    "2019.3.9",
+                    "2019.6.16",
+                    "2019.9.11",
+                    "2020.11.8",
+                    "2020.12.5",
+                    "2020.4.5",
+                    "2020.4.5.1",
+                    "2020.4.5.2",
+                    "2020.6.20",
+                    "2021.10.8",
+                    "2021.5.30",
+                    "2022.12.7",
+                    "2022.5.18",
+                    "2022.5.18.1",
+                    "2022.6.15",
+                    "2022.6.15.1",
+                    "2022.6.15.2",
+                    "2022.9.14",
+                    "2022.9.24",
+                    "2023.11.17",
+                    "2023.5.7",
+                    "2023.7.22",
+                    "2024.12.14",
+                    "2024.2.2",
+                    "2024.6.2",
+                    "2024.7.4",
+                    "2024.8.30",
+                    "2025.1.31",
+                    "2025.10.5",
+                    "2025.11.12",
+                    "2025.4.26",
+                    "2025.6.15",
+                    "2025.7.14",
+                    "2025.7.9",
+                    "2025.8.3",
+                    "2026.1.4",
+                    "2026.2.25",
+                    "2026.4.22",
+                    "2026.5.20",
+                    "2026.6.17",
+                    "2026.7.22"
+                  ]
+                }
+              ],
+              "aliases": [
+                "CVE-2026-144304",
+                "GHSA-6q48-6c7w-9gw2"
+              ],
+              "details": "Certifi versions before 2026.10.18 include the `emSign ECC Root CA - G3` root certificate in their bundled CA store. Eight eMudhra intermediate CA certificates that chain to this root have compromised private keys and the CA has revoked them. \n\nAn attacker with one of the compromised keys can issue valid-looking certificates for any hostname. If the attacker is also on-path, they can intercept or modify TLS traffic from clients that trust the certifi bundle. Examples include `requests`, `urllib3` and `pip`, and the Python.org macOS installer.\n\nCertifi 2026.10.18 removed all emSign roots from the bundle. Certifi 2026.10.19 restored the emSign roots that are not affected. Upgrade to 2026.10.19 or later, and rebuild container images that vendor certifi.",
+              "id": "PYSEC-2026-4320",
+              "modified": "2026-12-03T18:11:06.678427820Z",
+              "published": "2026-10-20T21:41:50.722083Z",
+              "references": [
+                {
+                  "type": "WEB",
+                  "url": "https://github.com/certifi/python-certifi/security/advisories/GHSA-6q48-6c7w-9gw2"
+                },
+                {
+                  "type": "WEB",
+                  "url": "https://discuss.python.org/t/information-for-python-users-regarding-emudhra-emsign-ca-certificate-security-incident/109576"
+                },
+                {
+                  "type": "WEB",
+                  "url": "https://emudhra.we-have-a-problem.com"
+                },
+                {
+                  "type": "PACKAGE",
+                  "url": "https://github.com/certifi/python-certifi"
+                },
+                {
+                  "type": "PACKAGE",
+                  "url": "https://pypi.org/project/certifi"
+                },
+                {
+                  "type": "ADVISORY",
+                  "url": "https://github.com/advisories/GHSA-6q48-6c7w-9gw2"
+                }
+              ],
+              "schema_version": "1.9.2",
+              "severity": [
+                {
+                  "score": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+                  "type": "CVSS_V4"
+                }
+              ],
+              "summary": "certifi bundles emSign root CAs with compromised intermediate CA keys"
+            },
+            {
+              "affected": [
+                {
+                  "database_specific": {
+                    "source": "https://github.com/github/advisory-database/blob/main/advisories/github-reviewed/2024/07/GHSA-248v-346w-9cwc/GHSA-248v-346w-9cwc.json"
+                  },
+                  "package": {
+                    "ecosystem": "PyPI",
+                    "name": "certifi",
+                    "purl": "pkg:pypi/certifi"
+                  },
+                  "ranges": [
+                    {
+                      "events": [
+                        {
+                          "introduced": "2021.5.30"
+                        },
+                        {
+                          "fixed": "2024.7.4"
+                        }
+                      ],
+                      "type": "ECOSYSTEM"
+                    }
+                  ],
+                  "versions": [
+                    "2021.10.8",
+                    "2021.5.30",
+                    "2022.12.7",
+                    "2022.5.18",
+                    "2022.5.18.1",
+                    "2022.6.15",
+                    "2022.6.15.1",
+                    "2022.6.15.2",
+                    "2022.9.14",
+                    "2022.9.24",
+                    "2023.11.17",
+                    "2023.5.7",
+                    "2023.7.22",
+                    "2024.2.2",
+                    "2024.6.2"
+                  ]
+                }
+              ],
+              "aliases": [
+                "CVE-2024-39689",
+                "PYSEC-2024-230"
+              ],
+              "database_specific": {
+                "cwe_ids": [
+                  "CWE-345"
+                ],
+                "github_reviewed": true,
+                "github_reviewed_at": "2024-07-05T20:06:40Z",
+                "nvd_published_at": "2024-07-05T19:15:10Z",
+                "severity": "LOW"
+              },
+              "details": "Certifi 2024.07.04 removes root certificates from \"GLOBALTRUST\" from the root store. These are in the process of being removed from Mozilla's trust store.\n\nGLOBALTRUST's root certificates are being removed pursuant to an investigation which identified \"long-running and unresolved compliance issues\". Conclusions of Mozilla's investigation can be found [here]( https://groups.google.com/a/mozilla.org/g/dev-security-policy/c/XpknYMPO8dI).",
+              "id": "GHSA-248v-346w-9cwc",
+              "modified": "2026-09-10T03:50:15.994602411Z",
+              "published": "2024-07-05T20:06:40Z",
+              "references": [
+                {
+                  "type": "WEB",
+                  "url": "https://github.com/certifi/python-certifi/security/advisories/GHSA-248v-346w-9cwc"
+                },
+                {
+                  "type": "ADVISORY",
+                  "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-39689"
+                },
+                {
+                  "type": "WEB",
+                  "url": "https://github.com/certifi/python-certifi/commit/bd8153872e9c6fc98f4023df9c2deaffea2fa463"
+                },
+                {
+                  "type": "PACKAGE",
+                  "url": "https://github.com/certifi/python-certifi"
+                },
+                {
+                  "type": "WEB",
+                  "url": "https://github.com/pypa/advisory-database/tree/main/vulns/certifi/PYSEC-2024-230.yaml"
+                },
+                {
+                  "type": "WEB",
+                  "url": "https://groups.google.com/a/mozilla.org/g/dev-security-policy/c/XpknYMPO8dI"
+                },
+                {
+                  "type": "WEB",
+                  "url": "https://security.netapp.com/advisory/ntap-20241206-0001"
+                }
+              ],
+              "schema_version": "1.9.0",
+              "summary": "Certifi removes GLOBALTRUST root certificate"
+            },
+            {
+              "affected": [
+                {
+                  "database_specific": {
+                    "source": "https://github.com/github/advisory-database/blob/main/advisories/github-reviewed/2026/10/GHSA-6q48-6c7w-9gw2/GHSA-6q48-6c7w-9gw2.json"
+                  },
+                  "package": {
+                    "ecosystem": "PyPI",
+                    "name": "certifi",
+                    "purl": "pkg:pypi/certifi"
+                  },
+                  "ranges": [
+                    {
+                      "events": [
+                        {
+                          "introduced": "2019.03.09"
+                        },
+                        {
+                          "fixed": "2026.10.18"
+                        }
+                      ],
+                      "type": "ECOSYSTEM"
+                    }
+                  ],
+                  "versions": [
+                    "2019.11.28",
+                    "2019.3.9",
+                    "2019.6.16",
+                    "2019.9.11",
+                    "2020.11.8",
+                    "2020.12.5",
+                    "2020.4.5",
+                    "2020.4.5.1",
+                    "2020.4.5.2",
+                    "2020.6.20",
+                    "2021.10.8",
+                    "2021.5.30",
+                    "2022.12.7",
+                    "2022.5.18",
+                    "2022.5.18.1",
+                    "2022.6.15",
+                    "2022.6.15.1",
+                    "2022.6.15.2",
+                    "2022.9.14",
+                    "2022.9.24",
+                    "2023.11.17",
+                    "2023.5.7",
+                    "2023.7.22",
+                    "2024.12.14",
+                    "2024.2.2",
+                    "2024.6.2",
+                    "2024.7.4",
+                    "2024.8.30",
+                    "2025.1.31",
+                    "2025.10.5",
+                    "2025.11.12",
+                    "2025.4.26",
+                    "2025.6.15",
+                    "2025.7.14",
+                    "2025.7.9",
+                    "2025.8.3",
+                    "2026.1.4",
+                    "2026.2.25",
+                    "2026.4.22",
+                    "2026.5.20",
+                    "2026.6.17",
+                    "2026.7.22"
+                  ]
+                }
+              ],
+              "aliases": [
+                "CVE-2026-144304",
+                "PYSEC-2026-4320"
+              ],
+              "database_specific": {
+                "cwe_ids": [
+                  "CWE-295"
+                ],
+                "github_reviewed": true,
+                "github_reviewed_at": "2026-10-20T19:35:05Z",
+                "nvd_published_at": null,
+                "severity": "CRITICAL"
+              },
+              "details": "Certifi versions before 2026.10.18 include the `emSign ECC Root CA - G3` root certificate in their bundled CA store. Eight eMudhra intermediate CA certificates that chain to this root have compromised private keys and the CA has revoked them. \n\nAn attacker with one of the compromised keys can issue valid-looking certificates for any hostname. If the attacker is also on-path, they can intercept or modify TLS traffic from clients that trust the certifi bundle. Examples include `requests`, `urllib3` and `pip`, and the Python.org macOS installer.\n\nCertifi 2026.10.18 removed all emSign roots from the bundle. Certifi 2026.10.19 restored the emSign roots that are not affected. Upgrade to 2026.10.19 or later, and rebuild container images that vendor certifi.",
+              "id": "GHSA-6q48-6c7w-9gw2",
+              "modified": "2026-12-03T18:11:06.678427820Z",
+              "published": "2026-10-20T19:35:05Z",
+              "references": [
+                {
+                  "type": "WEB",
+                  "url": "https://github.com/certifi/python-certifi/security/advisories/GHSA-6q48-6c7w-9gw2"
+                },
+                {
+                  "type": "WEB",
+                  "url": "https://discuss.python.org/t/information-for-python-users-regarding-emudhra-emsign-ca-certificate-security-incident/109576"
+                },
+                {
+                  "type": "WEB",
+                  "url": "https://emudhra.we-have-a-problem.com"
+                },
+                {
+                  "type": "PACKAGE",
+                  "url": "https://github.com/certifi/python-certifi"
+                }
+              ],
+              "schema_version": "1.9.2",
+              "severity": [
+                {
+                  "score": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+                  "type": "CVSS_V4"
+                }
+              ],
+              "summary": "certifi bundles emSign root CAs with compromised intermediate CA keys"
+            }
+          ]
+        },
+        {
+          "package": {
+            "name": "h11",
+            "version": "0.14.0",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/h11@0.14.0"
+          },
+          "groups": [
+            {
+              "ids": [
+                "PYSEC-2026-348",
+                "GHSA-vqfr-h8mv-ghfj"
+              ],
+              "aliases": [
+                "CVE-2025-43859",
+                "GHSA-vqfr-h8mv-ghfj",
+                "PYSEC-2026-348"
+              ],
+              "max_severity": "9.1"
+            }
+          ],
+          "vulnerabilities": [
+            {
+              "affected": [
+                {
+                  "database_specific": {
+                    "source": "https://github.com/pypa/advisory-database/blob/main/vulns/h11/PYSEC-2026-348.yaml"
+                  },
+                  "package": {
+                    "ecosystem": "PyPI",
+                    "name": "h11",
+                    "purl": "pkg:pypi/h11"
+                  },
+                  "ranges": [
+                    {
+                      "events": [
+                        {
+                          "introduced": "0"
+                        },
+                        {
+                          "fixed": "0.16.0"
+                        }
+                      ],
+                      "type": "ECOSYSTEM"
+                    }
+                  ],
+                  "versions": [
+                    "0.0.1",
+                    "0.10.0",
+                    "0.11.0",
+                    "0.12.0",
+                    "0.13.0",
+                    "0.14.0",
+                    "0.15.0",
+                    "0.5.0",
+                    "0.6.0",
+                    "0.7.0",
+                    "0.8.0",
+                    "0.8.1",
+                    "0.9.0"
+                  ]
+                }
+              ],
+              "aliases": [
+                "CVE-2025-43859",
+                "GHSA-vqfr-h8mv-ghfj"
+              ],
+              "details": "### Impact\n\nA leniency in h11's parsing of line terminators in chunked-coding message bodies can lead to request smuggling vulnerabilities under certain conditions.\n \n### Details\n\nHTTP/1.1 Chunked-Encoding bodies are formatted as a sequence of \"chunks\", each of which consists of:\n\n- chunk length\n- `\\r\\n`\n- `length` bytes of content\n- `\\r\\n`\n\nIn versions of h11 up to 0.14.0, h11 instead parsed them as:\n\n- chunk length\n- `\\r\\n`\n- `length` bytes of content\n- any two bytes\n \ni.e. it did not validate that the trailing `\\r\\n` bytes were correct, and if you put 2 bytes of garbage there it would be accepted, instead of correctly rejecting the body as malformed.\n\nBy itself this is harmless. However, suppose you have a proxy or reverse-proxy that tries to analyze HTTP requests, and your proxy has a _different_ bug in parsing Chunked-Encoding, acting as if the format is:\n\n- chunk length\n- `\\r\\n`\n- `length` bytes of content\n- more bytes of content, as many as it takes until you find a `\\r\\n`\n\nFor example, [pound](https://github.com/graygnuorg/pound/pull/43) had this bug -- it can happen if an implementer uses a generic \"read until end of line\" helper to consumes the trailing `\\r\\n`.\n\nIn this case, h11 and your proxy may both accept the same stream of bytes, but interpret them differently. For example, consider the following HTTP request(s) (assume all line breaks are `\\r\\n`):\n\n```\nGET /one HTTP/1.1\nHost: localhost\nTransfer-Encoding: chunked\n \n5\nAAAAAXX2\n45\n0\n\nGET /two HTTP/1.1\nHost: localhost\nTransfer-Encoding: chunked\n \n0\n```\n\nHere h11 will interpret it as two requests, one with body `AAAAA45` and one with an empty body, while our hypothetical buggy proxy will interpret it as a single request, with body `AAAAXX20\\r\\n\\r\\nGET /two ...`. And any time two HTTP processors both accept the same string of bytes but interpret them differently, you have the conditions for a \"request smuggling\" attack. For example, if `/two` is a dangerous endpoint and the job of the reverse proxy is to stop requests from getting there, then an attacker could use a bytestream like the above to circumvent this protection.\n\nEven worse, if our buggy reverse proxy receives two requests from different users:\n\n```\nGET /one HTTP/1.1\nHost: localhost\nTransfer-Encoding: chunked\n\n5\nAAAAAXX999\n0\n```\n\n```\nGET /two HTTP/1.1\nHost: localhost\nCookie: SESSION_KEY=abcdef...\n```\n\n...it will consider the first request to be complete and valid, and send both on to the h11-based web server over the same socket. The server will then see the two concatenated requests, and interpret them as _one_ request to `/one` whose body includes `/two`'s session key, potentially allowing one user to steal another's credentials.\n\n### Patches\n\nFixed in h11 0.15.0.\n \n### Workarounds\n\nSince exploitation requires the combination of buggy h11 with a buggy (reverse) proxy, fixing either component is sufficient to mitigate this issue.\n\n### Credits\n\nReported by Jeppe Bonde Weikop on 2025-01-09.",
+              "id": "PYSEC-2026-348",
+              "modified": "2026-07-01T20:22:54.082067Z",
+              "published": "2026-06-29T11:50:35.684909Z",
+              "references": [
+                {
+                  "type": "WEB",
+                  "url": "https://github.com/python-hyper/h11/security/advisories/GHSA-vqfr-h8mv-ghfj"
+                },
+                {
+                  "type": "ADVISORY",
+                  "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-43859"
+                },
+                {
+                  "type": "WEB",
+                  "url": "https://github.com/python-hyper/h11/commit/114803a29ce50116dc47951c690ad4892b1a36ed"
+                },
+                {
+                  "type": "PACKAGE",
+                  "url": "https://github.com/python-hyper/h11"
+                },
+                {
+                  "type": "PACKAGE",
+                  "url": "https://pypi.org/project/h11"
+                },
+                {
+                  "type": "ADVISORY",
+                  "url": "https://github.com/advisories/GHSA-vqfr-h8mv-ghfj"
+                }
+              ],
+              "schema_version": "1.7.5",
+              "severity": [
+                {
+                  "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+                  "type": "CVSS_V3"
+                }
+              ],
+              "summary": "h11 accepts some malformed Chunked-Encoding bodies"
+            },
+            {
+              "affected": [
+                {
+                  "database_specific": {
+                    "source": "https://github.com/github/advisory-database/blob/main/advisories/github-reviewed/2025/04/GHSA-vqfr-h8mv-ghfj/GHSA-vqfr-h8mv-ghfj.json"
+                  },
+                  "package": {
+                    "ecosystem": "PyPI",
+                    "name": "h11",
+                    "purl": "pkg:pypi/h11"
+                  },
+                  "ranges": [
+                    {
+                      "events": [
+                        {
+                          "introduced": "0"
+                        },
+                        {
+                          "fixed": "0.16.0"
+                        }
+                      ],
+                      "type": "ECOSYSTEM"
+                    }
+                  ],
+                  "versions": [
+                    "0.0.1",
+                    "0.10.0",
+                    "0.11.0",
+                    "0.12.0",
+                    "0.13.0",
+                    "0.14.0",
+                    "0.15.0",
+                    "0.5.0",
+                    "0.6.0",
+                    "0.7.0",
+                    "0.8.0",
+                    "0.8.1",
+                    "0.9.0"
+                  ]
+                }
+              ],
+              "aliases": [
+                "CVE-2025-43859",
+                "PYSEC-2026-348"
+              ],
+              "database_specific": {
+                "cwe_ids": [
+                  "CWE-444"
+                ],
+                "github_reviewed": true,
+                "github_reviewed_at": "2025-04-24T16:07:56Z",
+                "nvd_published_at": "2025-04-24T19:15:47Z",
+                "severity": "CRITICAL"
+              },
+              "details": "### Impact\n\nA leniency in h11's parsing of line terminators in chunked-coding message bodies can lead to request smuggling vulnerabilities under certain conditions.\n\n### Details\n\nHTTP/1.1 Chunked-Encoding bodies are formatted as a sequence of \"chunks\", each of which consists of:\n\n- chunk length\n- `\\r\\n`\n- `length` bytes of content\n- `\\r\\n`\n\nIn versions of h11 up to 0.14.0, h11 instead parsed them as:\n\n- chunk length\n- `\\r\\n`\n- `length` bytes of content\n- any two bytes\n\ni.e. it did not validate that the trailing `\\r\\n` bytes were correct, and if you put 2 bytes of garbage there it would be accepted, instead of correctly rejecting the body as malformed.\n\nBy itself this is harmless. However, suppose you have a proxy or reverse-proxy that tries to analyze HTTP requests, and your proxy has a _different_ bug in parsing Chunked-Encoding, acting as if the format is:\n\n- chunk length\n- `\\r\\n`\n- `length` bytes of content\n- more bytes of content, as many as it takes until you find a `\\r\\n`\n\nFor example, [pound](https://github.com/graygnuorg/pound/pull/43) had this bug -- it can happen if an implementer uses a generic \"read until end of line\" helper to consumes the trailing `\\r\\n`.\n\nIn this case, h11 and your proxy may both accept the same stream of bytes, but interpret them differently. For example, consider the following HTTP request(s) (assume all line breaks are `\\r\\n`):\n\n```\nGET /one HTTP/1.1\nHost: localhost\nTransfer-Encoding: chunked\n\n5\nAAAAAXX2\n45\n0\n\nGET /two HTTP/1.1\nHost: localhost\nTransfer-Encoding: chunked\n\n0\n```\n\nHere h11 will interpret it as two requests, one with body `AAAAA45` and one with an empty body, while our hypothetical buggy proxy will interpret it as a single request, with body `AAAAXX20\\r\\n\\r\\nGET /two ...`. And any time two HTTP processors both accept the same string of bytes but interpret them differently, you have the conditions for a \"request smuggling\" attack. For example, if `/two` is a dangerous endpoint and the job of the reverse proxy is to stop requests from getting there, then an attacker could use a bytestream like the above to circumvent this protection.\n\nEven worse, if our buggy reverse proxy receives two requests from different users:\n\n```\nGET /one HTTP/1.1\nHost: localhost\nTransfer-Encoding: chunked\n\n5\nAAAAAXX999\n0\n```\n\n```\nGET /two HTTP/1.1\nHost: localhost\nCookie: SESSION_KEY=abcdef...\n```\n\n...it will consider the first request to be complete and valid, and send both on to the h11-based web server over the same socket. The server will then see the two concatenated requests, and interpret them as _one_ request to `/one` whose body includes `/two`'s session key, potentially allowing one user to steal another's credentials.\n\n### Patches\n\nFixed in h11 0.15.0.\n\n### Workarounds\n\nSince exploitation requires the combination of buggy h11 with a buggy (reverse) proxy, fixing either component is sufficient to mitigate this issue.\n\n### Credits\n\nReported by Jeppe Bonde Weikop on 2025-01-09.",
+              "id": "GHSA-vqfr-h8mv-ghfj",
+              "modified": "2026-10-27T16:45:03.535584040Z",
+              "published": "2025-04-24T16:07:56Z",
+              "references": [
+                {
+                  "type": "WEB",
+                  "url": "https://github.com/python-hyper/h11/security/advisories/GHSA-vqfr-h8mv-ghfj"
+                },
+                {
+                  "type": "ADVISORY",
+                  "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-43859"
+                },
+                {
+                  "type": "WEB",
+                  "url": "https://github.com/python-hyper/h11/commit/114803a29ce50116dc47951c690ad4892b1a36ed"
+                },
+                {
+                  "type": "WEB",
+                  "url": "https://github.com/pypa/advisory-database/tree/main/vulns/h11/PYSEC-2026-348.yaml"
+                },
+                {
+                  "type": "PACKAGE",
+                  "url": "https://github.com/python-hyper/h11"
+                },
+                {
+                  "type": "WEB",
+                  "url": "https://pypi.org/project/h11"
+                }
+              ],
+              "schema_version": "1.9.2",
+              "severity": [
+                {
+                  "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+                  "type": "CVSS_V3"
+                }
+              ],
+              "summary": "h11 accepts some malformed Chunked-Encoding bodies"
+            }
+          ]
+        },
+        {
+          "package": {
+            "name": "idna",
+            "version": "3.6",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/idna@3.6"
+          },
+          "groups": [
+            {
+              "ids": [
+                "PYSEC-2024-60",
+                "GHSA-jjg7-2v4v-x38h"
+              ],
+              "aliases": [
+                "CVE-2024-3651",
+                "GHSA-jjg7-2v4v-x38h",
+                "PYSEC-2024-60"
+              ],
+              "max_severity": "7.5"
+            },
+            {
+              "ids": [
+                "PYSEC-2026-215",
+                "GHSA-65pc-fj4g-8rjx"
+              ],
+              "aliases": [
+                "CVE-2026-45409",
+                "GHSA-65pc-fj4g-8rjx",
+                "PYSEC-2026-215"
+              ],
+              "max_severity": "6.9"
+            }
+          ],
+          "vulnerabilities": [
+            {
+              "affected": [
+                {
+                  "database_specific": {
+                    "source": "https://github.com/pypa/advisory-database/blob/main/vulns/idna/PYSEC-2024-60.yaml"
+                  },
+                  "package": {
+                    "ecosystem": "PyPI",
+                    "name": "idna",
+                    "purl": "pkg:pypi/idna"
+                  },
+                  "ranges": [
+                    {
+                      "events": [
+                        {
+                          "introduced": "0"
+                        },
+                        {
+                          "fixed": "1d365e17e10d72d0b7876316fc7b9ca0eebdd38d"
+                        }
+                      ],
+                      "repo": "https://github.com/kjd/idna",
+                      "type": "GIT"
+                    },
+                    {
+                      "events": [
+                        {
+                          "introduced": "0.1"
+                        },
+                        {
+                          "fixed": "3.7"
+                        }
+                      ],
+                      "type": "ECOSYSTEM"
+                    }
+                  ],
+                  "versions": [
+                    "0.1",
+                    "0.2",
+                    "0.3",
+                    "0.4",
+                    "0.5",
+                    "0.6",
+                    "0.7",
+                    "0.8",
+                    "0.9",
+                    "1.0",
+                    "1.1",
+                    "2.0",
+                    "2.1",
+                    "2.10",
+                    "2.2",
+                    "2.3",
+                    "2.4",
+                    "2.5",
+                    "2.6",
+                    "2.7",
+                    "2.8",
+                    "2.9",
+                    "3.0",
+                    "3.1",
+                    "3.2",
+                    "3.3",
+                    "3.4",
+                    "3.5",
+                    "3.6",
+                    "v3.3",
+                    "v3.2",
+                    "v3.1",
+                    "v3.0",
+                    "v2.10",
+                    "v2.9",
+                    "v2.8",
+                    "v2.7",
+                    "v2.6",
+                    "v2.5",
+                    "v2.4",
+                    "v2.3",
+                    "v2.2",
+                    "v2.1",
+                    "v2.0",
+                    "v1.1",
+                    "v1.0",
+                    "v0.9",
+                    "v0.8",
+                    "v0.7",
+                    "v0.6",
+                    "v0.5",
+                    "v0.4",
+                    "v0.3",
+                    "v0.2"
+                  ]
+                }
+              ],
+              "aliases": [
+                "CVE-2024-3651",
+                "GHSA-jjg7-2v4v-x38h"
+              ],
+              "details": "A vulnerability was identified in the kjd/idna library, specifically within the `idna.encode()` function, affecting version 3.6. The issue arises from the function's handling of crafted input strings, which can lead to quadratic complexity and consequently, a denial of service condition. This vulnerability is triggered by a crafted input that causes the `idna.encode()` function to process the input with considerable computational load, significantly increasing the processing time in a quadratic manner relative to the input size.",
+              "id": "PYSEC-2024-60",
+              "modified": "2026-06-10T17:01:21.102419358Z",
+              "published": "2024-07-07T18:15:00Z",
+              "references": [
+                {
+                  "type": "EVIDENCE",
+                  "url": "https://huntr.com/bounties/93d78d07-d791-4b39-a845-cbfabc44aadb"
+                },
+                {
+                  "type": "FIX",
+                  "url": "https://huntr.com/bounties/93d78d07-d791-4b39-a845-cbfabc44aadb"
+                },
+                {
+                  "type": "FIX",
+                  "url": "https://github.com/kjd/idna/commit/1d365e17e10d72d0b7876316fc7b9ca0eebdd38d"
+                },
+                {
+                  "type": "ADVISORY",
+                  "url": "https://github.com/advisories/GHSA-jjg7-2v4v-x38h"
+                }
+              ],
+              "schema_version": "1.7.5",
+              "severity": [
+                {
+                  "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+                  "type": "CVSS_V3"
+                }
+              ]
+            },
+            {
+              "affected": [
+                {
+                  "database_specific": {
+                    "source": "https://github.com/pypa/advisory-database/blob/main/vulns/idna/PYSEC-2026-215.yaml"
+                  },
+                  "ecosystem_specific": {},
+                  "package": {
+                    "ecosystem": "PyPI",
+                    "name": "idna",
+                    "purl": "pkg:pypi/idna"
+                  },
+                  "ranges": [
+                    {
+                      "events": [
+                        {
+                          "introduced": "0"
+                        },
+                        {
+                          "fixed": "3.15"
+                        }
+                      ],
+                      "type": "ECOSYSTEM"
+                    }
+                  ],
+                  "versions": [
+                    "0.1",
+                    "0.2",
+                    "0.3",
+                    "0.4",
+                    "0.5",
+                    "0.6",
+                    "0.7",
+                    "0.8",
+                    "0.9",
+                    "1.0",
+                    "1.1",
+                    "2.0",
+                    "2.1",
+                    "2.10",
+                    "2.2",
+                    "2.3",
+                    "2.4",
+                    "2.5",
+                    "2.6",
+                    "2.7",
+                    "2.8",
+                    "2.9",
+                    "3.0",
+                    "3.1",
+                    "3.10",
+                    "3.11",
+                    "3.12",
+                    "3.13",
+                    "3.14",
+                    "3.2",
+                    "3.3",
+                    "3.4",
+                    "3.5",
+                    "3.6",
+                    "3.7",
+                    "3.8",
+                    "3.9"
+                  ]
+                }
+              ],
+              "aliases": [
+                "CVE-2026-45409",
+                "GHSA-65pc-fj4g-8rjx"
+              ],
+              "details": "Internationalized Domain Names in Applications (IDNA) for Python provides support for Internationalized Domain Names in Applications (IDNA) and Unicode IDNA Compatibility Processing. In versions prior to 3.15, payloads such as `\"\\u0660\" * N` or `\"\\u30fb\" * N + \"\\u6f22\"` utilize the `valid_contexto` function prior to length rejection, and for high values of `N` will take a long time to process. This is the same issue as CVE-2024-3651, however the original remediation in 2024 was not a complete fix. A specially crafted argument to the `idna.encode()` function could consume significant resources. This may lead to a denial-of-service. Starting in version 3.14, the function rejects long inputs as soon as practicable prior to any further processing to minimize resource consumption. In version 3.15, this approach was extended to lesser used alternate functions (i.e. per-label conversions and codec support). A workaround is available. Domain names cannot exceed 253 characters in length. If this length limit is enforced prior to passing the domain to the `idna.encode()` function, it should no longer consume significant resources. This is triggered by arbitrarily large inputs that would not occur in normal usage, but may be passed to the library assuming there is no preliminary input validation by the higher-level application.",
+              "id": "PYSEC-2026-215",
+              "modified": "2026-06-16T16:15:04.639265054Z",
+              "published": "2026-06-05T23:16:43.343Z",
+              "references": [
+                {
+                  "type": "ADVISORY",
+                  "url": "https://github.com/kjd/idna/security/advisories/GHSA-65pc-fj4g-8rjx"
+                }
+              ],
+              "schema_version": "1.7.5",
+              "severity": [
+                {
+                  "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L",
+                  "type": "CVSS_V3"
+                }
+              ]
+            },
+            {
+              "affected": [
+                {
+                  "database_specific": {
+                    "source": "https://github.com/github/advisory-database/blob/main/advisories/github-reviewed/2026/05/GHSA-65pc-fj4g-8rjx/GHSA-65pc-fj4g-8rjx.json"
+                  },
+                  "package": {
+                    "ecosystem": "PyPI",
+                    "name": "idna",
+                    "purl": "pkg:pypi/idna"
+                  },
+                  "ranges": [
+                    {
+                      "events": [
+                        {
+                          "introduced": "0"
+                        },
+                        {
+                          "fixed": "3.15"
+                        }
+                      ],
+                      "type": "ECOSYSTEM"
+                    }
+                  ],
+                  "versions": [
+                    "0.1",
+                    "0.2",
+                    "0.3",
+                    "0.4",
+                    "0.5",
+                    "0.6",
+                    "0.7",
+                    "0.8",
+                    "0.9",
+                    "1.0",
+                    "1.1",
+                    "2.0",
+                    "2.1",
+                    "2.10",
+                    "2.2",
+                    "2.3",
+                    "2.4",
+                    "2.5",
+                    "2.6",
+                    "2.7",
+                    "2.8",
+                    "2.9",
+                    "3.0",
+                    "3.1",
+                    "3.10",
+                    "3.11",
+                    "3.12",
+                    "3.13",
+                    "3.14",
+                    "3.2",
+                    "3.3",
+                    "3.4",
+                    "3.5",
+                    "3.6",
+                    "3.7",
+                    "3.8",
+                    "3.9"
+                  ]
+                }
+              ],
+              "aliases": [
+                "CVE-2026-45409",
+                "PYSEC-2026-215"
+              ],
+              "database_specific": {
+                "cwe_ids": [
+                  "CWE-1333"
+                ],
+                "github_reviewed": true,
+                "github_reviewed_at": "2026-05-19T14:34:32Z",
+                "nvd_published_at": "2026-06-05T23:16:43Z",
+                "severity": "MODERATE"
+              },
+              "details": "This is the same issue as CVE-2024-3651, however the original remediation in 2024 was not a complete fix. Payloads such as `\"\\u0660\" * N` or `\"\\u30fb\" * N + \"\\u6f22\"` utilize the `valid_contexto` function prior to length rejection, and for high values of `N` will take a long time to process.\n\n### Impact\nA specially crafted argument to the `idna.encode()` function could consume significant resources. This may lead to a denial-of-service.\n\n### Patches\nStarting in version 3.14, the function rejects long inputs as soon as practicable prior to any further processing to minimize resource consumption. In version 3.15, this approach was extended to lesser used alternate functions (i.e. per-label conversions and codec support).\n\n### Workarounds\nDomain names cannot exceed 253 characters in length, if this length limit is enforced prior to passing the domain to the `idna.encode()` function it should no longer consume significant resources. This is triggered by arbitrarily large inputs that would not occur in normal usage, but may be passed to the library assuming there is no preliminary input validation by the higher-level application.",
+              "id": "GHSA-65pc-fj4g-8rjx",
+              "modified": "2026-09-10T03:50:45.700124422Z",
+              "published": "2026-05-19T14:34:32Z",
+              "references": [
+                {
+                  "type": "WEB",
+                  "url": "https://github.com/kjd/idna/security/advisories/GHSA-65pc-fj4g-8rjx"
+                },
+                {
+                  "type": "ADVISORY",
+                  "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-45409"
+                },
+                {
+                  "type": "PACKAGE",
+                  "url": "https://github.com/kjd/idna"
+                },
+                {
+                  "type": "WEB",
+                  "url": "https://github.com/pypa/advisory-database/tree/main/vulns/idna/PYSEC-2026-215.yaml"
+                }
+              ],
+              "schema_version": "1.9.0",
+              "severity": [
+                {
+                  "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L",
+                  "type": "CVSS_V3"
+                },
+                {
+                  "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N",
+                  "type": "CVSS_V4"
+                }
+              ],
+              "summary": "Internationalized Domain Names in Applications (IDNA): Specially crafted inputs to idna.encode() can bypass CVE-2024-3651 fix"
+            },
+            {
+              "affected": [
+                {
+                  "database_specific": {
+                    "source": "https://github.com/github/advisory-database/blob/main/advisories/github-reviewed/2024/04/GHSA-jjg7-2v4v-x38h/GHSA-jjg7-2v4v-x38h.json"
+                  },
+                  "package": {
+                    "ecosystem": "PyPI",
+                    "name": "idna",
+                    "purl": "pkg:pypi/idna"
+                  },
+                  "ranges": [
+                    {
+                      "events": [
+                        {
+                          "introduced": "0"
+                        },
+                        {
+                          "fixed": "3.7"
+                        }
+                      ],
+                      "type": "ECOSYSTEM"
+                    }
+                  ],
+                  "versions": [
+                    "0.1",
+                    "0.2",
+                    "0.3",
+                    "0.4",
+                    "0.5",
+                    "0.6",
+                    "0.7",
+                    "0.8",
+                    "0.9",
+                    "1.0",
+                    "1.1",
+                    "2.0",
+                    "2.1",
+                    "2.10",
+                    "2.2",
+                    "2.3",
+                    "2.4",
+                    "2.5",
+                    "2.6",
+                    "2.7",
+                    "2.8",
+                    "2.9",
+                    "3.0",
+                    "3.1",
+                    "3.2",
+                    "3.3",
+                    "3.4",
+                    "3.5",
+                    "3.6"
+                  ]
+                }
+              ],
+              "aliases": [
+                "CVE-2024-3651",
+                "PYSEC-2024-60"
+              ],
+              "database_specific": {
+                "cwe_ids": [
+                  "CWE-1333",
+                  "CWE-400"
+                ],
+                "github_reviewed": true,
+                "github_reviewed_at": "2024-04-11T21:32:40Z",
+                "nvd_published_at": "2024-07-07T18:15:09Z",
+                "severity": "MODERATE"
+              },
+              "details": "### Impact\nA specially crafted argument to the `idna.encode()` function could consume significant resources. This may lead to a denial-of-service.\n\n### Patches\nThe function has been refined to reject such strings without the associated resource consumption in version 3.7.\n\n### Workarounds\nDomain names cannot exceed 253 characters in length, if this length limit is enforced prior to passing the domain to the `idna.encode()` function it should no longer consume significant resources. This is triggered by arbitrarily large inputs that would not occur in normal usage, but may be passed to the library assuming there is no preliminary input validation by the higher-level application.\n\n### References\n* https://huntr.com/bounties/93d78d07-d791-4b39-a845-cbfabc44aadb",
+              "id": "GHSA-jjg7-2v4v-x38h",
+              "modified": "2026-09-10T03:50:12.774088619Z",
+              "published": "2024-04-11T21:32:40Z",
+              "references": [
+                {
+                  "type": "WEB",
+                  "url": "https://github.com/kjd/idna/security/advisories/GHSA-jjg7-2v4v-x38h"
+                },
+                {
+                  "type": "ADVISORY",
+                  "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-3651"
+                },
+                {
+                  "type": "WEB",
+                  "url": "https://github.com/kjd/idna/commit/1d365e17e10d72d0b7876316fc7b9ca0eebdd38d"
+                },
+                {
+                  "type": "PACKAGE",
+                  "url": "https://github.com/kjd/idna"
+                },
+                {
+                  "type": "WEB",
+                  "url": "https://github.com/pypa/advisory-database/tree/main/vulns/idna/PYSEC-2024-60.yaml"
+                },
+                {
+                  "type": "WEB",
+                  "url": "https://huntr.com/bounties/93d78d07-d791-4b39-a845-cbfabc44aadb"
+                },
+                {
+                  "type": "WEB",
+                  "url": "https://lists.debian.org/debian-lts-announce/2024/05/msg00006.html"
+                },
+                {
+                  "type": "WEB",
+                  "url": "https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/4YQUPYH3SVZ5GFF2CDQ55FCM575AZTF2"
+                },
+                {
+                  "type": "WEB",
+                  "url": "https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/F2S5E23N6E52S46KGNYTDFB75LOC4N4D"
+                },
+                {
+                  "type": "WEB",
+                  "url": "https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/S5IDLLD2IKSIVRBSLB34WTSYGLMWUFWF"
+                },
+                {
+                  "type": "WEB",
+                  "url": "https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/ULSC7HBJKXB3BZV367WM5BR6DFEC4Z43"
+                }
+              ],
+              "schema_version": "1.9.0",
+              "severity": [
+                {
+                  "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+                  "type": "CVSS_V3"
+                },
+                {
+                  "score": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+                  "type": "CVSS_V4"
+                }
+              ],
+              "summary": "Internationalized Domain Names in Applications (IDNA) vulnerable to denial of service from specially crafted inputs to idna.encode"
+            }
+          ]
+        },
+        {
+          "package": {
+            "name": "pygments",
+            "version": "2.19.2",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/pygments@2.19.2"
+          },
+          "groups": [
+            {
+              "ids": [
+                "PYSEC-2026-2987",
+                "GHSA-5239-wwwm-4pmq"
+              ],
+              "aliases": [
+                "CVE-2026-4539",
+                "GHSA-5239-wwwm-4pmq",
+                "PYSEC-2026-2987"
+              ],
+              "max_severity": "3.3"
+            }
+          ],
+          "vulnerabilities": [
+            {
+              "affected": [
+                {
+                  "database_specific": {
+                    "source": "https://github.com/pypa/advisory-database/blob/main/vulns/pygments/PYSEC-2026-2987.yaml"
+                  },
+                  "package": {
+                    "ecosystem": "PyPI",
+                    "name": "pygments",
+                    "purl": "pkg:pypi/pygments"
+                  },
+                  "ranges": [
+                    {
+                      "events": [
+                        {
+                          "introduced": "0"
+                        },
+                        {
+                          "fixed": "2.20.0"
+                        }
+                      ],
+                      "type": "ECOSYSTEM"
+                    }
+                  ],
+                  "versions": [
+                    "0.10",
+                    "0.11",
+                    "0.11.1",
+                    "0.5",
+                    "0.5.1",
+                    "0.6",
+                    "0.7",
+                    "0.7.1",
+                    "0.8",
+                    "0.8.1",
+                    "0.9",
+                    "1.0",
+                    "1.1",
+                    "1.1.1",
+                    "1.2",
+                    "1.2.1",
+                    "1.2.2",
+                    "1.3",
+                    "1.3.1",
+                    "1.4",
+                    "1.5",
+                    "1.6",
+                    "1.6rc1",
+                    "2.0",
+                    "2.0.1",
+                    "2.0.2",
+                    "2.0rc1",
+                    "2.1",
+                    "2.1.1",
+                    "2.1.2",
+                    "2.1.3",
+                    "2.10.0",
+                    "2.11.0",
+                    "2.11.1",
+                    "2.11.2",
+                    "2.12.0",
+                    "2.13.0",
+                    "2.14.0",
+                    "2.15.0",
+                    "2.15.1",
+                    "2.16.0",
+                    "2.16.1",
+                    "2.17.0",
+                    "2.17.1",
+                    "2.17.2",
+                    "2.18.0",
+                    "2.19.0",
+                    "2.19.1",
+                    "2.19.2",
+                    "2.2.0",
+                    "2.3.0",
+                    "2.3.1",
+                    "2.4.0",
+                    "2.4.1",
+                    "2.4.2",
+                    "2.5.1",
+                    "2.5.2",
+                    "2.6.0",
+                    "2.6.1",
+                    "2.7.0",
+                    "2.7.1",
+                    "2.7.2",
+                    "2.7.3",
+                    "2.7.4",
+                    "2.8.0",
+                    "2.8.1",
+                    "2.9.0"
+                  ]
+                }
+              ],
+              "aliases": [
+                "CVE-2026-4539",
+                "GHSA-5239-wwwm-4pmq"
+              ],
+              "details": "A security flaw has been discovered in pygments before 2.20.0. The impacted element is the function AdlLexer of the file pygments/lexers/archetype.py. The manipulation results in inefficient regular expression complexity. The attack is only possible with local access. The exploit has been released to the public and may be used for attacks. The project was informed of the problem early through an issue report but has not responded yet.",
+              "id": "PYSEC-2026-2987",
+              "modified": "2026-07-13T16:32:42.870544840Z",
+              "published": "2026-07-13T14:36:44.333679Z",
+              "references": [
+                {
+                  "type": "ADVISORY",
+                  "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-4539"
+                },
+                {
+                  "type": "WEB",
+                  "url": "https://github.com/pygments/pygments/issues/3058"
+                },
+                {
+                  "type": "WEB",
+                  "url": "https://github.com/pygments/pygments/pull/3064"
+                },
+                {
+                  "type": "WEB",
+                  "url": "https://github.com/pygments/pygments/commit/24b8aa76c6cd6d70f39c6dd605cce319c98e2ccc"
+                },
+                {
+                  "type": "PACKAGE",
+                  "url": "https://github.com/pygments/pygments"
+                },
+                {
+                  "type": "WEB",
+                  "url": "https://github.com/pygments/pygments/releases/tag/2.20.0"
+                },
+                {
+                  "type": "WEB",
+                  "url": "https://vuldb.com/?ctiid.352327"
+                },
+                {
+                  "type": "WEB",
+                  "url": "https://vuldb.com/?id.352327"
+                },
+                {
+                  "type": "WEB",
+                  "url": "https://vuldb.com/?submit.774685"
+                },
+                {
+                  "type": "PACKAGE",
+                  "url": "https://pypi.org/project/pygments"
+                },
+                {
+                  "type": "ADVISORY",
+                  "url": "https://github.com/advisories/GHSA-5239-wwwm-4pmq"
+                }
+              ],
+              "schema_version": "1.7.5",
+              "severity": [
+                {
+                  "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L",
+                  "type": "CVSS_V3"
+                },
+                {
+                  "score": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N/E:P",
+                  "type": "CVSS_V4"
+                }
+              ],
+              "summary": "Pygments has Regular Expression Denial of Service (ReDoS) due to Inefficient Regex for GUID Matching"
+            },
+            {
+              "affected": [
+                {
+                  "database_specific": {
+                    "source": "https://github.com/github/advisory-database/blob/main/advisories/github-reviewed/2026/03/GHSA-5239-wwwm-4pmq/GHSA-5239-wwwm-4pmq.json"
+                  },
+                  "package": {
+                    "ecosystem": "PyPI",
+                    "name": "pygments",
+                    "purl": "pkg:pypi/pygments"
+                  },
+                  "ranges": [
+                    {
+                      "events": [
+                        {
+                          "introduced": "0"
+                        },
+                        {
+                          "fixed": "2.20.0"
+                        }
+                      ],
+                      "type": "ECOSYSTEM"
+                    }
+                  ],
+                  "versions": [
+                    "0.10",
+                    "0.11",
+                    "0.11.1",
+                    "0.5",
+                    "0.5.1",
+                    "0.6",
+                    "0.7",
+                    "0.7.1",
+                    "0.8",
+                    "0.8.1",
+                    "0.9",
+                    "1.0",
+                    "1.1",
+                    "1.1.1",
+                    "1.2",
+                    "1.2.1",
+                    "1.2.2",
+                    "1.3",
+                    "1.3.1",
+                    "1.4",
+                    "1.5",
+                    "1.6",
+                    "1.6rc1",
+                    "2.0",
+                    "2.0.1",
+                    "2.0.2",
+                    "2.0rc1",
+                    "2.1",
+                    "2.1.1",
+                    "2.1.2",
+                    "2.1.3",
+                    "2.10.0",
+                    "2.11.0",
+                    "2.11.1",
+                    "2.11.2",
+                    "2.12.0",
+                    "2.13.0",
+                    "2.14.0",
+                    "2.15.0",
+                    "2.15.1",
+                    "2.16.0",
+                    "2.16.1",
+                    "2.17.0",
+                    "2.17.1",
+                    "2.17.2",
+                    "2.18.0",
+                    "2.19.0",
+                    "2.19.1",
+                    "2.19.2",
+                    "2.2.0",
+                    "2.3.0",
+                    "2.3.1",
+                    "2.4.0",
+                    "2.4.1",
+                    "2.4.2",
+                    "2.5.1",
+                    "2.5.2",
+                    "2.6.0",
+                    "2.6.1",
+                    "2.7.0",
+                    "2.7.1",
+                    "2.7.2",
+                    "2.7.3",
+                    "2.7.4",
+                    "2.8.0",
+                    "2.8.1",
+                    "2.9.0"
+                  ]
+                }
+              ],
+              "aliases": [
+                "CVE-2026-4539",
+                "PYSEC-2026-2987"
+              ],
+              "database_specific": {
+                "cwe_ids": [
+                  "CWE-1333",
+                  "CWE-400"
+                ],
+                "github_reviewed": true,
+                "github_reviewed_at": "2026-03-24T20:33:39Z",
+                "nvd_published_at": "2026-03-22T06:16:20Z",
+                "severity": "LOW"
+              },
+              "details": "A security flaw has been discovered in pygments before 2.20.0. The impacted element is the function AdlLexer of the file pygments/lexers/archetype.py. The manipulation results in inefficient regular expression complexity. The attack is only possible with local access. The exploit has been released to the public and may be used for attacks. The project was informed of the problem early through an issue report but has not responded yet.",
+              "id": "GHSA-5239-wwwm-4pmq",
+              "modified": "2026-09-10T03:50:59.780634752Z",
+              "published": "2026-03-22T06:30:15Z",
+              "references": [
+                {
+                  "type": "ADVISORY",
+                  "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-4539"
+                },
+                {
+                  "type": "WEB",
+                  "url": "https://github.com/pygments/pygments/issues/3058"
+                },
+                {
+                  "type": "WEB",
+                  "url": "https://github.com/pygments/pygments/pull/3064"
+                },
+                {
+                  "type": "WEB",
+                  "url": "https://github.com/pygments/pygments/commit/24b8aa76c6cd6d70f39c6dd605cce319c98e2ccc"
+                },
+                {
+                  "type": "PACKAGE",
+                  "url": "https://github.com/pygments/pygments"
+                },
+                {
+                  "type": "WEB",
+                  "url": "https://github.com/pygments/pygments/releases/tag/2.20.0"
+                },
+                {
+                  "type": "WEB",
+                  "url": "https://vuldb.com/?ctiid.352327"
+                },
+                {
+                  "type": "WEB",
+                  "url": "https://vuldb.com/?id.352327"
+                },
+                {
+                  "type": "WEB",
+                  "url": "https://vuldb.com/?submit.774685"
+                }
+              ],
+              "schema_version": "1.9.0",
+              "severity": [
+                {
+                  "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L",
+                  "type": "CVSS_V3"
+                },
+                {
+                  "score": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N/E:P",
+                  "type": "CVSS_V4"
+                }
+              ],
+              "summary": "Pygments has Regular Expression Denial of Service (ReDoS) due to Inefficient Regex for GUID Matching"
+            }
+          ]
+        },
+        {
+          "package": {
+            "name": "pytest",
+            "version": "8.4.1",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/pytest@8.4.1"
+          },
+          "groups": [
+            {
+              "ids": [
+                "PYSEC-2026-1845",
+                "GHSA-6w46-j5rx-g56g"
+              ],
+              "aliases": [
+                "CVE-2025-71176",
+                "GHSA-6w46-j5rx-g56g",
+                "PYSEC-2026-1845"
+              ],
+              "max_severity": "6.8"
+            }
+          ],
+          "vulnerabilities": [
+            {
+              "affected": [
+                {
+                  "database_specific": {
+                    "source": "https://github.com/pypa/advisory-database/blob/main/vulns/pytest/PYSEC-2026-1845.yaml"
+                  },
+                  "package": {
+                    "ecosystem": "PyPI",
+                    "name": "pytest",
+                    "purl": "pkg:pypi/pytest"
+                  },
+                  "ranges": [
+                    {
+                      "events": [
+                        {
+                          "introduced": "0"
+                        },
+                        {
+                          "fixed": "9.0.3"
+                        }
+                      ],
+                      "type": "ECOSYSTEM"
+                    }
+                  ],
+                  "versions": [
+                    "2.0.0",
+                    "2.0.1",
+                    "2.0.2",
+                    "2.0.3",
+                    "2.1.0",
+                    "2.1.1",
+                    "2.1.2",
+                    "2.1.3",
+                    "2.2.0",
+                    "2.2.1",
+                    "2.2.2",
+                    "2.2.3",
+                    "2.2.4",
+                    "2.3.0",
+                    "2.3.1",
+                    "2.3.2",
+                    "2.3.3",
+                    "2.3.4",
+                    "2.3.5",
+                    "2.4.0",
+                    "2.4.1",
+                    "2.4.2",
+                    "2.5.0",
+                    "2.5.1",
+                    "2.5.2",
+                    "2.6.0",
+                    "2.6.1",
+                    "2.6.2",
+                    "2.6.3",
+                    "2.6.4",
+                    "2.7.0",
+                    "2.7.1",
+                    "2.7.2",
+                    "2.7.3",
+                    "2.8.0",
+                    "2.8.1",
+                    "2.8.2",
+                    "2.8.3",
+                    "2.8.4",
+                    "2.8.5",
+                    "2.8.6",
+                    "2.8.7",
+                    "2.9.0",
+                    "2.9.1",
+                    "2.9.2",
+                    "3.0.0",
+                    "3.0.1",
+                    "3.0.2",
+                    "3.0.3",
+                    "3.0.4",
+                    "3.0.5",
+                    "3.0.6",
+                    "3.0.7",
+                    "3.1.0",
+                    "3.1.1",
+                    "3.1.2",
+                    "3.1.3",
+                    "3.10.0",
+                    "3.10.1",
+                    "3.2.0",
+                    "3.2.1",
+                    "3.2.2",
+                    "3.2.3",
+                    "3.2.4",
+                    "3.2.5",
+                    "3.3.0",
+                    "3.3.1",
+                    "3.3.2",
+                    "3.4.0",
+                    "3.4.1",
+                    "3.4.2",
+                    "3.5.0",
+                    "3.5.1",
+                    "3.6.0",
+                    "3.6.1",
+                    "3.6.2",
+                    "3.6.3",
+                    "3.6.4",
+                    "3.7.0",
+                    "3.7.1",
+                    "3.7.2",
+                    "3.7.3",
+                    "3.7.4",
+                    "3.8.0",
+                    "3.8.1",
+                    "3.8.2",
+                    "3.9.1",
+                    "3.9.2",
+                    "3.9.3",
+                    "4.0.0",
+                    "4.0.1",
+                    "4.0.2",
+                    "4.1.0",
+                    "4.1.1",
+                    "4.2.0",
+                    "4.2.1",
+                    "4.3.0",
+                    "4.3.1",
+                    "4.4.0",
+                    "4.4.1",
+                    "4.4.2",
+                    "4.5.0",
+                    "4.6.0",
+                    "4.6.1",
+                    "4.6.10",
+                    "4.6.11",
+                    "4.6.2",
+                    "4.6.3",
+                    "4.6.4",
+                    "4.6.5",
+                    "4.6.6",
+                    "4.6.7",
+                    "4.6.8",
+                    "4.6.9",
+                    "5.0.0",
+                    "5.0.1",
+                    "5.1.0",
+                    "5.1.1",
+                    "5.1.2",
+                    "5.1.3",
+                    "5.2.0",
+                    "5.2.1",
+                    "5.2.2",
+                    "5.2.3",
+                    "5.2.4",
+                    "5.3.0",
+                    "5.3.1",
+                    "5.3.2",
+                    "5.3.3",
+                    "5.3.4",
+                    "5.3.5",
+                    "5.4.0",
+                    "5.4.1",
+                    "5.4.2",
+                    "5.4.3",
+                    "6.0.0",
+                    "6.0.0rc1",
+                    "6.0.1",
+                    "6.0.2",
+                    "6.1.0",
+                    "6.1.1",
+                    "6.1.2",
+                    "6.2.0",
+                    "6.2.1",
+                    "6.2.2",
+                    "6.2.3",
+                    "6.2.4",
+                    "6.2.5",
+                    "7.0.0",
+                    "7.0.0rc1",
+                    "7.0.1",
+                    "7.1.0",
+                    "7.1.1",
+                    "7.1.2",
+                    "7.1.3",
+                    "7.2.0",
+                    "7.2.1",
+                    "7.2.2",
+                    "7.3.0",
+                    "7.3.1",
+                    "7.3.2",
+                    "7.4.0",
+                    "7.4.1",
+                    "7.4.2",
+                    "7.4.3",
+                    "7.4.4",
+                    "8.0.0",
+                    "8.0.0rc1",
+                    "8.0.0rc2",
+                    "8.0.1",
+                    "8.0.2",
+                    "8.1.0",
+                    "8.1.1",
+                    "8.1.2",
+                    "8.2.0",
+                    "8.2.1",
+                    "8.2.2",
+                    "8.3.0",
+                    "8.3.1",
+                    "8.3.2",
+                    "8.3.3",
+                    "8.3.4",
+                    "8.3.5",
+                    "8.4.0",
+                    "8.4.1",
+                    "8.4.2",
+                    "9.0.0",
+                    "9.0.1",
+                    "9.0.2"
+                  ]
+                }
+              ],
+              "aliases": [
+                "CVE-2025-71176",
+                "GHSA-6w46-j5rx-g56g"
+              ],
+              "details": "pytest through 9.0.2 on UNIX relies on directories with the `/tmp/pytest-of-{user}` name pattern, which allows local users to cause a denial of service or possibly gain privileges.",
+              "id": "PYSEC-2026-1845",
+              "modified": "2026-07-07T17:47:51.848748359Z",
+              "published": "2026-07-07T16:03:19.758250Z",
+              "references": [
+                {
+                  "type": "ADVISORY",
+                  "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-71176"
+                },
+                {
+                  "type": "WEB",
+                  "url": "https://github.com/pytest-dev/pytest/issues/13669"
+                },
+                {
+                  "type": "WEB",
+                  "url": "https://github.com/pytest-dev/pytest/pull/14343"
+                },
+                {
+                  "type": "WEB",
+                  "url": "https://github.com/pytest-dev/pytest/commit/95d8423bd24992deea5b9df32555fa1741679e2c"
+                },
+                {
+                  "type": "PACKAGE",
+                  "url": "https://github.com/pytest-dev/pytes"
+                },
+                {
+                  "type": "WEB",
+                  "url": "https://github.com/pytest-dev/pytest/releases/tag/9.0.3"
+                },
+                {
+                  "type": "WEB",
+                  "url": "https://www.openwall.com/lists/oss-security/2026/01/21/5"
+                },
+                {
+                  "type": "PACKAGE",
+                  "url": "https://pypi.org/project/pytest"
+                },
+                {
+                  "type": "ADVISORY",
+                  "url": "https://github.com/advisories/GHSA-6w46-j5rx-g56g"
+                }
+              ],
+              "schema_version": "1.7.5",
+              "severity": [
+                {
+                  "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:L",
+                  "type": "CVSS_V3"
+                }
+              ],
+              "summary": "pytest has vulnerable tmpdir handling"
+            },
+            {
+              "affected": [
+                {
+                  "database_specific": {
+                    "source": "https://github.com/github/advisory-database/blob/main/advisories/github-reviewed/2026/01/GHSA-6w46-j5rx-g56g/GHSA-6w46-j5rx-g56g.json"
+                  },
+                  "package": {
+                    "ecosystem": "PyPI",
+                    "name": "pytest",
+                    "purl": "pkg:pypi/pytest"
+                  },
+                  "ranges": [
+                    {
+                      "events": [
+                        {
+                          "introduced": "0"
+                        },
+                        {
+                          "fixed": "9.0.3"
+                        }
+                      ],
+                      "type": "ECOSYSTEM"
+                    }
+                  ],
+                  "versions": [
+                    "2.0.0",
+                    "2.0.1",
+                    "2.0.2",
+                    "2.0.3",
+                    "2.1.0",
+                    "2.1.1",
+                    "2.1.2",
+                    "2.1.3",
+                    "2.2.0",
+                    "2.2.1",
+                    "2.2.2",
+                    "2.2.3",
+                    "2.2.4",
+                    "2.3.0",
+                    "2.3.1",
+                    "2.3.2",
+                    "2.3.3",
+                    "2.3.4",
+                    "2.3.5",
+                    "2.4.0",
+                    "2.4.1",
+                    "2.4.2",
+                    "2.5.0",
+                    "2.5.1",
+                    "2.5.2",
+                    "2.6.0",
+                    "2.6.1",
+                    "2.6.2",
+                    "2.6.3",
+                    "2.6.4",
+                    "2.7.0",
+                    "2.7.1",
+                    "2.7.2",
+                    "2.7.3",
+                    "2.8.0",
+                    "2.8.1",
+                    "2.8.2",
+                    "2.8.3",
+                    "2.8.4",
+                    "2.8.5",
+                    "2.8.6",
+                    "2.8.7",
+                    "2.9.0",
+                    "2.9.1",
+                    "2.9.2",
+                    "3.0.0",
+                    "3.0.1",
+                    "3.0.2",
+                    "3.0.3",
+                    "3.0.4",
+                    "3.0.5",
+                    "3.0.6",
+                    "3.0.7",
+                    "3.1.0",
+                    "3.1.1",
+                    "3.1.2",
+                    "3.1.3",
+                    "3.10.0",
+                    "3.10.1",
+                    "3.2.0",
+                    "3.2.1",
+                    "3.2.2",
+                    "3.2.3",
+                    "3.2.4",
+                    "3.2.5",
+                    "3.3.0",
+                    "3.3.1",
+                    "3.3.2",
+                    "3.4.0",
+                    "3.4.1",
+                    "3.4.2",
+                    "3.5.0",
+                    "3.5.1",
+                    "3.6.0",
+                    "3.6.1",
+                    "3.6.2",
+                    "3.6.3",
+                    "3.6.4",
+                    "3.7.0",
+                    "3.7.1",
+                    "3.7.2",
+                    "3.7.3",
+                    "3.7.4",
+                    "3.8.0",
+                    "3.8.1",
+                    "3.8.2",
+                    "3.9.1",
+                    "3.9.2",
+                    "3.9.3",
+                    "4.0.0",
+                    "4.0.1",
+                    "4.0.2",
+                    "4.1.0",
+                    "4.1.1",
+                    "4.2.0",
+                    "4.2.1",
+                    "4.3.0",
+                    "4.3.1",
+                    "4.4.0",
+                    "4.4.1",
+                    "4.4.2",
+                    "4.5.0",
+                    "4.6.0",
+                    "4.6.1",
+                    "4.6.10",
+                    "4.6.11",
+                    "4.6.2",
+                    "4.6.3",
+                    "4.6.4",
+                    "4.6.5",
+                    "4.6.6",
+                    "4.6.7",
+                    "4.6.8",
+                    "4.6.9",
+                    "5.0.0",
+                    "5.0.1",
+                    "5.1.0",
+                    "5.1.1",
+                    "5.1.2",
+                    "5.1.3",
+                    "5.2.0",
+                    "5.2.1",
+                    "5.2.2",
+                    "5.2.3",
+                    "5.2.4",
+                    "5.3.0",
+                    "5.3.1",
+                    "5.3.2",
+                    "5.3.3",
+                    "5.3.4",
+                    "5.3.5",
+                    "5.4.0",
+                    "5.4.1",
+                    "5.4.2",
+                    "5.4.3",
+                    "6.0.0",
+                    "6.0.0rc1",
+                    "6.0.1",
+                    "6.0.2",
+                    "6.1.0",
+                    "6.1.1",
+                    "6.1.2",
+                    "6.2.0",
+                    "6.2.1",
+                    "6.2.2",
+                    "6.2.3",
+                    "6.2.4",
+                    "6.2.5",
+                    "7.0.0",
+                    "7.0.0rc1",
+                    "7.0.1",
+                    "7.1.0",
+                    "7.1.1",
+                    "7.1.2",
+                    "7.1.3",
+                    "7.2.0",
+                    "7.2.1",
+                    "7.2.2",
+                    "7.3.0",
+                    "7.3.1",
+                    "7.3.2",
+                    "7.4.0",
+                    "7.4.1",
+                    "7.4.2",
+                    "7.4.3",
+                    "7.4.4",
+                    "8.0.0",
+                    "8.0.0rc1",
+                    "8.0.0rc2",
+                    "8.0.1",
+                    "8.0.2",
+                    "8.1.0",
+                    "8.1.1",
+                    "8.1.2",
+                    "8.2.0",
+                    "8.2.1",
+                    "8.2.2",
+                    "8.3.0",
+                    "8.3.1",
+                    "8.3.2",
+                    "8.3.3",
+                    "8.3.4",
+                    "8.3.5",
+                    "8.4.0",
+                    "8.4.1",
+                    "8.4.2",
+                    "9.0.0",
+                    "9.0.1",
+                    "9.0.2"
+                  ]
+                }
+              ],
+              "aliases": [
+                "CVE-2025-71176",
+                "PYSEC-2026-1845"
+              ],
+              "database_specific": {
+                "cwe_ids": [
+                  "CWE-379"
+                ],
+                "github_reviewed": true,
+                "github_reviewed_at": "2026-04-13T16:38:46Z",
+                "nvd_published_at": "2026-01-22T05:16:17Z",
+                "severity": "MODERATE"
+              },
+              "details": "pytest through 9.0.2 on UNIX relies on directories with the `/tmp/pytest-of-{user}` name pattern, which allows local users to cause a denial of service or possibly gain privileges.",
+              "id": "GHSA-6w46-j5rx-g56g",
+              "modified": "2026-09-10T03:50:32.768043789Z",
+              "published": "2026-01-22T06:30:29Z",
+              "references": [
+                {
+                  "type": "ADVISORY",
+                  "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-71176"
+                },
+                {
+                  "type": "WEB",
+                  "url": "https://github.com/pytest-dev/pytest/issues/13669"
+                },
+                {
+                  "type": "WEB",
+                  "url": "https://github.com/pytest-dev/pytest/pull/14343"
+                },
+                {
+                  "type": "WEB",
+                  "url": "https://github.com/pytest-dev/pytest/commit/95d8423bd24992deea5b9df32555fa1741679e2c"
+                },
+                {
+                  "type": "PACKAGE",
+                  "url": "https://github.com/pytest-dev/pytes"
+                },
+                {
+                  "type": "WEB",
+                  "url": "https://github.com/pytest-dev/pytest/releases/tag/9.0.3"
+                },
+                {
+                  "type": "WEB",
+                  "url": "https://www.openwall.com/lists/oss-security/2026/01/21/5"
+                }
+              ],
+              "schema_version": "1.9.0",
+              "severity": [
+                {
+                  "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:L",
+                  "type": "CVSS_V3"
+                }
+              ],
+              "summary": "pytest has vulnerable tmpdir handling"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "experimental_config": {
+    "licenses": {
+      "summary": false,
+      "allowlist": null
+    }
+  }
+}
